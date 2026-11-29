@@ -6,15 +6,15 @@
   "https://thestrangebrew.co.uk/david-bowie-production/",
   "Art",
   "",
-  1795962386
+  1795962364
  ],
  [
   "The Art Insider",
   "The Best LEGO Art Sets for Adults: From Hokusai’s Great Wave to the Mona Lisa",
-  "Tap the button below for the full story.",
+  "The best LEGO Art and art-inspired LEGO sets for adults, including Hokusai’s Great Wave, the Mona Lisa, the World Map and the Fauna Collection, as gifts for art lovers.",
   "https://www.art-insider.com/best-lego-art-sets-for-adults/9022",
   "Art",
-  "",
+  "https://www.art-insider.com/wp-content/uploads/2026/11/hokusai-great-wave-kanagawa.jpg",
   1795960800
  ],
  [
@@ -598,10 +598,10 @@
  [
   "Spectrum Culture",
   "Interview: Peter Hook of Joy Division, New Order and The Light",
-  "Tap the button below for the full story.",
+  "\"At my age, when people come up to me and they're 16 or 20 years old, and they go, 'What was Ian Curtis like? What was he like?' And I'm thinking, he was just like you.\"",
   "https://spectrumculture.com/2026/11/17/interview-peter-hook-of-joy-division-new-order-and-the-light/",
   "Art",
-  "",
+  "https://spectrumculture.com/wp-content/uploads/2026/09/IMG_5433-scaled-e1790624229617.jpeg",
   1795901277
  ],
  [
@@ -619,7 +619,7 @@
   "5 Facts You Didn't Know About Electronic Punks The Prodigy and Their Chart Topping 'The Fat of the Land' That Eric Alper",
   "https://www.thatericalper.com/2026/11/28/5-facts-you-didnt-know-about-electronic-punks-the-prodigy-and-their-chart-topping-the-fat-of-the-land/",
   "Art",
-  "",
+  "https://www.thatericalper.com/wp-content/uploads/2026/11/download-2026-11-28T120550.296.jpg",
   1795885625
  ],
  [
@@ -2332,15 +2332,6 @@
   1795733745
  ],
  [
-  "StreetArtNews",
-  "Paris – Page 5",
-  "Paris – Page 5 StreetArtNews",
-  "https://streetartnews.net/tag/paris/page/5",
-  "Art",
-  "",
-  1795719961
- ],
- [
   "fangoria.com",
   "5 Free Streaming Horror Family Feasts That’ll Make You Thankful For Your Relatives",
   "This year, be thankful you're not having dinner with one of the families in these horror movies that you can currently stream for free.",
@@ -2985,7 +2976,7 @@
   "For the last fifteen years or so [ED. Now 25!], Esao Andrews has experimented with how to inject life into his art. “I’ve been trying to create this world,” he says. “Even though each…",
   "https://hifructose.com/2026/11/25/i-was-here-earlier-the-paintings-of-esao-andrews/",
   "Art",
-  "",
+  "https://hifructose.com/wp-content/uploads/2023/10/hi-fructose-logo-fancy.png",
   1795646443
  ],
  [
@@ -4759,175 +4750,515 @@
   1794878174
  ],
  [
-  "Sour Harvest",
-  "Coming up this Saturday, November 21 in Honolulu at the Bishop Museum",
-  "Coming up this Saturday, November 21 in Honolulu at the Bishop Museum Sour Harvest",
-  "https://www.sourharvest.com/coming-up-this-saturday-november-21-in-honolulu-at-the-bishop-museum/",
-  "Art",
-  "",
-  1794878174
- ],
- [
   "StreetArtNews",
   "JM Brea Paints the Moment Before the Crucifixion in Montehermoso",
-  "JM Brea Paints the Moment Before the Crucifixion in Montehermoso StreetArtNews",
+  "JM Brea has painted La Crucifixión del Cristo de los Remedios outside the chapel of the Santísimo Cristo de los Remedios in Montehermoso, Spain. Made for the town council, the mural stops…",
   "https://streetartnews.net/2026/11/jm-brea-paints-the-moment-before-the-crucifixion-in-montehermoso.html",
   "Art",
-  "",
-  1794865942
+  "https://streetartnews.net/wp-content/uploads/2026/11/890716612_18645773578056475_792564751886636338_n-scaled.jpg",
+  1794865942,
+  [
+   [
+    "p",
+    "JM Brea has painted La Crucifixión del Cristo de los Remedios outside the chapel of the Santísimo Cristo de los Remedios in Montehermoso, Spain. Made for the town council, the mural stops just before the first nail is driven through Christ’s hand. Brea places the moment of impending violence beside a chapel whose altar holds an image of the crucified Christ."
+   ],
+   [
+    "i",
+    "https://streetartnews.net/wp-content/uploads/2026/11/890716612_18645773578056475_792564751886636338_n-scaled.jpg"
+   ],
+   [
+    "p",
+    "In Brea’s account of the composition, Christ’s hand rests against the wood of the cross while a nail is held over its palm. The action has not yet happened: the pointed nail and the waiting hand carry the tension. Brea describes the treatment as Baroque in character, a choice tied to the chapel rather than simply to the biblical subject."
+   ],
+   [
+    "p",
+    "The painting also draws on details at the site. Three nails represented at the top of the main altarpiece find an echo in the mural’s single poised nail and the shadow of three fingers across the painted wood, according to Brea. Outside, three granite crosses stand near the chapel. These connections give the work a particular setting: its scene begins on the exterior wall, while the crucifixion appears in the sculpture inside."
+   ],
+   [
+    "p",
+    "Montehermoso’s town council dates the chapel to the 16th century and describes it as regional Baroque in style. The image of the Cristo de los Remedios inside is from the 18th century. The chapel remains associated with the Feast of the Exaltation of the Holy Cross and devotions to Christ of the Remedies, making Brea’s subject closely bound to the building’s use as well as its decoration."
+   ],
+   [
+    "i",
+    "https://streetartnews.net/wp-content/uploads/2026/11/890716954_18645773593056475_2733557035898252281_n.jpg"
+   ],
+   [
+    "p",
+    "The mural is part of Vientos del Pueblo, a literary and cultural route developed with Montehermoso’s schools and local partners. The project links artistic work in the town to education and local heritage. Brea’s contribution is grounded in one place: the chapel, its crosses and the image encountered within."
+   ]
+  ]
  ],
  [
   "StreetArtNews",
   "Eltono Paints Composition on Building CSB#33 Across a Nashua Parking Garage",
-  "Eltono Paints Composition on Building CSB#33 Across a Nashua Parking Garage StreetArtNews",
+  "Eltono painted Composition on Building CSB#33 in Nashua, New Hampshire, in September 2026. The work extends across multiple sides of the downtown Elm Street parking garage, where Beyond…",
   "https://streetartnews.net/2026/11/eltono-paints-composition-on-building-csb33-across-a-nashua-parking-garage.html",
   "Art",
-  "",
-  1794854964
+  "https://streetartnews.net/wp-content/uploads/2026/11/906462562_18651713836013418_4029132911563977981_n.jpg",
+  1794854964,
+  [
+   [
+    "p",
+    "Eltono painted Composition on Building CSB#33 in Nashua, New Hampshire, in September 2026. The work extends across multiple sides of the downtown Elm Street parking garage, where Beyond Walls curated a public-art project for the city. Its setting gives the composition more than one face: it is encountered around the building rather than from a single viewpoint."
+   ],
+   [
+    "i",
+    "https://streetartnews.net/wp-content/uploads/2026/11/906462562_18651713836013418_4029132911563977981_n.jpg"
+   ],
+   [
+    "p",
+    "The garage is an unusually expansive support for a wall painting. Eltono’s work occupies several of its exterior elevations, while Leon Keer painted separate sections of the same structure. Across town, Mr. June painted the High Street garage. Together, the commissions form Nashua in Motion, a project developed by Beyond Walls with the city and architecture firm Payette."
+   ],
+   [
+    "p",
+    "Work on the garages began on September 14 and concluded on October 2, 2026. Beyond Walls led the painting phase after preparations for the two structures, with the artists working on active downtown facilities rather than isolated mural walls. At Elm Street, the building’s corners and successive elevations make the painting something visitors encounter in stages as they move around the garage."
+   ],
+   [
+    "p",
+    "That relationship between a work and its surroundings has long been part of Eltono’s practice. In an artist statement published by Beyond Walls, he describes public space as a place of unpredictable conditions that affect what an artist makes. His Nashua painting puts that practice on a conspicuous piece of city infrastructure, though the statement does not prescribe a reading of this particular composition."
+   ],
+   [
+    "i",
+    "https://streetartnews.net/wp-content/uploads/2026/11/902585944_18651713851013418_5396235677262755191_n.jpg"
+   ],
+   [
+    "p",
+    "At a walkthrough marking the end of the painting period, Eltono told Nashua Ink Link, “What we did is pretty incredible in such a short time.” He also described hearing encouragement from people passing the site as the work took shape. The finished painting can be seen on the exterior of the Elm Street parking garage in downtown Nashua."
+   ]
+  ]
+ ],
+ [
+  "StreetArtNews",
+  "Oli-B Paints With His Left Hand for the Fêtes de la Saint-Martin in Beauvechain",
+  "Oli-B has painted an abstract mural in Beauvechain, Belgium, for the 2026 Fêtes de la Saint-Martin. He calls the experiment The Left Hand Project: he made the wall painting entirely with…",
+  "https://streetartnews.net/2026/11/oli-b-paints-with-his-left-hand-for-the-fetes-de-la-saint-martin-in-beauvechain.html",
+  "Art",
+  "https://streetartnews.net/wp-content/uploads/2026/11/888792674_18650643415010041_2996408556553172232_n-scaled.jpg",
+  1794848429,
+  [
+   [
+    "p",
+    "Oli-B has painted an abstract mural in Beauvechain, Belgium, for the 2026 Fêtes de la Saint-Martin. He calls the experiment The Left Hand Project: he made the wall painting entirely with his left hand, setting aside the precision and control that usually guide his work."
+   ],
+   [
+    "i",
+    "https://streetartnews.net/wp-content/uploads/2026/11/888792674_18650643415010041_2996408556553172232_n-scaled.jpg"
+   ],
+   [
+    "p",
+    "The change was physical before it was visual. Oli-B says he worked with larger masses, textures and movements, allowing his gestures and the paint to lead. He describes the exercise as a way to embrace unpredictability, while still paying attention to how colours meet, shapes balance and the composition holds together."
+   ],
+   [
+    "p",
+    "That balance is central to the Brussels artist’s wider practice. His paintings and murals bring fluid forms and emphatic colour into carefully constructed arrangements. For this wall, changing hands did not mean abandoning those concerns. As Oli-B puts it, the experiment is “a shift in approach, rather than a departure from my visual language.”"
+   ],
+   [
+    "p",
+    "The mural was made for the 60th Fêtes de la Saint-Martin, whose street-art programme is curated by Jaune and Marcela. Oli-B credits Jaune with inviting him. The organisers have placed murals on exterior walls across villages in the Beauvechain area, bringing an art form often associated with city streets into a rural setting. They say painting began in late October, ahead of the festivities running from November 8 to 29, 2026."
+   ],
+   [
+    "i",
+    "https://streetartnews.net/wp-content/uploads/2026/11/858779392_18650643406010041_4744885323231320112_n.jpg"
+   ],
+   [
+    "p",
+    "Oli-B’s mural is at 11 Rue de Louvain in Beauvechain. It is one stop on the outdoor route, but its working rule makes it a distinct test within his practice: how much can the movement of a hand change when the artist keeps his attention on the same questions of colour and form?"
+   ],
+   [
+    "i",
+    "https://streetartnews.net/wp-content/uploads/2026/11/889059009_18650643397010041_8322053825000171242_n.jpg"
+   ],
+   [
+    "i",
+    "https://streetartnews.net/wp-content/uploads/2026/11/888100347_18650643382010041_2973968978974566011_n.jpg"
+   ],
+   [
+    "p",
+    "Images via @oli_b_art on Instagram ."
+   ]
+  ]
  ],
  [
   "StreetArtNews",
   "Invader Completes First Wave of 89 Mosaics Across Lapland",
-  "Invader Completes First Wave of 89 Mosaics Across Lapland StreetArtNews",
+  "Invader has completed the first wave of his Lapland invasion: 89 mosaics installed across an area he describes as spanning thousands of square miles. Made in autumn 2026, the project…",
   "https://streetartnews.net/2026/11/invader-completes-first-wave-of-89-mosaics-across-lapland.html",
   "Art",
-  "",
-  1794837628
- ],
- [
-  "NPR Art & Design",
-  "Democrats want to stop Trump's arch, golf course and more. What are their options?",
-  "As Trump's arch and other projects make their way through the courts, many critics are looking to Congress to stop them. Democrats have a few tools, including funding and oversight.",
-  "https://www.npr.org/2026/11/12/nx-s1-6034539/democrats-congress-trump-arch-ballroom-funding-oversight",
-  "Art",
-  "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7886x5257+0+0/resize/7886x5257!/quality/85/format/webp/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F7c%2F00%2F45ae5e5c4173a2bbdfc2feb574d7%2Fgettyimages-2303515786.jpg",
-  1794503634,
+  "https://streetartnews.net/wp-content/uploads/2026/11/888183176_18648450865007096_7503813970957279993_n.jpg",
+  1794837628,
   [
    [
     "p",
-    "President Trump signed the final steel beam at the White House ballroom the day after the midterm elections."
-   ],
-   [
-    "p",
-    "President Trump's efforts to remake Washington, D.C., have dominated his second term, even after his party's resounding midterm defeat."
-   ],
-   [
-    "p",
-    "He started his election week at the scandal-plagued Reflecting Pool and ended it with an order declaring his gilded Oval Office a national monument to \"make it impossible for anybody ever to destroy this incredible space.\""
-   ],
-   [
-    "p",
-    "That proclamation, like any executive order, could be undone by a future president. But many of Trump's construction projects are changing D.C. in more permanent ways."
+    "Invader has completed the first wave of his Lapland invasion: 89 mosaics installed across an area he describes as spanning thousands of square miles. Made in autumn 2026, the project carries his tiled figures beyond the concentrated city streets where they are usually found, into northern towns, river valleys and forest landscapes."
    ],
    [
     "i",
-    "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3002x3000+1800+0/resize/100/quality/85/format/jpeg/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F9f%2F29%2F321cd47747a2a3c61de52bcd4994%2F2025-09-trumpbuilder-final.jpg"
-   ],
-   [
-    "h",
-    "Politics"
-   ],
-   [
-    "h",
-    "Trump aims to leave a physical legacy in D.C., bulldozing norms along the way"
+    "https://streetartnews.net/wp-content/uploads/2026/11/888183176_18648450865007096_7503813970957279993_n.jpg"
    ],
    [
     "p",
-    "His administration has already downed hundreds of trees at East Potomac Park and demolished the East Wing of the White House to make space for a ballroom — which he called \"the safest place in Washington\" as he showed it to reporters the day after the midterms."
+    "The distance between works changes the character of the search. In Arctic Sweden, mosaics appear on buildings in town centres, but also at viewpoints and beside water. At Grodkällan, a frog motif sits near a forest spring; at Snipen, LAP_33 is fixed to a wooden shelter at a hilltop viewpoint. These are small works set against a much larger landscape."
    ],
    [
     "p",
-    "Trump has taken a uniquely unilateral approach to construction , packing regulatory commissions with his allies and bypassing Congress entirely. Most of his projects — from the triumphal arch to the Kennedy Center — are now playing out in court ."
+    "Individual pieces also pick up different surroundings. The regional visitor guide places LAP_89 near the boat quay in Luleå’s South Harbour and a pixelated crow, LAP_65, at a road junction in Töre. In Älvsbyn, Invader’s version of Super Mario occupies an old water tower. Together, such sites show how far this first wave reaches beyond a single city."
    ],
    [
     "p",
-    "Critics accuse the Trump administration of skirting federal laws and misleading judges in its effort to progress as quickly as possible before the end of his term."
+    "Invader called the journey “an extraordinary adventure through magical landscapes.” In an interview with Swedish Radio’s P4 Norrbotten, he said he believed he had installed more pieces on this trip than on any previous one. His longstanding method gives ceramic tiles the appearance of pixels, turning characters associated with screens into objects encountered in physical space; here, finding them can mean travelling between settlements rather than walking a neighbourhood."
    ],
    [
     "i",
-    "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3261x3261+928+0/resize/100/quality/85/format/webp/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fd5%2F1b%2F4e9d99dd4c48acbc2ad3971e4d9a%2Fap26299783559314.jpg"
-   ],
-   [
-    "h",
-    "Politics"
-   ],
-   [
-    "h",
-    "Judge orders an inquiry into potential DOJ misconduct in Trump's golf course case"
+    "https://streetartnews.net/wp-content/uploads/2026/11/886881914_18648450862007096_7178934999355968276_n.jpg"
    ],
    [
     "p",
-    "Democrats have vowed to use their soon-to-be congressional majority to push back on what they describe as Trump's \"vanity projects.\""
-   ],
-   [
-    "p",
-    "When asked about that, White House spokesperson Davis Ingle told NPR in an email that \"no other president has done more to beautify our Nation's interior than President Trump.\" He cited park cleanups, the Reflecting Pool and the White House helipad and ballroom as examples, and said Democrats \"should work with President Trump to make our nation's capital beautiful again.\""
+    "Arctic Sweden Visitors Board has published a developing map and road-trip guide to the mosaics. Visitors can also photograph works they find through Invader’s FlashInvaders app, which awards points for validated images of the mosaics in place."
    ],
    [
     "i",
-    "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5588x3725+0+0/resize/1100/quality/50/format/webp/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F5e%2Fac%2Fb983354d4ffc943fe553139ad081%2Fgettyimages-2275681824.jpg"
-   ],
-   [
-    "p",
-    "Rep. Jared Huffman, center, poses with activists protesting Trump's triumphal arch at Memorial Circle in May. He will soon become the chair of the committee with legislative and oversight authority over public lands."
-   ],
-   [
-    "p",
-    "Rep. Jared Huffman, D.-Calif., told NPR in an interview that the Trump administration has \"played this game of Catch Me If You Can, where they roll ahead with the bulldozers and the tree cutters … and they wait for courts to shut them down.\" He says a Democrat-led Congress will fight back."
-   ],
-   [
-    "p",
-    "\"There's no way that we could look away while these sacred, iconic places are being permanently changed in ways that violate the law and could have really terrible lasting impacts,\" said Huffman, the top Democrat on the House Natural Resources Committee, which has a legislative purview over public lands and national parks."
+    "https://streetartnews.net/wp-content/uploads/2026/11/888023853_18648450886007096_6020138863186392489_n.jpg"
    ],
    [
     "i",
-    "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3280x3280+977+0/resize/100/quality/85/format/webp/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fef%2F43%2F12c339b145589ddeb9b1b1023327%2Fgettyimages-186224659.jpg"
-   ],
-   [
-    "h",
-    "Politics"
-   ],
-   [
-    "h",
-    "Kennedy relatives join the fight against Trump's arch, alleging harm to JFK's grave"
-   ],
-   [
-    "p",
-    "Huffman says blocking Trump's construction projects — and holding people accountable for potential wrongdoing — will be a top priority when he leads the committee. Earlier this week, he sent letters ordering dozens of administration officials and private companies to preserve their records for a future investigation."
-   ],
-   [
-    "p",
-    "\"Whether it is the arch or … or the East Potomac golf course or any number of other examples around the United States capital, that is federal land, and we have a direct statutory responsibility to either authorize those changes or to stop them if they're proceeding without the proper authorization,\" Huffman said."
-   ],
-   [
-    "p",
-    "What would that actually look like? Democrats have many tools at their disposal, from legislation to lawsuits. But experts say only two are likely to succeed: funding and oversight."
-   ],
-   [
-    "h",
-    "Democrats could block funding for specific projects, potentially as soon as next month"
+    "https://streetartnews.net/wp-content/uploads/2026/11/886582925_18648450916007096_3588056998901306979_n.jpg"
    ],
    [
     "i",
-    "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8256x5504+0+0/resize/1100/quality/50/format/webp/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F55%2F78%2F5be0a9dd4651b21e50a81381f22f%2Fgettyimages-2302750531.jpg"
+    "https://streetartnews.net/wp-content/uploads/2026/11/886272131_18648451360007096_6073175990588764445_n.jpg"
    ],
    [
     "p",
-    "Trump made a final pre-Midterm Day pitch to voters from the Lincoln Memorial Reflecting Pool, whose renovations took months longer than anticipated due to algae blooms and peeling paint."
-   ],
-   [
-    "p",
-    "Saul Loeb/AFP via Getty Images"
-   ],
-   [
-    "p",
-    "Saul Loeb/AFP via Getty Images"
-   ],
-   [
-    "m",
-    ""
+    "Images via @invaderwashere on Instagram ."
    ]
   ]
+ ],
+ [
+  "StreetArtNews",
+  "Sainer Creates an Over 109,000-Element Mosaic in Lublin",
+  "Przemysław Blejzyk, known as Sainer, has unveiled harmonoise23112025, a permanent mosaic at Kołłątaja 5 beside Lech Kaczyński Square in Lublin, Poland. Made from more than 109,000 elements…",
+  "https://streetartnews.net/2026/11/sainer-creates-an-over-109000-element-mosaic-in-lublin.html",
+  "Art",
+  "https://streetartnews.net/wp-content/uploads/2026/11/883725093_18653941024040319_798362578908518912_n.jpg",
+  1794830420,
+  [
+   [
+    "p",
+    "Przemysław Blejzyk, known as Sainer, has unveiled harmonoise23112025, a permanent mosaic at Kołłątaja 5 beside Lech Kaczyński Square in Lublin, Poland. Made from more than 109,000 elements, the work was developed in 2025 and presented as part of the city’s 2026 Open City festival."
+   ],
+   [
+    "i",
+    "https://streetartnews.net/wp-content/uploads/2026/11/883725093_18653941024040319_798362578908518912_n.jpg"
+   ],
+   [
+    "p",
+    "The composition grows out of Sainer’s paintings of movement in nature. Gardens, flowers and other natural forms are reduced through drawing and simplified into abstraction; in the artist’s account, the point becomes a single pixel. Open City describes the mosaic in terms of pixels, lines and planes, with colour emerging from the tension between adjacent fields. Its many separate elements give that painterly investigation a permanent architectural form."
+   ],
+   [
+    "p",
+    "Sainer also connects the work to Marian Bogusz and the Lublin Art Meetings of 1976. For the artist, Bogusz’s work in architectural space offers a precedent for placing art within the fabric of the city rather than treating it as a separate object. That history is especially pertinent to a mosaic made for a specific address and intended to remain there."
+   ],
+   [
+    "p",
+    "The connection extends to this year’s Open City programme. Its 18th edition, titled Rewers, revisits the 1976 meetings and their interest in integrating art with Lublin’s urban environment. Cezary Hunkiewicz curated the festival, which runs from October 10 to November 7, 2026. Sainer says the mosaic is also part of Lublin’s preparations for its European Capital of Culture year in 2029."
+   ],
+   [
+    "i",
+    "https://streetartnews.net/wp-content/uploads/2026/11/886035865_18653941012040319_8233743270457721341_n.jpg"
+   ],
+   [
+    "p",
+    "Visitors can find harmonoise23112025 at Kołłątaja 5, by Lech Kaczyński Square. Unlike the festival’s temporary works, the mosaic is set to remain in the city after Open City closes."
+   ],
+   [
+    "i",
+    "https://streetartnews.net/wp-content/uploads/2026/11/877719655_18653941033040319_4877971404018274572_n.jpg"
+   ],
+   [
+    "i",
+    "https://streetartnews.net/wp-content/uploads/2026/11/884080396_18653941066040319_6957546793130678359_n.jpg"
+   ],
+   [
+    "i",
+    "https://streetartnews.net/wp-content/uploads/2026/11/885832364_18653941054040319_4159137351365272638_n.jpg"
+   ],
+   [
+    "p",
+    "Images via @sainer__ on Instagram ."
+   ]
+  ]
+ ],
+ [
+  "StreetArtNews",
+  "Missy and Stom500 Paint a Bird-Filled Façade in Beaune’s Blanches-Fleurs",
+  "Missy and Stom500 have completed a mural across an apartment-building façade in Beaune’s Blanches-Fleurs neighbourhood. Painted for the 2026 Banana Pschit !!! festival, the work brings…",
+  "https://streetartnews.net/2026/11/missy-and-stom500-paint-a-bird-filled-facade-in-beaunes-blanches-fleurs.html",
+  "Art",
+  "https://streetartnews.net/wp-content/uploads/2026/11/885258100_18632687296034172_7913779560507086348_n-scaled.jpg",
+  1794830373,
+  [
+   [
+    "p",
+    "Missy and Stom500 have completed a mural across an apartment-building façade in Beaune’s Blanches-Fleurs neighbourhood. Painted for the 2026 Banana Pschit !!! festival, the work brings birds and foliage to a wall at 2 rue du Clos du Roy. Missy describes the finished piece as colourful and graphic, intended to bring a little dream into the neighbourhood."
+   ],
+   [
+    "i",
+    "https://streetartnews.net/wp-content/uploads/2026/11/885258100_18632687296034172_7913779560507086348_n-scaled.jpg"
+   ],
+   [
+    "p",
+    "A large red-and-white bird stands against a bright blue field, with smaller birds and green leaves around it. The composition extends across a façade reported to be roughly 20 metres high. Its nature imagery is immediately legible from the street, while the birds’ details reward a closer look."
+   ],
+   [
+    "p",
+    "The artists painted during the week of October 19, contending with wind and rain. Reporting from the site on October 22 described a day when wet weather stopped work altogether. When the wall remained too damp for rollers and acrylic paint, the pair turned to aerosol for details, including those on the birds. Missy later thanked the residents and project teams for helping them bring the mural to completion despite the storms."
+   ],
+   [
+    "p",
+    "Residents had a say in who would paint the building. In a summer vote among three shortlisted artist proposals, Missy and Stom500 received 68 votes out of 177 cast. The mural was developed by the City of Beaune with CDC Habitat and Zutique Productions as part of Banana Pschit !!!. A separate workshop led by Odorico and Nexer gave young people in Blanches-Fleurs the chance to paint another wall nearby; that work is distinct from Missy and Stom500’s façade."
+   ],
+   [
+    "i",
+    "https://streetartnews.net/wp-content/uploads/2026/11/883374843_18632687365034172_665144023980260517_n-scaled.jpg"
+   ],
+   [
+    "p",
+    "Speaking to local publication Info Beaune while the mural was under way, Missy said she wanted to bring poetry and colour to the site and give people a reason to look up and talk. The completed work can be seen on the residential building at 2 rue du Clos du Roy."
+   ],
+   [
+    "i",
+    "https://streetartnews.net/wp-content/uploads/2026/11/883375044_18632687374034172_8678398920043049390_n-scaled.jpg"
+   ],
+   [
+    "p",
+    "Images via @missyillustration on Instagram ."
+   ]
+  ]
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "Spring in a Charming Lakeside Town of Otsu, Shiga 🌊 1 Station from Kyoto | Japan Travel Vlog",
+  "Video 1 of 15 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=JMIa7AyBKX4",
+  "Entertainment",
+  "https://i.ytimg.com/vi/JMIa7AyBKX4/hqdefault.jpg",
+  1795963585,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 1,
+   "of": 15
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "Spring on Japan’s Only Inhabited Lake Island 🌸 Okishima Island, Shiga | Japan Travel vlog",
+  "Video 2 of 15 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=LIrT4MTo7Nc",
+  "Entertainment",
+  "https://i.ytimg.com/vi/LIrT4MTo7Nc/hqdefault.jpg",
+  1795963584,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 2,
+   "of": 15
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "4 Days in Tainan 🇹🇼 Exploring Taiwan’s Oldest City (Tree House, Hidden Alleys & Local Food)",
+  "Video 3 of 15 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=6BlDivAdYio",
+  "Entertainment",
+  "https://i.ytimg.com/vi/6BlDivAdYio/hqdefault.jpg",
+  1795963583,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 3,
+   "of": 15
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "Exploring the Tea Fields of Wazuka, Kyoto 🌱 Home of Uji Tea | Rural Japan",
+  "Video 4 of 15 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=ZdLlMyEO-Sw",
+  "Entertainment",
+  "https://i.ytimg.com/vi/ZdLlMyEO-Sw/hqdefault.jpg",
+  1795963582,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 4,
+   "of": 15
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "A Nostalgic Seaside Town 🌊 Tomonoura, Hiroshima | Ghibli’s Real-Life Ponyo Inspiration | Japan Vlog",
+  "Video 5 of 15 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=Jov6TZ7U-Pw",
+  "Entertainment",
+  "https://i.ytimg.com/vi/Jov6TZ7U-Pw/hqdefault.jpg",
+  1795963581,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 5,
+   "of": 15
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "seaside summer days in Japan 🐈 | Ogijima Cat Island & Takamatsu",
+  "Video 6 of 15 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=UJiI0eHQRnk",
+  "Entertainment",
+  "https://i.ytimg.com/vi/UJiI0eHQRnk/hqdefault.jpg",
+  1795963580,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 6,
+   "of": 15
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "Nostalgic Japan Summer 🌊 Seaside Village, Ancient Tree & Island Life | Shodoshima 2-Day Escape",
+  "Video 7 of 15 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=a8Tb2k8AuDQ",
+  "Entertainment",
+  "https://i.ytimg.com/vi/a8Tb2k8AuDQ/hqdefault.jpg",
+  1795963579,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 7,
+   "of": 15
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "Kyoto in the rain 🌧️ temples, mossy gardens, hidden forest & cozy tea houses",
+  "Video 8 of 15 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=U_17EqTHUIo",
+  "Entertainment",
+  "https://i.ytimg.com/vi/U_17EqTHUIo/hqdefault.jpg",
+  1795963578,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 8,
+   "of": 15
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "Escape the Kyoto summer heat 🌿 Kibune & Gion Festival night | Japan travel vlog",
+  "Video 9 of 15 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=HWhRBA-BKFA",
+  "Entertainment",
+  "https://i.ytimg.com/vi/HWhRBA-BKFA/hqdefault.jpg",
+  1795963577,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 9,
+   "of": 15
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "Summer days in Matsumoto, Nagano 🌿 old streets, castle town & local cafés | Japan Travel Vlog",
+  "Video 10 of 15 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=Q5itZPTiZ9g",
+  "Entertainment",
+  "https://i.ytimg.com/vi/Q5itZPTiZ9g/hqdefault.jpg",
+  1795963576,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 10,
+   "of": 15
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "Mononoke Forest & real-life “Your Name” lake 🌱 2 days in Nagano | Japan travel vlog",
+  "Video 11 of 15 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=phsorPotl5Q",
+  "Entertainment",
+  "https://i.ytimg.com/vi/phsorPotl5Q/hqdefault.jpg",
+  1795963575,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 11,
+   "of": 15
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "Exploring Kiso Valley by local train 🚃 Nakasendo | Narai-juku & Tsumago-juku | Japan travel vlog",
+  "Video 12 of 15 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=PyFx4kS7xJM",
+  "Entertainment",
+  "https://i.ytimg.com/vi/PyFx4kS7xJM/hqdefault.jpg",
+  1795963574,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 12,
+   "of": 15
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "Exploring the crystal-clear waters of Atera Valley, Nagano 💦 Japan travel vlog",
+  "Video 13 of 15 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=X74TQ1UMLxo",
+  "Entertainment",
+  "https://i.ytimg.com/vi/X74TQ1UMLxo/hqdefault.jpg",
+  1795963573,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 13,
+   "of": 15
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "A week in Hanoi 🇻🇳 local cafés, street food & a countryside day trip | Vietnam travel vlog",
+  "Video 14 of 15 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=3JoKXPO2-L8",
+  "Entertainment",
+  "https://i.ytimg.com/vi/3JoKXPO2-L8/hqdefault.jpg",
+  1795963572,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 14,
+   "of": 15
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "4 days in Sapa, Vietnam 🌾 rice terraces, cozy cafés & mountain village life",
+  "Video 15 of 15 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=YyPJDVQ4Cu8",
+  "Entertainment",
+  "https://i.ytimg.com/vi/YyPJDVQ4Cu8/hqdefault.jpg",
+  1795963571,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 15,
+   "of": 15
+  }
  ],
  [
   "Dangerous Minds",
@@ -5714,6 +6045,15 @@
   ]
  ],
  [
+  "Yahoo Sports",
+  "Erling Haaland Praises Manchester City for Squad Rebuild Work Under Hugo Viana",
+  "Aside from the most significant change at Manchester City in more than a decade in Pep Guardiola's exit after 20 trophies during his 10-year reign, those at the Etihad Stadium have also…",
+  "https://sports.yahoo.com/soccer/articles/erling-haaland-praises-manchester-city-200000854.html",
+  "Entertainment",
+  "https://s.yimg.com/lo/mysterio/api/e6ff7082419c424e2e376a6d48563f07972d78f8f237c9e850df3f2c138115ea/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcity_xtra_articles_863%2Fabfa6c3d2c177bdee6acaa56c55782ba.jpg",
+  1795896000
+ ],
+ [
   "Gizmodo",
   "'Hancock 2' May Actually Happen This Time",
   "'Hancock 2' May Actually Happen This Time Gizmodo",
@@ -5872,21 +6212,12 @@
  ],
  [
   "Little White Lies",
-  "Sophie Wilde Reviews and Articles",
-  "Sophie Wilde Reviews and Articles Little White Lies",
-  "https://www.lwlies.com/talent/sophie-wilde",
+  "Contributions from Charlotte Moore",
+  "Contributions from Charlotte Moore Little White Lies",
+  "https://www.lwlies.com/contributor/charlotte-moore",
   "Entertainment",
   "",
-  1795845306
- ],
- [
-  "Little White Lies",
-  "July Jung Reviews and Articles",
-  "July Jung Reviews and Articles Little White Lies",
-  "https://www.lwlies.com/talent/july-jung",
-  "Entertainment",
-  "",
-  1795843622
+  1795852047
  ],
  [
   "Post-Punk.com",
@@ -6306,15 +6637,6 @@
   "Entertainment",
   "https://www.indiewire.com/wp-content/uploads/2026/11/MCDODYS_UV014.jpg?w=650",
   1795811400
- ],
- [
-  "Sports Illustrated",
-  "‘He’s Upset, I’m Upset’—Enzo Maresca Responds to Gloomy Erling Haaland Interview",
-  "Manchester City’s disappointing form has left them chasing ground in the Premier League.",
-  "https://www.si.com/soccer/not-happy-enzo-maresca-responds-gloomy-erling-haaland-interview",
-  "Entertainment",
-  "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_31,w_1024,h_576/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/voltaxMediaLibrary/mmsport/si/01m8exwrej52vwpvnmg5.jpg",
-  1795807800
  ],
  [
   "Bloody Disgusting",
@@ -7206,12 +7528,12 @@
  ],
  [
   "Little White Lies",
-  "Anthony Hayes Reviews and Articles",
-  "Anthony Hayes Reviews and Articles Little White Lies",
-  "https://www.lwlies.com/talent/anthony-hayes",
+  "Contributions from Arjun Sajip",
+  "Contributions from Arjun Sajip Little White Lies",
+  "https://www.lwlies.com/contributor/arjun-sajip",
   "Entertainment",
   "",
-  1795760112
+  1795758072
  ],
  [
   "Talk House",
@@ -7231,15 +7553,6 @@
     "Hosted on Acast. See acast.com/privacy for more information."
    ]
   ]
- ],
- [
-  "Little White Lies",
-  "Mandus Berg Reviews and Articles",
-  "Mandus Berg Reviews and Articles Little White Lies",
-  "https://www.lwlies.com/talent/mandus-berg",
-  "Entertainment",
-  "",
-  1795755544
  ],
  [
   "XKCD",
@@ -7417,6 +7730,24 @@
     "Look for Nightholme next year on Steam . Currently, you can request access for the playtest when it becomes available."
    ]
   ]
+ ],
+ [
+  "Little White Lies",
+  "Anna Pniowsky Reviews and Articles",
+  "Anna Pniowsky Reviews and Articles Little White Lies",
+  "https://www.lwlies.com/talent/anna-pniowsky",
+  "Entertainment",
+  "",
+  1795707557
+ ],
+ [
+  "Little White Lies",
+  "Edinburgh Film Festival",
+  "Edinburgh Film Festival Little White Lies",
+  "https://www.lwlies.com/edinburgh-film-festival/p3",
+  "Entertainment",
+  "",
+  1795707345
  ],
  [
   "Bloody Disgusting",
@@ -8856,7 +9187,7 @@
   "https://play.js13kgames.com/virtual-war/",
   "Oddities",
   "",
-  1795963020
+  1795963603
  ],
  [
   "futilitycloset.com",
@@ -9267,15 +9598,6 @@
   "Oddities",
   "https://images2.minutemediacdn.com/image/upload/c_crop,w_3000,h_1687,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/voltaxMediaLibrary/mmsport/mentalfloss/01m8a76gmph60ezjmn92.jpg",
   1795784402
- ],
- [
-  "Magzter",
-  "No place like Rhone | Coventry Telegraph - newspaper",
-  "Tap the button below for the full story.",
-  "https://www.magzter.com/stories/newspaper/Coventry-Telegraph/NO-PLACE-LIKE-RHONE",
-  "Oddities",
-  "",
-  1795765680
  ],
  [
   "Boing Boing",
@@ -12178,6 +12500,15 @@
   ]
  ],
  [
+  "Radio Times",
+  "MobLand season 2 soundtrack: Full list of songs in the Guy Ritchie series",
+  "Season 2 is now available to stream in full on Paramount+.",
+  "https://www.radiotimes.com/tv/drama/mobland-paramount-soundtrack/",
+  "Oddities",
+  "https://images.production.immediate.co.uk/volatile/sites/3/2026/10/MobLand206lv26021601175RT3-5451a3e.jpg?resize=1200%2C630",
+  1795161600
+ ],
+ [
   "messynessychic.com",
   "13 Things I Found on the Internet Today (Vol. 783)",
   "1. When two chins were better than one Spend enough time looking at old portraits and engravings like I do and you’ll start to notice the refreshingly soft, rounded necks, rendered almost…",
@@ -12522,6 +12853,15 @@
   1795939482
  ],
  [
+  "Thoroughbred Daily News",
+  "Ombudsman Goes Out On High With Thrilling Japan Cup Victory for Godolphin",
+  "Ombudsman (Night Of Thunder) and Calandagan (Gleneagles) finish one-two in the G1 Japan Cup at Tokyo Racecourse on Sunday",
+  "https://www.thoroughbreddailynews.com/ombudsman-goes-out-on-high-with-thrilling-japan-cup-victory-for-godolphin/",
+  "History",
+  "https://www.thoroughbreddailynews.com/wp-content/uploads/2026/11/Ombudsman_PRINT25_JRA.jpg?fit=433%2C315",
+  1795936440
+ ],
+ [
   "The Times of India",
   "GSL launches plug-in hybrid dredger for Belgium offshore energy firm",
   "Marking an important step in Goa Shipyard Limited’s (GSL) strategic diversification into global commercial shipbuilding, the defence public sector undertaking (PSU) launched a trailing…",
@@ -12541,7 +12881,7 @@
  ],
  [
   "Reuters",
-  "Spain heads to polls with far right in sight of power",
+  "Strong turnout as Spain votes with far right close to power",
   "Tap the button below for the full story.",
   "https://www.reuters.com/world/europe/spain-heads-polls-with-far-right-sight-power-2026-11-29/",
   "History",
@@ -12576,13 +12916,13 @@
   1795888625
  ],
  [
-  "CBS News",
-  "Spain's election could bring the far-right to power for the 1st time since Franco",
-  "For decades, Spain was relatively resistant to the rise of far-right populism seen elsewhere in Europe.",
-  "https://www.cbsnews.com/news/spain-elections-pedro-sanchez-peoples-party-vox/",
+  "ESPN",
+  "Carlos Alcaraz, Spain through to Davis Cup final with 2-0 win over Britain",
+  "Tap the button below for the full story.",
+  "https://www.espn.com/tennis/story/_/id/50621213/carlos-alcaraz-leads-spain-davis-cup-final-italy",
   "History",
-  "https://assets2.cbsnewsstatic.com/hub/i/r/2026/11/29/cb8f987d-3ea7-43d7-8ced-2a03764a20eb/thumbnail/1200x630/24fe8fe274ae4ea85b96237219a8feda/gettyimages-2306877466.jpg",
-  1795867200
+  "",
+  1795877400
  ],
  [
   "lithub.com",
@@ -12654,15 +12994,6 @@
     "Get cozy with these queer holiday romances • Kiran Desai and Marlon James on writing in a post-colonial context • This week in literary history, the ancient Romans make macaroni and cheese • The many ways abusers try to play victim • The relationship between Vikings and mead • What architecture has to teach about storytelling • These 11 new books are out today • Read a poem by Awuor Ouma • 5 book reviews you need to read this week • Exploring the natural world as a writer • November’s best reviewed books • When A Farewell to Arms was deemed too profane for the American public • Noëlle de Leeuw reads Gloria Steinem’s An Unexpected Life • The Ukrainian battle against Russian domination was over a century in the making"
    ]
   ]
- ],
- [
-  "Al Jazeera",
-  "Two visions of Spain collide as voters weigh PM Sanchez’s record",
-  "Socialist PM Sanchez seeks re-election but polls suggest conservative PP and far-right Vox could reach majority.",
-  "https://www.aljazeera.com/news/2026/11/28/two-visions-of-spain-collide-as-voters-weigh-sanchez-record",
-  "History",
-  "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b0a958205d5-1795855746.jpg?resize=1920%2C1440",
-  1795862390
  ],
  [
   "themarginalian.org",
@@ -13552,6 +13883,15 @@
   "History",
   "",
   1795681663
+ ],
+ [
+  "History Today",
+  "- History Today",
+  "History Today",
+  "https://www.historytoday.com/user/login?destination=/homepage",
+  "History",
+  "",
+  1795663198
  ],
  [
   "themarginalian.org",
@@ -17286,15 +17626,6 @@
   ]
  ],
  [
-  "History Today",
-  "Meredith Guthrie",
-  "Meredith Guthrie History Today",
-  "https://www.historytoday.com/author/meredith-guthrie",
-  "History",
-  "",
-  1794832433
- ],
- [
   "Aeon",
   "The last klavern",
   "Inside one of America’s last Ku Klux Klan halls, architects, historians and residents reckon with preserving Fort Worth’s past - by Aeon Video Watch on Aeon",
@@ -17856,6 +18187,15 @@
     ""
    ]
   ]
+ ],
+ [
+  "Tech Spot",
+  "BioWare veterans' space RPG Exodus will run on an RTX 2060",
+  "Exodus developer Archetype Entertainment posted the specs on the game's support page, where they're split into three tiers. The minimum aims for 1080p at 30fps and pairs that RTX 2060 or a…",
+  "https://www.techspot.com/news/114742-bioware-veterans-space-rpg-exodus-run-rtx-2060.html",
+  "Science",
+  "https://www.techspot.com/images2/news/ts3_thumbs/2026/11/2026-11-29-ts3_thumbs-e97.jpg",
+  1795963320
  ],
  [
   "Tech Spot",
@@ -18607,15 +18947,6 @@
   ]
  ],
  [
-  "Britannica",
-  "Astronomy - Herschel, Milky Way, Stars",
-  "Tap the button below for the full story.",
-  "https://www.britannica.com/science/astronomy/Herschel-and-the-Milky-Way",
-  "Science",
-  "",
-  1795852800
- ],
- [
   "GK Today",
   "Jharkhand DGP inaugurates 21st State Police Duty Meet in Ranchi",
   "Jharkhand Director General of Police Tadasha Mishra inaugurated the 21st State Police Duty Meet at the JAP-1 ground in Ranchi on 27 November. More than 80 police personne",
@@ -18677,24 +19008,6 @@
   "Science",
   "https://scx1.b-cdn.net/csz/news/tmb/2026/should-space-data-cent.jpg",
   1795830001
- ],
- [
-  "Phys.org",
-  "New technologies help Natural History Museum uncover 92 species in its transformed gardens",
-  "The Natural History Museum's transformed gardens in South Kensington are revealing new insights into London's urban wildlife. Among the 92 species recorded at the site for the first time…",
-  "https://phys.org/news/2026-11-technologies-natural-history-museum-uncover.html",
-  "Science",
-  "https://scx1.b-cdn.net/csz/news/tmb/2026/new-technologies-help.jpg",
-  1795825207
- ],
- [
-  "Phys.org",
-  "RNA discovery reveals how gut bacterium adapts to life in intestinal mucus",
-  "The mucus layer in the human gut is a tough place for bacteria: nutrients are scarce, and conditions are harsh. How do bacteria adapt to such extreme environments? Researchers at the…",
-  "https://phys.org/news/2026-11-rna-discovery-reveals-gut-bacterium.html",
-  "Science",
-  "https://scx1.b-cdn.net/csz/news/tmb/2026/survival-experts-in-th.jpg",
-  1795824001
  ],
  [
   "Yahoo Tech",
@@ -19781,6 +20094,15 @@
   1795472721
  ],
  [
+  "The Kid Should See This",
+  "I Am An Eye, a picture book by The Flaming Lips, read by Wayne Coyne",
+  "With a bouncy, Seussian rhythm and an offbeat, underground-comix-meets-Shel-Silverstein vibe, I Am an Eye I Don’t Know Why follows a pair of eyes, two ears, a nose, and a mouth that have…",
+  "https://thekidshouldseethis.com/post/i-am-an-eye-picture-book-flaming-lips-wayne-coyne-video",
+  "Science",
+  "https://thekidshouldseethis.com/wp-content/uploads/2026/11/maxresdefault-37.jpg",
+  1795463816
+ ],
+ [
   "NPR Science",
   "'Medicare for all' is back on the drawing board. Does it stand a better chance this time?",
   "Several newly elected Democratic U.S. senators campaigned on Medicare for All. Could this be the time it actually gets traction?",
@@ -19897,6 +20219,15 @@
   1795447631
  ],
  [
+  "Britannica",
+  "Astronomy - Herschel, Milky Way, Stars",
+  "Tap the button below for the full story.",
+  "https://www.britannica.com/science/astronomy/Herschel-and-the-Milky-Way",
+  "Science",
+  "",
+  1795420800
+ ],
+ [
   "NPR Space",
   "A meteorite hit her home. Now, it's on display at a Houston museum",
   "Earlier this year, a meteorite crashed into the home of a Houston-area woman. Most of the meteor burned up, but 19 fragments were found and are on display at the Houston Museum of Natural…",
@@ -20002,6 +20333,15 @@
   ]
  ],
  [
+  "The Kid Should See This",
+  "Love on a Plate by Pixar artist Ana G. Lacaze",
+  "Through the visual language of phenakistoscopes, Pixar artist Ana G. Lacaze tells a story about three generations of women and their love languages. Phenakistoscopes, 1800s-era spinning…",
+  "https://thekidshouldseethis.com/post/love-on-a-plate-by-pixar-artist-ana-g-lacaze",
+  "Science",
+  "https://thekidshouldseethis.com/wp-content/uploads/2026/11/q0wq5bbgnf0.jpg",
+  1795202749
+ ],
+ [
   "quantamagazine.org",
   "Network Researchers Nail Down Theory of ‘Perfect Resilience’",
   "When links in a communication network go down, messages can get routed in a loop. Computer scientists now know that four simple network structures are to blame. The post Network Researchers…",
@@ -20048,6 +20388,24 @@
     "Anyone who makes such an offer or request is not an NPR employee and does not represent NPR."
    ]
   ]
+ ],
+ [
+  "The Kid Should See This",
+  "Meet four New World vultures, scavengers that help keep ecosystems healthy",
+  "Many ecosystems depend on keystone species, creatures that play such an important role where they live that the whole environment would fall out of balance without them. Vultures are often…",
+  "https://thekidshouldseethis.com/post/new-world-vultures-natures-scavengers-clean-up-crew-video",
+  "Science",
+  "https://thekidshouldseethis.com/wp-content/uploads/2026/11/maxresdefault-32.jpg",
+  1795120545
+ ],
+ [
+  "The Kid Should See This",
+  "The Voyager Golden Record: NASA’s 1977 message in a bottle to aliens",
+  "If you only had 10 photos of Earth to share with aliens far away, what ten would you pick to best represent us? What if you had 100 photos? What wonders would you choose to explain who we…",
+  "https://thekidshouldseethis.com/post/nasa-voyager-golden-record-message-to-aliens-carl-sagan",
+  "Science",
+  "https://thekidshouldseethis.com/wp-content/uploads/2026/11/voyager-golden-record-bbc-world-service-00.gif",
+  1795114678
  ],
  [
   "knowablemagazine.org",
@@ -20347,15 +20705,6 @@
     "In intact cloud forests, this highly specialized mutualism is a boon to both plants and pollinators. But in fragmented forests, it becomes a vulnerability: Research suggests that sword-billed hummingbirds don’t frequent deforested areas. Scientists speculate that may be partly because the long-tubed passionflowers that they observed in these zones often lose their nectar to “robber” species like bees, which drill into the flowers from the side, skipping pollination and draining the hummingbirds’ food source. With the connection to the passionflowers’ primary pollinator severed, at least four species of the plant have likely gone locally extinct in landscapes fragmented by forest-clearing. Those passionflower species that have evolved shorter nectar tubes, though, are more resilient. They can rely on other hummingbirds and bats for pollination, even when the habitat becomes less suitable for sword-billed hummingbirds."
    ]
   ]
- ],
- [
-  "The Kid Should See This",
-  "A media literacy lesson from 1076: What does the Bayeux Tapestry leave out?",
-  "A media literacy lesson from 1076: What does the Bayeux Tapestry leave out? The Kid Should See This",
-  "https://thekidshouldseethis.com/post/media-literacy-lesson-bayeux-tapestry-video",
-  "Science",
-  "https://thekidshouldseethis.com/wp-content/uploads/2026/10/maxresdefault-67-e1794608735174.jpg",
-  1794816000
  ],
  [
   "NPR Space",
@@ -20749,15 +21098,6 @@
   ]
  ],
  [
-  "The Kid Should See This",
-  "Wadi Al-Hitan, the Valley of the Whales: Egypt’s treasure trove of whale fossils",
-  "Wadi Al-Hitan, the Valley of the Whales: Egypt’s treasure trove of whale fossils The Kid Should See This",
-  "https://thekidshouldseethis.com/post/wadi-al-hitan-valley-of-the-whales-egypt-fossils",
-  "Science",
-  "",
-  1793779200
- ],
- [
   "Biographic",
   "Without USAID, Guatemala’s Forest Stewards Search for Sustainability",
   "Communities in the Maya Biosphere Reserve are figuring out new ways to fund their work and protect their forest after losing key funding.",
@@ -20841,22 +21181,13 @@
   ]
  ],
  [
-  "The Kid Should See This",
-  "Marigolds, the flower guiding the dead home",
-  "Marigolds, the flower guiding the dead home The Kid Should See This",
-  "https://thekidshouldseethis.com/post/marigolds-flower-dia-de-los-muertos-video",
-  "Science",
-  "https://thekidshouldseethis.com/wp-content/uploads/2026/11/maxresdefault-1.jpg",
-  1793606400
- ],
- [
   "Type Fighter II",
   "Type Fighter II",
   "Learn touch typing in a free typing game. Type what is on screen to land hits, and pick up the keys a few at a time over five leagues. Play in your browser.",
   "https://typefighter2.com/",
   "Games",
   "https://typefighter2.com/releases/20261129T114723Z-06b8955329eb-80b76d94/assets/extras/social-card.png",
-  1795963000
+  1795963584
  ],
  [
   "Word Search Rush",
@@ -20865,43 +21196,7 @@
   "https://gamefinity.io/game/word-search-rush",
   "Games",
   "https://cdn.gamefinity.org/word-search-rush/media/ddaf826ff47925fe/og.jpg",
-  1795963000
- ],
- [
-  "Glider",
-  "Glider",
-  "Play Glider, a free 3D paper airplane game. Explore endless biomes in Free Roam, fly through rings and unlock gliders. Play on mobile or desktop.",
-  "https://glider.game/",
-  "Games",
-  "https://glider.game/social/glider-free-flight-v2.png",
-  1795962999
- ],
- [
-  "Quick Draw",
-  "Quick Draw",
-  "Can a neural network learn to recognize doodles? See how well it does with your drawings and help teach it, just by playing.",
-  "https://quickdraw.withgoogle.com/",
-  "Games",
-  "https://quickdraw.withgoogle.com/static/shareimg.png",
-  1795962999
- ],
- [
-  "Forest",
-  "Forest",
-  "Interactive demo of Three.js Grassworks: realistic, wind-swept WebGPU grass for Three.js. Explore an abandoned house in a forest in first person.",
-  "https://grassworks.techredux.co/forest-demo",
-  "Games",
-  "https://grassworks.techredux.co/forest-demo/og-image.jpg",
-  1795962999
- ],
- [
-  "Roadster Thrust",
-  "Roadster Thrust",
-  "Tap the button below for the full story.",
-  "https://bkhan23544.github.io/roadster-thrust-lab/",
-  "Games",
-  "",
-  1795962999
+  1795963584
  ],
  [
   "Daily Trivia",
@@ -20910,7 +21205,7 @@
   "https://www.bored.com/arcade/daily-trivia/",
   "Games",
   "https://www.bored.com/arcade/daily-trivia/thumbnail.webp",
-  1795962999
+  1795963583
  ],
  [
   "History",
@@ -20919,7 +21214,43 @@
   "https://hisorty.app/",
   "Games",
   "https://hisorty.app/og.jpg",
-  1795962999
+  1795963583
+ ],
+ [
+  "Glider",
+  "Glider",
+  "Play Glider, a free 3D paper airplane game. Explore endless biomes in Free Roam, fly through rings and unlock gliders. Play on mobile or desktop.",
+  "https://glider.game/",
+  "Games",
+  "https://glider.game/social/glider-free-flight-v2.png",
+  1795963582
+ ],
+ [
+  "Quick Draw",
+  "Quick Draw",
+  "Can a neural network learn to recognize doodles? See how well it does with your drawings and help teach it, just by playing.",
+  "https://quickdraw.withgoogle.com/",
+  "Games",
+  "https://quickdraw.withgoogle.com/static/shareimg.png",
+  1795963582
+ ],
+ [
+  "Forest",
+  "Forest",
+  "Interactive demo of Three.js Grassworks: realistic, wind-swept WebGPU grass for Three.js. Explore an abandoned house in a forest in first person.",
+  "https://grassworks.techredux.co/forest-demo",
+  "Games",
+  "https://grassworks.techredux.co/forest-demo/og-image.jpg",
+  1795963582
+ ],
+ [
+  "Roadster Thrust",
+  "Roadster Thrust",
+  "Tap the button below for the full story.",
+  "https://bkhan23544.github.io/roadster-thrust-lab/",
+  "Games",
+  "",
+  1795963582
  ],
  [
   "Firewood Chop",
@@ -20928,7 +21259,7 @@
   "https://screen.toys/firewood/",
   "Games",
   "",
-  1795962998
+  1795963581
  ],
  [
   "Elastic Man",
@@ -20937,7 +21268,7 @@
   "https://www.adultswim.com/etcetera/elastic-man",
   "Games",
   "https://i.cdn.turner.com/adultswim/big/img/2019/05/08/adult-swim.jpg",
-  1795962998
+  1795963581
  ],
  [
   "Nuke Simulation",
@@ -20946,34 +21277,7 @@
   "https://nukesimulation.com/",
   "Games",
   "https://nukesimulation.com/og-image.png",
-  1795962998
- ],
- [
-  "Spend Elon’s Money",
-  "Spend Elon’s Money",
-  "Tap the button below to play.",
-  "https://neal.fun/spend-elon/",
-  "Games",
-  "",
-  1795962997
- ],
- [
-  "Battle Draw",
-  "Battle Draw",
-  "Tap the button below to play.",
-  "https://neal.fun/battle-draw/",
-  "Games",
-  "",
-  1795962997
- ],
- [
-  "Wobble Tower",
-  "Wobble Tower",
-  "Drop blocks from a swinging crane and stack them as high as you can. Real physics means the tower wobbles, sways in the wind and can topple. How many metres can you reach?",
-  "https://www.bored.com/arcade/wobble-tower/",
-  "Games",
-  "https://www.bored.com/arcade/wobble-tower/thumbnail.webp",
-  1795962997
+  1795963581
  ],
  [
   "Pour Point",
@@ -20982,7 +21286,7 @@
   "https://www.bored.com/arcade/pour-point/",
   "Games",
   "https://www.bored.com/arcade/pour-point/thumbnail.webp",
-  1795962997
+  1795963580
  ],
  [
   "Tennis",
@@ -20991,7 +21295,7 @@
   "https://www.bored.com/arcade/tennis/",
   "Games",
   "https://www.bored.com/arcade/tennis/thumbnail.webp",
-  1795962997
+  1795963580
  ],
  [
   "Sty Scraper",
@@ -21000,7 +21304,7 @@
   "https://vole.wtf/styscraper/",
   "Games",
   "https://vole.wtf/styscraper/social.jpg",
-  1795962997
+  1795963580
  ],
  [
   "Stack Slice",
@@ -21009,7 +21313,7 @@
   "https://www.bored.com/arcade/stack-slice/",
   "Games",
   "https://www.bored.com/arcade/stack-slice/thumbnail.webp",
-  1795962997
+  1795963580
  ],
  [
   "Penga",
@@ -21018,7 +21322,7 @@
   "https://vole.wtf/penga/",
   "Games",
   "https://vole.wtf/penga/social.jpg?v=2",
-  1795962997
+  1795963580
  ],
  [
   "One Stroke",
@@ -21027,7 +21331,7 @@
   "https://gamefinity.io/game/one-stroke",
   "Games",
   "https://cdn.gamefinity.org/one-stroke/media/081e0ecff56b816d/og.jpg",
-  1795962997
+  1795963580
  ],
  [
   "Cubicle Wreck",
@@ -21036,7 +21340,7 @@
   "https://www.bored.com/arcade/cubicle-wreck/",
   "Games",
   "https://www.bored.com/arcade/cubicle-wreck/thumbnail.webp?v=2",
-  1795962997
+  1795963580
  ],
  [
   "Rage Pit",
@@ -21045,7 +21349,34 @@
   "https://ragepitgame.com/",
   "Games",
   "",
-  1795962997
+  1795963580
+ ],
+ [
+  "Spend Elon’s Money",
+  "Spend Elon’s Money",
+  "Tap the button below to play.",
+  "https://neal.fun/spend-elon/",
+  "Games",
+  "",
+  1795963579
+ ],
+ [
+  "Battle Draw",
+  "Battle Draw",
+  "Tap the button below to play.",
+  "https://neal.fun/battle-draw/",
+  "Games",
+  "",
+  1795963579
+ ],
+ [
+  "Wobble Tower",
+  "Wobble Tower",
+  "Drop blocks from a swinging crane and stack them as high as you can. Real physics means the tower wobbles, sways in the wind and can topple. How many metres can you reach?",
+  "https://www.bored.com/arcade/wobble-tower/",
+  "Games",
+  "https://www.bored.com/arcade/wobble-tower/thumbnail.webp",
+  1795963579
  ],
  [
   "Bandcamp Daily",
