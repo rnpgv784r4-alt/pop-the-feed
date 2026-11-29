@@ -328,6 +328,56 @@ def discover(home):
                 return [urllib.parse.urljoin(home, html.unescape(h.group(1)))]
     return []
 
+PLAYLIST_RE = re.compile(r"youtube\.com/playlist\?[^\s]*?list=([A-Za-z0-9_-]{10,})", re.I)
+
+def _walk(o, key):
+    """Every dict under o that has the given key (YouTube's page data is deeply nested)."""
+    if isinstance(o, dict):
+        if key in o:
+            yield o[key]
+        for v in o.values():
+            yield from _walk(v, key)
+    elif isinstance(o, list):
+        for v in o:
+            yield from _walk(v, key)
+
+def yt_playlist(name, pid, cat):
+    """A YouTube playlist: one story per video, in the playlist's own order, so the app can hand them out one at a time, in order."""
+    vids = []
+    try:
+        req = urllib.request.Request("https://www.youtube.com/playlist?list=%s&hl=en" % pid,
+                                     headers=dict(UA, **{"Cookie": "CONSENT=YES+1; SOCS=CAI", "Accept-Language": "en-US,en;q=0.9"}))
+        page = urllib.request.urlopen(req, timeout=25).read().decode("utf-8", "ignore")
+        m = re.search(r"var ytInitialData\s*=\s*(\{.*?\});\s*</script>", page, re.S)
+        if m:
+            for r in _walk(json.loads(m.group(1)), "playlistVideoRenderer"):
+                vid = r.get("videoId")
+                t = "".join(x.get("text", "") for x in (r.get("title", {}) or {}).get("runs", []))
+                if vid and t and not t.startswith("[") and vid not in [v[0] for v in vids]:
+                    vids.append((vid, t))
+    except Exception as e:
+        print("  playlist page failed", pid, e)
+    if not vids:
+        try:
+            feed = urllib.request.urlopen(urllib.request.Request("https://www.youtube.com/feeds/videos.xml?playlist_id=" + pid, headers=UA), timeout=25).read().decode("utf-8", "ignore")
+            ents = []
+            for ent in re.findall(r"<entry>(.*?)</entry>", feed, re.S):
+                v = re.search(r"<yt:videoId>([^<]+)", ent)
+                t = re.search(r"<title>([^<]*)", ent)
+                d = re.search(r"<published>([^<]+)", ent)
+                if v and t:
+                    ents.append((d.group(1) if d else "", v.group(1), html.unescape(t.group(1))))
+            vids = [(v, t) for _, v, t in sorted(ents)]   # oldest first
+            print("  playlist: used the 15-video feed for", pid)
+        except Exception as e:
+            print("  playlist feed failed", pid, e)
+    now = int(time.time())
+    out = []
+    for k, (vid, t) in enumerate(vids, 1):
+        out.append([name, t, "Video %d of %d in %s." % (k, len(vids), name), "https://www.youtube.com/watch?v=" + vid, cat,
+                    "https://i.ytimg.com/vi/%s/hqdefault.jpg" % vid, now - k, [], {"series": pid, "seq": k, "of": len(vids)}])
+    return out
+
 def pick(stories):
     """Keep the newest PER_CAT stories in each category, spread across sites."""
     seen, titles, uniq = set(), set(), []
@@ -337,6 +387,9 @@ def pick(stories):
             seen.add(s[3])
             titles.add(k)
             uniq.append(s)
+    # playlist videos are never cut by age or per-site limits: the app hands them out one at a time, in order
+    ser = [s for s in uniq if len(s) > 8 and isinstance(s[8], dict) and s[8].get("series")]
+    uniq = [s for s in uniq if not (len(s) > 8 and isinstance(s[8], dict) and s[8].get("series"))]
     final = []
     for cat in CATS:
         # stories with a Reader view (full text in the feed) come first, newest first within each group
@@ -357,6 +410,7 @@ def pick(stories):
                 break
             if s not in chosen:
                 chosen.append(s)
+        chosen = [s for s in ser if s[4] == cat] + chosen
         final += sorted(chosen, key=lambda s: -s[6])
     return final
 
@@ -770,6 +824,12 @@ def main():
     for name, home, feeds, cat in sites:
         FEED_CAP = GAMES_MAX if cat == GAMES_CAT else PER_FEED
         got = []
+        pm = PLAYLIST_RE.search(" ".join([str(home or "")] + [str(f) for f in (feeds or [])]))
+        if pm:
+            got = yt_playlist(name, pm.group(1), cat)
+            print(name, len(got), "(YouTube playlist)")
+            stories += got
+            continue
         if cat == GAMES_CAT and not feeds and home:
             # no feed address given: the site itself is the game, so one card that opens it
             got = [game_story(name, home)]
