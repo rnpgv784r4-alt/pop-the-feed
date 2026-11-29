@@ -394,6 +394,15 @@
   ]
  ],
  [
+  "Britannica",
+  "Claude Monet - Impressionist, Paintings, Art",
+  "Tap the button below for the full story.",
+  "https://www.britannica.com/biography/Claude-Monet/First-Impressionist-paintings",
+  "Art",
+  "",
+  1795950107
+ ],
+ [
   "Inquirer.com",
   "Duchamp said art can be anything. So we walked through Philadelphia to see if that's true.",
   "Duchamp said art can be anything. So we walked through Philadelphia to see if that’s true.",
@@ -401,15 +410,6 @@
   "Art",
   "https://www.inquirer.com/resizer/v2/M2ANODIPINGCHICVLF2FO2WY4I.jpg?auth=57527e4c6b8b1267ea0f932bd1de76e3c6dddf37500d1a893f267106f51a2d70&width=1920&height=1280&smart=true",
   1795950060
- ],
- [
-  "Search: Joy Division",
-  "Peter Hook & The Light announce 2027 UK tour playing Joy Division's ‘Unknown Pleasures’ and ‘Closer’ in full…",
-  "Peter Hook & The Light announce 2027 UK tour playing Joy Division's ‘Unknown Pleasures’ and ‘Closer’ in full NME",
-  "https://www.nme.com/news/music/peter-hook-the-light-announce-2027-uk-tour-playing-joy-divisions-unknown-pleasures-and-closer-in-full-3977208",
-  "Art",
-  "https://www.nme.com/wp-content/uploads/2026/11/peter_hook_light.jpg",
-  1795948627
  ],
  [
   "NPR Culture",
@@ -687,15 +687,6 @@
   ]
  ],
  [
-  "Far Out Magazine",
-  "The five best songs ever written about New Jersey",
-  "Few states in America have such a distinct pride as New Jersey, and those who were born and/or got their start in the state are forever tied to its history.",
-  "https://faroutmagazine.co.uk/five-best-songs-written-about-new-jersey/",
-  "Art",
-  "https://cdn1.faroutmagazine.co.uk/uploads/1/2026/11/The-five-best-songs-ever-written-about-New-Jersey-Far-Out-Magazine.jpg",
-  1795905000
- ],
- [
   "Spectrum Culture",
   "Interview: Peter Hook of Joy Division, New Order and The Light",
   "\"At my age, when people come up to me and they're 16 or 20 years old, and they go, 'What was Ian Curtis like? What was he like?' And I'm thinking, he was just like you.\"",
@@ -883,6 +874,15 @@
   "Art",
   "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/11/john-carpenter-william-shatner.jpeg?w=564",
   1795874543
+ ],
+ [
+  "Artnet",
+  "Jean-Pierre Leloir",
+  "Tap the button below for the full story.",
+  "https://www.artnet.com/artists/jean-pierre-leloir/tom-waits-enregistrement-de-l%C3%A9mission-chorus-DRcrdFMU-vWVg6jaQByURw2",
+  "Art",
+  "",
+  1795873998
  ],
  [
   "mymodernmet.com",
@@ -1140,6 +1140,15 @@
   1795860060
  ],
  [
+  "Britannica",
+  "Claude Monet - Impressionism, Paintings, Art",
+  "Tap the button below for the full story.",
+  "https://www.britannica.com/biography/Claude-Monet/Last-years",
+  "Art",
+  "",
+  1795852800
+ ],
+ [
   "thequietus.com",
   "Paperback Writers: Why Do Rock Stars Make Terrible Novelists?",
   "The Go-Betweens' Robert Forster has a novel out – it joins a wretched parade of books by pop musicians hellbent on parlaying their fame in the publishing world, says W.B. Gooderham Earlier…",
@@ -1308,15 +1317,6 @@
     "It’s certainly the case that most digital technology in general lacks the sort of aging that things such as paperback books, and leather wallets, and cloth baseball hats show over time. Most modern devices die or are replaced before they might even begin to show such wear, and are designed to minimize it in the first place. A laptop can evidence some use if you rest your palms on it for years, and AirPods may go a bit yellow, but that’s certainly not the same as a notebook lovingly dinged and thumbed through. One adjacent quality I do appreciate, however, is the temporary burn-in of text on e-ink devices. The one seen here is a Boox Go, a black and white version. I was close to the end of Middlemarch when I saw the accumulated text of several previous screens overlayed under the start of a new chapter. I could make out familiar words and phrases, and the blur was like that of objects passing by the side of a fast-moving car."
    ]
   ]
- ],
- [
-  "Search: David Byrne",
-  "David Byrne On Getting Into Character As Elon Musk For Song \"Let Me Sell You A Dream\" Read more below. -…",
-  "David Byrne On Getting Into Character As Elon Musk For Song \"Let Me Sell You A Dream\" Read more below. Facebook",
-  "https://www.facebook.com/deadline/photos/david-byrne-on-getting-into-character-as-elon-musk-for-song-let-me-sell-you-a-dr/1505356674798001/",
-  "Art",
-  "",
-  1795827619
  ],
  [
   "A Closer Listen",
@@ -5029,227 +5029,1097 @@
  ],
  [
   "Mei Time’s Japanese Travel Vlog",
-  "Spring in a Charming Lakeside Town of Otsu, Shiga 🌊 1 Station from Kyoto | Japan Travel Vlog",
-  "Video 1 of 15 in Mei Time’s Japanese Travel Vlog.",
-  "https://www.youtube.com/watch?v=JMIa7AyBKX4",
+  "4 days in Sapa, Vietnam 🌾 rice terraces, cozy cafés & mountain village life",
+  "Video 1 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=YyPJDVQ4Cu8",
   "Entertainment",
-  "https://i.ytimg.com/vi/JMIa7AyBKX4/hqdefault.jpg",
-  1795963672,
+  "https://i.ytimg.com/vi/YyPJDVQ4Cu8/hqdefault.jpg",
+  1795964056,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
    "seq": 1,
-   "of": 15
-  }
- ],
- [
-  "Mei Time’s Japanese Travel Vlog",
-  "Spring on Japan’s Only Inhabited Lake Island 🌸 Okishima Island, Shiga | Japan Travel vlog",
-  "Video 2 of 15 in Mei Time’s Japanese Travel Vlog.",
-  "https://www.youtube.com/watch?v=LIrT4MTo7Nc",
-  "Entertainment",
-  "https://i.ytimg.com/vi/LIrT4MTo7Nc/hqdefault.jpg",
-  1795963671,
-  [],
-  {
-   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
-   "seq": 2,
-   "of": 15
-  }
- ],
- [
-  "Mei Time’s Japanese Travel Vlog",
-  "4 Days in Tainan 🇹🇼 Exploring Taiwan’s Oldest City (Tree House, Hidden Alleys & Local Food)",
-  "Video 3 of 15 in Mei Time’s Japanese Travel Vlog.",
-  "https://www.youtube.com/watch?v=6BlDivAdYio",
-  "Entertainment",
-  "https://i.ytimg.com/vi/6BlDivAdYio/hqdefault.jpg",
-  1795963670,
-  [],
-  {
-   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
-   "seq": 3,
-   "of": 15
-  }
- ],
- [
-  "Mei Time’s Japanese Travel Vlog",
-  "Exploring the Tea Fields of Wazuka, Kyoto 🌱 Home of Uji Tea | Rural Japan",
-  "Video 4 of 15 in Mei Time’s Japanese Travel Vlog.",
-  "https://www.youtube.com/watch?v=ZdLlMyEO-Sw",
-  "Entertainment",
-  "https://i.ytimg.com/vi/ZdLlMyEO-Sw/hqdefault.jpg",
-  1795963669,
-  [],
-  {
-   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
-   "seq": 4,
-   "of": 15
-  }
- ],
- [
-  "Mei Time’s Japanese Travel Vlog",
-  "A Nostalgic Seaside Town 🌊 Tomonoura, Hiroshima | Ghibli’s Real-Life Ponyo Inspiration | Japan Vlog",
-  "Video 5 of 15 in Mei Time’s Japanese Travel Vlog.",
-  "https://www.youtube.com/watch?v=Jov6TZ7U-Pw",
-  "Entertainment",
-  "https://i.ytimg.com/vi/Jov6TZ7U-Pw/hqdefault.jpg",
-  1795963668,
-  [],
-  {
-   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
-   "seq": 5,
-   "of": 15
-  }
- ],
- [
-  "Mei Time’s Japanese Travel Vlog",
-  "seaside summer days in Japan 🐈 | Ogijima Cat Island & Takamatsu",
-  "Video 6 of 15 in Mei Time’s Japanese Travel Vlog.",
-  "https://www.youtube.com/watch?v=UJiI0eHQRnk",
-  "Entertainment",
-  "https://i.ytimg.com/vi/UJiI0eHQRnk/hqdefault.jpg",
-  1795963667,
-  [],
-  {
-   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
-   "seq": 6,
-   "of": 15
-  }
- ],
- [
-  "Mei Time’s Japanese Travel Vlog",
-  "Nostalgic Japan Summer 🌊 Seaside Village, Ancient Tree & Island Life | Shodoshima 2-Day Escape",
-  "Video 7 of 15 in Mei Time’s Japanese Travel Vlog.",
-  "https://www.youtube.com/watch?v=a8Tb2k8AuDQ",
-  "Entertainment",
-  "https://i.ytimg.com/vi/a8Tb2k8AuDQ/hqdefault.jpg",
-  1795963666,
-  [],
-  {
-   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
-   "seq": 7,
-   "of": 15
-  }
- ],
- [
-  "Mei Time’s Japanese Travel Vlog",
-  "Kyoto in the rain 🌧️ temples, mossy gardens, hidden forest & cozy tea houses",
-  "Video 8 of 15 in Mei Time’s Japanese Travel Vlog.",
-  "https://www.youtube.com/watch?v=U_17EqTHUIo",
-  "Entertainment",
-  "https://i.ytimg.com/vi/U_17EqTHUIo/hqdefault.jpg",
-  1795963665,
-  [],
-  {
-   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
-   "seq": 8,
-   "of": 15
-  }
- ],
- [
-  "Mei Time’s Japanese Travel Vlog",
-  "Escape the Kyoto summer heat 🌿 Kibune & Gion Festival night | Japan travel vlog",
-  "Video 9 of 15 in Mei Time’s Japanese Travel Vlog.",
-  "https://www.youtube.com/watch?v=HWhRBA-BKFA",
-  "Entertainment",
-  "https://i.ytimg.com/vi/HWhRBA-BKFA/hqdefault.jpg",
-  1795963664,
-  [],
-  {
-   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
-   "seq": 9,
-   "of": 15
-  }
- ],
- [
-  "Mei Time’s Japanese Travel Vlog",
-  "Summer days in Matsumoto, Nagano 🌿 old streets, castle town & local cafés | Japan Travel Vlog",
-  "Video 10 of 15 in Mei Time’s Japanese Travel Vlog.",
-  "https://www.youtube.com/watch?v=Q5itZPTiZ9g",
-  "Entertainment",
-  "https://i.ytimg.com/vi/Q5itZPTiZ9g/hqdefault.jpg",
-  1795963663,
-  [],
-  {
-   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
-   "seq": 10,
-   "of": 15
-  }
- ],
- [
-  "Mei Time’s Japanese Travel Vlog",
-  "Mononoke Forest & real-life “Your Name” lake 🌱 2 days in Nagano | Japan travel vlog",
-  "Video 11 of 15 in Mei Time’s Japanese Travel Vlog.",
-  "https://www.youtube.com/watch?v=phsorPotl5Q",
-  "Entertainment",
-  "https://i.ytimg.com/vi/phsorPotl5Q/hqdefault.jpg",
-  1795963662,
-  [],
-  {
-   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
-   "seq": 11,
-   "of": 15
-  }
- ],
- [
-  "Mei Time’s Japanese Travel Vlog",
-  "Exploring Kiso Valley by local train 🚃 Nakasendo | Narai-juku & Tsumago-juku | Japan travel vlog",
-  "Video 12 of 15 in Mei Time’s Japanese Travel Vlog.",
-  "https://www.youtube.com/watch?v=PyFx4kS7xJM",
-  "Entertainment",
-  "https://i.ytimg.com/vi/PyFx4kS7xJM/hqdefault.jpg",
-  1795963661,
-  [],
-  {
-   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
-   "seq": 12,
-   "of": 15
-  }
- ],
- [
-  "Mei Time’s Japanese Travel Vlog",
-  "Exploring the crystal-clear waters of Atera Valley, Nagano 💦 Japan travel vlog",
-  "Video 13 of 15 in Mei Time’s Japanese Travel Vlog.",
-  "https://www.youtube.com/watch?v=X74TQ1UMLxo",
-  "Entertainment",
-  "https://i.ytimg.com/vi/X74TQ1UMLxo/hqdefault.jpg",
-  1795963660,
-  [],
-  {
-   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
-   "seq": 13,
-   "of": 15
+   "of": 73
   }
  ],
  [
   "Mei Time’s Japanese Travel Vlog",
   "A week in Hanoi 🇻🇳 local cafés, street food & a countryside day trip | Vietnam travel vlog",
-  "Video 14 of 15 in Mei Time’s Japanese Travel Vlog.",
+  "Video 2 of 73 in Mei Time’s Japanese Travel Vlog.",
   "https://www.youtube.com/watch?v=3JoKXPO2-L8",
   "Entertainment",
   "https://i.ytimg.com/vi/3JoKXPO2-L8/hqdefault.jpg",
-  1795963659,
+  1795964055,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
-   "seq": 14,
-   "of": 15
+   "seq": 2,
+   "of": 73
   }
  ],
  [
   "Mei Time’s Japanese Travel Vlog",
-  "4 days in Sapa, Vietnam 🌾 rice terraces, cozy cafés & mountain village life",
-  "Video 15 of 15 in Mei Time’s Japanese Travel Vlog.",
-  "https://www.youtube.com/watch?v=YyPJDVQ4Cu8",
+  "Exploring the crystal-clear waters of Atera Valley, Nagano 💦 Japan travel vlog",
+  "Video 3 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=X74TQ1UMLxo",
   "Entertainment",
-  "https://i.ytimg.com/vi/YyPJDVQ4Cu8/hqdefault.jpg",
-  1795963658,
+  "https://i.ytimg.com/vi/X74TQ1UMLxo/hqdefault.jpg",
+  1795964054,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 3,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "Exploring Kiso Valley by local train 🚃 Nakasendo | Narai-juku & Tsumago-juku | Japan travel vlog",
+  "Video 4 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=PyFx4kS7xJM",
+  "Entertainment",
+  "https://i.ytimg.com/vi/PyFx4kS7xJM/hqdefault.jpg",
+  1795964053,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 4,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "Mononoke Forest & real-life “Your Name” lake 🌱 2 days in Nagano | Japan travel vlog",
+  "Video 5 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=phsorPotl5Q",
+  "Entertainment",
+  "https://i.ytimg.com/vi/phsorPotl5Q/hqdefault.jpg",
+  1795964052,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 5,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "Summer days in Matsumoto, Nagano 🌿 old streets, castle town & local cafés | Japan Travel Vlog",
+  "Video 6 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=Q5itZPTiZ9g",
+  "Entertainment",
+  "https://i.ytimg.com/vi/Q5itZPTiZ9g/hqdefault.jpg",
+  1795964051,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 6,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "Escape the Kyoto summer heat 🌿 Kibune & Gion Festival night | Japan travel vlog",
+  "Video 7 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=HWhRBA-BKFA",
+  "Entertainment",
+  "https://i.ytimg.com/vi/HWhRBA-BKFA/hqdefault.jpg",
+  1795964050,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 7,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "Kyoto in the rain 🌧️ temples, mossy gardens, hidden forest & cozy tea houses",
+  "Video 8 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=U_17EqTHUIo",
+  "Entertainment",
+  "https://i.ytimg.com/vi/U_17EqTHUIo/hqdefault.jpg",
+  1795964049,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 8,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "Nostalgic Japan Summer 🌊 Seaside Village, Ancient Tree & Island Life | Shodoshima 2-Day Escape",
+  "Video 9 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=a8Tb2k8AuDQ",
+  "Entertainment",
+  "https://i.ytimg.com/vi/a8Tb2k8AuDQ/hqdefault.jpg",
+  1795964048,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 9,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "seaside summer days in Japan 🐈 | Ogijima Cat Island & Takamatsu",
+  "Video 10 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=UJiI0eHQRnk",
+  "Entertainment",
+  "https://i.ytimg.com/vi/UJiI0eHQRnk/hqdefault.jpg",
+  1795964047,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 10,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "A Nostalgic Seaside Town 🌊 Tomonoura, Hiroshima | Ghibli’s Real-Life Ponyo Inspiration | Japan Vlog",
+  "Video 11 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=Jov6TZ7U-Pw",
+  "Entertainment",
+  "https://i.ytimg.com/vi/Jov6TZ7U-Pw/hqdefault.jpg",
+  1795964046,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 11,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "Exploring the Tea Fields of Wazuka, Kyoto 🌱 Home of Uji Tea | Rural Japan",
+  "Video 12 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=ZdLlMyEO-Sw",
+  "Entertainment",
+  "https://i.ytimg.com/vi/ZdLlMyEO-Sw/hqdefault.jpg",
+  1795964045,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 12,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "4 Days in Tainan 🇹🇼 Exploring Taiwan’s Oldest City (Tree House, Hidden Alleys & Local Food)",
+  "Video 13 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=6BlDivAdYio",
+  "Entertainment",
+  "https://i.ytimg.com/vi/6BlDivAdYio/hqdefault.jpg",
+  1795964044,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 13,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "Spring on Japan’s Only Inhabited Lake Island 🌸 Okishima Island, Shiga | Japan Travel vlog",
+  "Video 14 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=LIrT4MTo7Nc",
+  "Entertainment",
+  "https://i.ytimg.com/vi/LIrT4MTo7Nc/hqdefault.jpg",
+  1795964043,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 14,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "Spring in a Charming Lakeside Town of Otsu, Shiga 🌊 1 Station from Kyoto | Japan Travel Vlog",
+  "Video 15 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=JMIa7AyBKX4",
+  "Entertainment",
+  "https://i.ytimg.com/vi/JMIa7AyBKX4/hqdefault.jpg",
+  1795964042,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
    "seq": 15,
-   "of": 15
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "4 Days in Taipei 🌿 Tamsui, Cat Village, Jiufen, Gardens & Local Food | Taiwan Travel Vlog",
+  "Video 16 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=kW7nT6nctVo",
+  "Entertainment",
+  "https://i.ytimg.com/vi/kW7nT6nctVo/hqdefault.jpg",
+  1795964041,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 16,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "KYOTO in Heavy Snow ❄️ Winter Train Trip to Rural Kyoto (Kurama, Yase & Ohara) | Japan Travel Vlog",
+  "Video 17 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=dd-Fy3LHJF8",
+  "Entertainment",
+  "https://i.ytimg.com/vi/dd-Fy3LHJF8/hqdefault.jpg",
+  1795964040,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 17,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "Winter in Aomori 🍎 Snowy Oirase Gorge, Cozy Stay & Art in Towada | Japan Travel Vlog",
+  "Video 18 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=vMhZnI1N7OA",
+  "Entertainment",
+  "https://i.ytimg.com/vi/vMhZnI1N7OA/hqdefault.jpg",
+  1795964039,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 18,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "A Snowy Trip to Aomori 🍎 Rural Winter & Onsen Ryokan Stay in Northern Japan | Travel Vlog",
+  "Video 19 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=wLn1jEQqEMc",
+  "Entertainment",
+  "https://i.ytimg.com/vi/wLn1jEQqEMc/hqdefault.jpg",
+  1795964038,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 19,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "3 Days in Tokyo 🌳 Discovering retro neighborhoods: Jimbocho, Yanaka, Asakusa, Shimokitazawa",
+  "Video 20 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=Xqwu0Wx4fIQ",
+  "Entertainment",
+  "https://i.ytimg.com/vi/Xqwu0Wx4fIQ/hqdefault.jpg",
+  1795964037,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 20,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "Osaka’s Retro Neighborhood 🌿 Nakatsu | Cafés, Quiet Alleys & Sunset Views",
+  "Video 21 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=59F4FJU6gBE",
+  "Entertainment",
+  "https://i.ytimg.com/vi/59F4FJU6gBE/hqdefault.jpg",
+  1795964036,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 21,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "Japan’s Hidden Village 🌿 2 days in TENKAWA | from Mitarai Valley to Dorogawa Onsen",
+  "Video 22 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=O4j-ZA9kYFI",
+  "Entertainment",
+  "https://i.ytimg.com/vi/O4j-ZA9kYFI/hqdefault.jpg",
+  1795964035,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 22,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "Local Train Trip 🍁 2 Days in Shiga, Kyoto’s Quiet Neighbor",
+  "Video 23 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=usbzVo8lxB0",
+  "Entertainment",
+  "https://i.ytimg.com/vi/usbzVo8lxB0/hqdefault.jpg",
+  1795964034,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 23,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "Inside Japanese Houses 🏡 & Cozy Autumn Day in KYOTO",
+  "Video 24 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=HRs0vrCm84M",
+  "Entertainment",
+  "https://i.ytimg.com/vi/HRs0vrCm84M/hqdefault.jpg",
+  1795964033,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 24,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "Autumn in KYOTO 🍁 A peaceful day in Uji’s matcha town | Japan Travel Vlog",
+  "Video 25 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=hCXm09-UCbU",
+  "Entertainment",
+  "https://i.ytimg.com/vi/hCXm09-UCbU/hqdefault.jpg",
+  1795964032,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 25,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "2 days exploring OSAKA’s unique & hidden spots 🌳 Japan Travel Vlog",
+  "Video 26 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=qeWiAHSG5E4",
+  "Entertainment",
+  "https://i.ytimg.com/vi/qeWiAHSG5E4/hqdefault.jpg",
+  1795964031,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 26,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "KYOTO in Autumn 🍁 quiet corners in busy Arashiyama | Japan Travel Vlog",
+  "Video 27 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=cJsKLFrBug4",
+  "Entertainment",
+  "https://i.ytimg.com/vi/cJsKLFrBug4/hqdefault.jpg",
+  1795964030,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 27,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "Behind Nara Deer Park 🦌 Sacred Forest & Old House Cafés | Japan Travel Vlog",
+  "Video 28 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=F8qnptkH2Ao",
+  "Entertainment",
+  "https://i.ytimg.com/vi/F8qnptkH2Ao/hqdefault.jpg",
+  1795964029,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 28,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "Finding Japan’s Retro Vibes & Nature in KOBE 🌿 | Travel Vlog",
+  "Video 29 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=PM3joQKKxvU",
+  "Entertainment",
+  "https://i.ytimg.com/vi/PM3joQKKxvU/hqdefault.jpg",
+  1795964028,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 29,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "Ho Chi Minh City in 4 Days 🌿 (for cafés, food & vintage architecture)",
+  "Video 30 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=WisjwmQHPRQ",
+  "Entertainment",
+  "https://i.ytimg.com/vi/WisjwmQHPRQ/hqdefault.jpg",
+  1795964027,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 30,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "6 Days in Shanghai ☘️ (for architecture, Chinese gardens, cafés & local food)",
+  "Video 31 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=XfOEPajh0do",
+  "Entertainment",
+  "https://i.ytimg.com/vi/XfOEPajh0do/hqdefault.jpg",
+  1795964026,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 31,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "Moss Forest & Waterfalls Near Osaka & Nara 🌿 Day Trip to Akame 48 Waterfalls, Mie",
+  "Video 32 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=3lHMtaawQaQ",
+  "Entertainment",
+  "https://i.ytimg.com/vi/3lHMtaawQaQ/hqdefault.jpg",
+  1795964025,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 32,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "OSAKA Coffee Shops 🌿 (and Vintage Buildings, Japanese Garden & Retro Streets) | Japan Vlog",
+  "Video 33 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=RGqhSRTqsr8",
+  "Entertainment",
+  "https://i.ytimg.com/vi/RGqhSRTqsr8/hqdefault.jpg",
+  1795964024,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 33,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "Summer Escape to a Flower Temple and The Stone Buddha's Path in  KYOTO’s Countryside 🌿 | Japan Vlog",
+  "Video 34 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=s-z5x2aEOhk",
+  "Entertainment",
+  "https://i.ytimg.com/vi/s-z5x2aEOhk/hqdefault.jpg",
+  1795964023,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 34,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "KYOTO in the Rain 🌧️ Visiting Temples, Gardens, and Cozy Cafes | Japan Travel Vlog",
+  "Video 35 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=xVVVQjaD-pg",
+  "Entertainment",
+  "https://i.ytimg.com/vi/xVVVQjaD-pg/hqdefault.jpg",
+  1795964022,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 35,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "2 Days in Mie 🌿 Ghibli-Like Island and Japan’s charming seaside towns | Japan travel vlog",
+  "Video 36 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=50kEuC0Z4Ew",
+  "Entertainment",
+  "https://i.ytimg.com/vi/50kEuC0Z4Ew/hqdefault.jpg",
+  1795964021,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 36,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "walk through Kyoto’s countryside 🚃 exploring an abandoned railway",
+  "Video 37 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=wttTpvO69_o",
+  "Entertainment",
+  "https://i.ytimg.com/vi/wttTpvO69_o/hqdefault.jpg",
+  1795964020,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 37,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "Gotemba is more than just Outlets 🌱 Hidden Spots in Shizuoka | Japan Travel Vlog",
+  "Video 38 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=xISu9LHKWoc",
+  "Entertainment",
+  "https://i.ytimg.com/vi/xISu9LHKWoc/hqdefault.jpg",
+  1795964019,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 38,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "Staying in a Village at the Base of Mt. Fuji 🗻 Japan Travel Vlog",
+  "Video 39 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=B1AdQ_xsb_s",
+  "Entertainment",
+  "https://i.ytimg.com/vi/B1AdQ_xsb_s/hqdefault.jpg",
+  1795964018,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 39,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "Spring in Rural Nara 🌿 Traditional Towns, Ancient Ruins & Quiet Streets | Japan travel vlog",
+  "Video 40 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=-BqjW45mKKo",
+  "Entertainment",
+  "https://i.ytimg.com/vi/-BqjW45mKKo/hqdefault.jpg",
+  1795964017,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 40,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "2 Days in Hakone 🌱 Art Museum in the Forest, Mt. Fuji Views & Ancient Cedar Avenue | JAPAN VLOG",
+  "Video 41 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=K1BmX19R92w",
+  "Entertainment",
+  "https://i.ytimg.com/vi/K1BmX19R92w/hqdefault.jpg",
+  1795964016,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 41,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "2 days in KYOTO 🌸 visit Ghibli-like cafes, enjoy Spring Blooms and a lot of food | Japan Travel Vlog",
+  "Video 42 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=0DzwXhkBmz8",
+  "Entertainment",
+  "https://i.ytimg.com/vi/0DzwXhkBmz8/hqdefault.jpg",
+  1795964015,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 42,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "Rainy Day in the Old Town of Naramachi #Nara 🌧️ Abandoned Market & Machiya Cafés | Japan Vlog",
+  "Video 43 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=AKg5aGAyysM",
+  "Entertainment",
+  "https://i.ytimg.com/vi/AKg5aGAyysM/hqdefault.jpg",
+  1795964014,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 43,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "osaka in spring 🌸 chasing cherry blossoms & spring flowers",
+  "Video 44 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=Q-1ECtFffiY",
+  "Entertainment",
+  "https://i.ytimg.com/vi/Q-1ECtFffiY/hqdefault.jpg",
+  1795964013,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 44,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "KYOTO in Snow ❄️ | A Snowy Getaway to the Rural Village of Ohara | Japan Travel Vlog",
+  "Video 45 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=O12DwVf556w",
+  "Entertainment",
+  "https://i.ytimg.com/vi/O12DwVf556w/hqdefault.jpg",
+  1795964012,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 45,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "2 Days in the Water City, Gujo Hachiman, Gifu 💦 | Japanese Countryside | JAPAN TRAVEL VLOG",
+  "Video 46 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=QKLj6Ar4Gl4",
+  "Entertainment",
+  "https://i.ytimg.com/vi/QKLj6Ar4Gl4/hqdefault.jpg",
+  1795964011,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 46,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "2 Days in TAKAYAMA, Gifu ❄️ Snowy Getaway in a Peaceful Mountain Town | JAPAN TRAVEL VLOG",
+  "Video 47 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=8lV50bsFOos",
+  "Entertainment",
+  "https://i.ytimg.com/vi/8lV50bsFOos/hqdefault.jpg",
+  1795964010,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 47,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "Lost in an Anime-Like World of IKOMA #Nara 🐈 | JAPAN TRAVEL VLOG",
+  "Video 48 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=OAuHBJ9o21w",
+  "Entertainment",
+  "https://i.ytimg.com/vi/OAuHBJ9o21w/hqdefault.jpg",
+  1795964009,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 48,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "OSAKA Places We Wish We Knew Earlier 🌧️ Rainy Day in Osaka City | JAPAN VLOG",
+  "Video 49 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=bcko474BLTk",
+  "Entertainment",
+  "https://i.ytimg.com/vi/bcko474BLTk/hqdefault.jpg",
+  1795964008,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 49,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "10 Days in Taiwan 🇹🇼 Taipei, Jiufen, Sun Moon Lake, Taichung | Taiwan Travel Vlog",
+  "Video 50 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=MP7pMT6gUgA",
+  "Entertainment",
+  "https://i.ytimg.com/vi/MP7pMT6gUgA/hqdefault.jpg",
+  1795964007,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 50,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "Christmas in Osaka & Cozy Coffee Shops in Nakazakicho ❄️ walk around Osaka station | Japan Vlog",
+  "Video 51 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=qdes2934cKY",
+  "Entertainment",
+  "https://i.ytimg.com/vi/qdes2934cKY/hqdefault.jpg",
+  1795964006,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 51,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "Autumn in Kyoto 🍁 | a quiet day in the heart of the city | Japan Travel Vlog",
+  "Video 52 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=m9uVpV8LK10",
+  "Entertainment",
+  "https://i.ytimg.com/vi/m9uVpV8LK10/hqdefault.jpg",
+  1795964005,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 52,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "Quiet Places Around Deer Park 🦌 | Autumn Colors in Nara 🍁 Japan Travel Vlog",
+  "Video 53 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=RMkj6tD4wM8",
+  "Entertainment",
+  "https://i.ytimg.com/vi/RMkj6tD4wM8/hqdefault.jpg",
+  1795964004,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 53,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "Autumn in Nara 🍁 Exploring the Golden Ginkgo Trees of Tenri and a Scenic Shrine | Japan Vlog",
+  "Video 54 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=gdXSqg_wORQ",
+  "Entertainment",
+  "https://i.ytimg.com/vi/gdXSqg_wORQ/hqdefault.jpg",
+  1795964003,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 54,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "Autumn in the Countryside of KYOTO, Takao 🍁  | JAPAN TRAVEL VLOG",
+  "Video 55 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=ijkAF_UvhJA",
+  "Entertainment",
+  "https://i.ytimg.com/vi/ijkAF_UvhJA/hqdefault.jpg",
+  1795964002,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 55,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "Exploring the Quiet Side of Arashiyama #Kyoto 🍁 Japan Travel Vlog",
+  "Video 56 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=EPz7GHCPdV8",
+  "Entertainment",
+  "https://i.ytimg.com/vi/EPz7GHCPdV8/hqdefault.jpg",
+  1795964001,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 56,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "A Day in ONOMICHI 🐈 Nostalgic Seaside Town Like an Anime | JAPAN TRAVEL VLOG",
+  "Video 57 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=a_akK7Nr9qY",
+  "Entertainment",
+  "https://i.ytimg.com/vi/a_akK7Nr9qY/hqdefault.jpg",
+  1795964000,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 57,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "2 Days in OKAYAMA & KURASHIKI 🍑 Discover Japan’s Beautiful Canal Town, Japanese Garden, Crow Castle",
+  "Video 58 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=zB2LCAhkx0g",
+  "Entertainment",
+  "https://i.ytimg.com/vi/zB2LCAhkx0g/hqdefault.jpg",
+  1795963999,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 58,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "quiet side of Fushimi Inari Taisha & Kyoto's hidden bamboo forest ⛩️",
+  "Video 59 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=KBbFNoyJA48",
+  "Entertainment",
+  "https://i.ytimg.com/vi/KBbFNoyJA48/hqdefault.jpg",
+  1795963998,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 59,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "Cycling through the Japanese countryside 🌾 Explore ASUKA #Nara, the capital of ancient Japan",
+  "Video 60 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=YKlNJGiCLNs",
+  "Entertainment",
+  "https://i.ytimg.com/vi/YKlNJGiCLNs/hqdefault.jpg",
+  1795963997,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 60,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "Rainy Day in Osaka City 🌧️  hidden gem cafe in Nakazakicho 🌿 walk around Osaka station",
+  "Video 61 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=Sf9ihvL0Usk",
+  "Entertainment",
+  "https://i.ytimg.com/vi/Sf9ihvL0Usk/hqdefault.jpg",
+  1795963996,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 61,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "Summer in Ohara, a Rural Village in Kyoto ☘️ | Japan Travel Vlog",
+  "Video 62 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=9ZgT207BGiU",
+  "Entertainment",
+  "https://i.ytimg.com/vi/9ZgT207BGiU/hqdefault.jpg",
+  1795963995,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 62,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "A perfect day in #Kyoto recommended by local friends 🌿 Japan travel vlog",
+  "Video 63 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=GfeNCye40SY",
+  "Entertainment",
+  "https://i.ytimg.com/vi/GfeNCye40SY/hqdefault.jpg",
+  1795963994,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 63,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "Quiet side of OSAKA 🌿 Forest bathing in Minoh Park | Japan Travel Vlog",
+  "Video 64 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=9MdE9ohPCig",
+  "Entertainment",
+  "https://i.ytimg.com/vi/9MdE9ohPCig/hqdefault.jpg",
+  1795963993,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 64,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "Summer escape to the Japanese countryside: Murou, #Nara 🌿 | Japan Travel Vlog",
+  "Video 65 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=8RYAGvs1Q-0",
+  "Entertainment",
+  "https://i.ytimg.com/vi/8RYAGvs1Q-0/hqdefault.jpg",
+  1795963992,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 65,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "Enjoy Summer Events in Osaka 🌻 | Japan Vlog",
+  "Video 66 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=h0IzXeh0XjI",
+  "Entertainment",
+  "https://i.ytimg.com/vi/h0IzXeh0XjI/hqdefault.jpg",
+  1795963991,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 66,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "NARA is much more than just Deer Park 🌿 A Perfect Nara Day Trip",
+  "Video 67 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=LtVhEwZgvTc",
+  "Entertainment",
+  "https://i.ytimg.com/vi/LtVhEwZgvTc/hqdefault.jpg",
+  1795963990,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 67,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "3 days in Kanazawa, Ishikawa 🌱| Art, Kenroku-en, cafe hopping, library, old town | Japan Travel Vlog",
+  "Video 68 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=ZzkOw54_VrU",
+  "Entertainment",
+  "https://i.ytimg.com/vi/ZzkOw54_VrU/hqdefault.jpg",
+  1795963989,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 68,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "3 days around Shizuoka and Yamanashi for Mount Fuji Views 🗻 JAPAN TRAVEL VLOG",
+  "Video 69 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=-Dt-YuiSgfI",
+  "Entertainment",
+  "https://i.ytimg.com/vi/-Dt-YuiSgfI/hqdefault.jpg",
+  1795963988,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 69,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "Our favorite spots to enjoy Autumn in Kyoto 🍁 | Kyoto Vlog",
+  "Video 70 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=i4lJTtldg4I",
+  "Entertainment",
+  "https://i.ytimg.com/vi/i4lJTtldg4I/hqdefault.jpg",
+  1795963987,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 70,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "chasing cherry blossoms in kyoto 🌸",
+  "Video 71 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=wvA28uYwVIY",
+  "Entertainment",
+  "https://i.ytimg.com/vi/wvA28uYwVIY/hqdefault.jpg",
+  1795963986,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 71,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "Day trip to ARASHIYAMA #Kyoto 🌱 | Summer in Japan | Japan Travel Vlog",
+  "Video 72 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=HNqW1q3gNRw",
+  "Entertainment",
+  "https://i.ytimg.com/vi/HNqW1q3gNRw/hqdefault.jpg",
+  1795963985,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 72,
+   "of": 73
+  }
+ ],
+ [
+  "Mei Time’s Japanese Travel Vlog",
+  "Day Trip to UJI #kyoto to Enjoy Matcha 🍵 and Visit the Oldest Shrine ⛩️ in Japan | Trip Vlog",
+  "Video 73 of 73 in Mei Time’s Japanese Travel Vlog.",
+  "https://www.youtube.com/watch?v=6uKDf4Ygx9o",
+  "Entertainment",
+  "https://i.ytimg.com/vi/6uKDf4Ygx9o/hqdefault.jpg",
+  1795963984,
+  [],
+  {
+   "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
+   "seq": 73,
+   "of": 73
   }
  ],
  [
@@ -5906,13 +6776,13 @@
   ]
  ],
  [
-  "Mashable",
-  "Guillermo Del Toro totally shut down the Golden Globes' attempt to hurry up his speech",
-  "Don't mess with Guillermo.",
-  "https://mashable.com/article/guillermo-del-toro-golden-globes-awards-speech",
+  "Far Out",
+  "The five best songs ever written about New Jersey",
+  "The five best songs ever written about New Jersey Far Out Magazine",
+  "https://faroutmagazine.co.uk/five-best-songs-written-about-new-jersey/",
   "Entertainment",
-  "https://helios-i.mashable.com/imagery/articles/02AmHHlcYnHFKNVjXUZCQ5U/hero-image.fill.size_1200x675.v1623368362.jpg",
-  1795904500
+  "https://cdn1.faroutmagazine.co.uk/uploads/1/2026/11/The-five-best-songs-ever-written-about-New-Jersey-Far-Out-Magazine.jpg",
+  1795905000
  ],
  [
   "Collider",
@@ -5931,6 +6801,15 @@
   "Entertainment",
   "https://img.pastemagazine.com/wp-content/avuploads/2026/05/23193539/backrooms-header-feature.jpg",
   1795903400
+ ],
+ [
+  "Far Out",
+  "Stevie Nicks and James Hetfield: Two very different people, but both agree on one 1965 masterpiece",
+  "Stevie Nicks and James Hetfield: Two very different people, but both agree on one 1965 masterpiece Far Out Magazine",
+  "https://faroutmagazine.co.uk/1965-beatles-song-stevie-nicks-and-james-hetfield-both-love/",
+  "Entertainment",
+  "https://cdn1.faroutmagazine.co.uk/uploads/1/2026/11/Stevie-Nicks-James-Hetfield-Split-Far-Out-Magazine.jpg",
+  1795903200
  ],
  [
   "Loud Women",
@@ -6028,15 +6907,6 @@
   ]
  ],
  [
-  "Yahoo Sports",
-  "Erling Haaland Praises Manchester City for Squad Rebuild Work Under Hugo Viana",
-  "Aside from the most significant change at Manchester City in more than a decade in Pep Guardiola's exit after 20 trophies during his 10-year reign, those at the Etihad Stadium have also…",
-  "https://sports.yahoo.com/soccer/articles/erling-haaland-praises-manchester-city-200000854.html",
-  "Entertainment",
-  "https://s.yimg.com/lo/mysterio/api/e6ff7082419c424e2e376a6d48563f07972d78f8f237c9e850df3f2c138115ea/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcity_xtra_articles_863%2Fabfa6c3d2c177bdee6acaa56c55782ba.jpg",
-  1795896000
- ],
- [
   "Gizmodo",
   "'Hancock 2' May Actually Happen This Time",
   "'Hancock 2' May Actually Happen This Time Gizmodo",
@@ -6071,24 +6941,6 @@
   "Entertainment",
   "",
   1795888821
- ],
- [
-  "Far Out",
-  "In 2002, Martin Scorsese refused to adapt an unfilmable novel. 12 years later, it became a universally-panned…",
-  "In 2002, Martin Scorsese refused to adapt an unfilmable novel. 12 years later, it became a universally-panned flop Far Out Magazine",
-  "https://faroutmagazine.co.uk/martin-scorsese-refused-adapt-unfilmable-novel-universally-panned-flop/",
-  "Entertainment",
-  "https://cdn1.faroutmagazine.co.uk/uploads/1/2024/03/Martin-Scorsese-Director-2023-Blue-Far-Out-Magazine.jpg",
-  1795887900
- ],
- [
-  "Far Out",
-  "In 1976, Aerosmith made the nastiest album ever. They did it in “a dinghy hotel in Hell’s Kitchen”",
-  "In 1976, Aerosmith made the nastiest album ever. They did it in “a dinghy hotel in Hell’s Kitchen” Far Out Magazine",
-  "https://faroutmagazine.co.uk/1976-aerosmith-made-the-nastiest-record-ever/",
-  "Entertainment",
-  "https://cdn1.faroutmagazine.co.uk/uploads/1/2026/03/Steven-Tyler-Aerosmith-Singer-1978-Far-Out-Magazine.jpg",
-  1795887000
  ],
  [
   "Dangerous Minds",
@@ -6638,6 +7490,15 @@
   "Entertainment",
   "https://www.indiewire.com/wp-content/uploads/2026/11/MCDODYS_UV014.jpg?w=650",
   1795811400
+ ],
+ [
+  "Sports Illustrated",
+  "‘He’s Upset, I’m Upset’—Enzo Maresca Responds to Gloomy Erling Haaland Interview",
+  "Manchester City’s disappointing form has left them chasing ground in the Premier League.",
+  "https://www.si.com/soccer/not-happy-enzo-maresca-responds-gloomy-erling-haaland-interview",
+  "Entertainment",
+  "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_31,w_1024,h_576/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/voltaxMediaLibrary/mmsport/si/01m8exwrej52vwpvnmg5.jpg",
+  1795807800
  ],
  [
   "Bloody Disgusting",
@@ -9188,7 +10049,7 @@
   "https://play.js13kgames.com/virtual-war/",
   "Oddities",
   "",
-  1795963693
+  1795964074
  ],
  [
   "futilitycloset.com",
@@ -9574,15 +10435,6 @@
   1795796160
  ],
  [
-  "Canadian Geographic",
-  "A lexicon of ice",
-  "Aboard the CCGS Amundsen, the CASCADES expedition encounters the Arctic pack ice",
-  "https://canadiangeographic.ca/articles/a-lexicon-of-ice/",
-  "Oddities",
-  "https://canadiangeographic.ca/wp-content/uploads/2026/11/PERRY_Amundsen-0122-1200x800.jpg",
-  1795793011
- ],
- [
   "Boing Boing",
   "The new London Museum opens Saturday",
   "Hidden inside a looming brick roundabout , the old Museum of London never stood a chance against the British Museum and the Kensington museum quarter . After moving to a huge new…",
@@ -9599,6 +10451,15 @@
   "Oddities",
   "https://images2.minutemediacdn.com/image/upload/c_crop,w_3000,h_1687,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/voltaxMediaLibrary/mmsport/mentalfloss/01m8a76gmph60ezjmn92.jpg",
   1795784402
+ ],
+ [
+  "Magzter",
+  "No place like Rhone | Coventry Telegraph - newspaper",
+  "Tap the button below for the full story.",
+  "https://www.magzter.com/stories/newspaper/Coventry-Telegraph/NO-PLACE-LIKE-RHONE",
+  "Oddities",
+  "",
+  1795765680
  ],
  [
   "Boing Boing",
@@ -12845,15 +13706,6 @@
   1795944781
  ],
  [
-  "Ynetnews",
-  "Worker seriously injured by saw in Jerusalem",
-  "Tap the button below for the full story.",
-  "https://www.ynetnews.com/article/2ael8ssni",
-  "History",
-  "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/29/HynwJOK1Xx/HynwJOK1Xx_0_123_1280_723_0_large.jpg",
-  1795944367
- ],
- [
   "Al Jazeera",
   "Spain votes in snap election dominated by housing and immigration issues",
   "Polls open in high-stakes general election that could bring the far right into the national government.",
@@ -12861,15 +13713,6 @@
   "History",
   "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-29T081016Z_2141965864_RC2KXOABTGT8_RTRMADP_3_SPAIN-ELECTION-1795939941.jpg?resize=1920%2C1440",
   1795939482
- ],
- [
-  "Al Jazeera",
-  "Spain votes as far right eyes first government role in half a century",
-  "Socialist PM seeks new term, but polls suggest victory for conservative party, which needs far-right party to govern.",
-  "https://www.aljazeera.com/news/2026/11/29/spain-votes-as-far-right-eyes-first-government-role-in-half-a-century",
-  "History",
-  "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b0b7ca30c78-1795914915.jpg?resize=1920%2C1440",
-  1795928077
  ],
  [
   "The Times of India",
@@ -12924,6 +13767,15 @@
   "History",
   "https://www.medievalists.net/wp-content/uploads/2026/11/medieval26112801.jpg",
   1795888625
+ ],
+ [
+  "CBS News",
+  "Spain's election could bring the far-right to power for the 1st time since Franco",
+  "For decades, Spain was relatively resistant to the rise of far-right populism seen elsewhere in Europe.",
+  "https://www.cbsnews.com/news/spain-elections-pedro-sanchez-peoples-party-vox/",
+  "History",
+  "https://assets2.cbsnewsstatic.com/hub/i/r/2026/11/29/cb8f987d-3ea7-43d7-8ced-2a03764a20eb/thumbnail/1200x630/24fe8fe274ae4ea85b96237219a8feda/gettyimages-2306877466.jpg",
+  1795867200
  ],
  [
   "lithub.com",
@@ -12995,6 +13847,15 @@
     "Get cozy with these queer holiday romances • Kiran Desai and Marlon James on writing in a post-colonial context • This week in literary history, the ancient Romans make macaroni and cheese • The many ways abusers try to play victim • The relationship between Vikings and mead • What architecture has to teach about storytelling • These 11 new books are out today • Read a poem by Awuor Ouma • 5 book reviews you need to read this week • Exploring the natural world as a writer • November’s best reviewed books • When A Farewell to Arms was deemed too profane for the American public • Noëlle de Leeuw reads Gloria Steinem’s An Unexpected Life • The Ukrainian battle against Russian domination was over a century in the making"
    ]
   ]
+ ],
+ [
+  "Al Jazeera",
+  "Two visions of Spain collide as voters weigh PM Sanchez’s record",
+  "Socialist PM Sanchez seeks re-election but polls suggest conservative PP and far-right Vox could reach majority.",
+  "https://www.aljazeera.com/news/2026/11/28/two-visions-of-spain-collide-as-voters-weigh-sanchez-record",
+  "History",
+  "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b0a958205d5-1795855746.jpg?resize=1920%2C1440",
+  1795862390
  ],
  [
   "themarginalian.org",
@@ -13884,15 +14745,6 @@
   "History",
   "",
   1795681663
- ],
- [
-  "History Today",
-  "- History Today",
-  "History Today",
-  "https://www.historytoday.com/user/login?destination=/homepage",
-  "History",
-  "",
-  1795663198
  ],
  [
   "themarginalian.org",
@@ -17627,6 +18479,15 @@
   ]
  ],
  [
+  "History Today",
+  "Meredith Guthrie",
+  "Meredith Guthrie History Today",
+  "https://www.historytoday.com/author/meredith-guthrie",
+  "History",
+  "",
+  1794832433
+ ],
+ [
   "Aeon",
   "The last klavern",
   "Inside one of America’s last Ku Klux Klan halls, architects, historians and residents reckon with preserving Fort Worth’s past - by Aeon Video Watch on Aeon",
@@ -19012,6 +19873,15 @@
  ],
  [
   "Yahoo Tech",
+  "American uranium plant forced offline following cyberattack — Peninsula Energy shuts down mining operation to…",
+  "American uranium plant forced offline following cyberattack — Peninsula Energy shuts down mining operation to investigate incident Yahoo Tech",
+  "https://tech.yahoo.com/cybersecurity/articles/american-uranium-plant-forced-offline-190500003.html",
+  "Science",
+  "https://s.yimg.com/lo/mysterio/api/e667c76042cecb70a8026ba0553c4879fddc938a7ca27602a1d920c239a3c91e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftechradar_949%2F865bbbc8e0c97c4d61ee31545092b0dc.jpg",
+  1795806300
+ ],
+ [
+  "Yahoo Tech",
   "Elon Musk Predicts Massive Leap in AI Capabilities That Will Make Today’s Tech Look Like ‘Caveman Playing…",
   "Elon Musk Predicts Massive Leap in AI Capabilities That Will Make Today’s Tech Look Like ‘Caveman Playing With Sticks’ After OpenAI Reveals Intelligence Metrics Yahoo Tech",
   "https://tech.yahoo.com/ai/articles/elon-musk-predicts-massive-leap-190006143.html",
@@ -19654,15 +20524,6 @@
     "For decades, Manuel García Castro has grown corn, squash and beans to feed his family and livestock. In 2019, he followed in the footsteps of prosperous local farmers and dedicated a portion of his land in the highlands of Jalisco, western Mexico, to planting blue agave, used to make tequila. A friend persuaded him to plant 15,000 shoots on 3 hectares (7.41 acres) of his land and in other areas where his cattle grazed. García Castro would provide the labor; his friend, the capital. “We have to give it a shot to see if there’s some way to make money from something else,” was their thinking, he told Mongabay. Back then, raising livestock didn’t bring in much money and expenses were high. They invested 500,000 Mexican pesos (around $25,300) in plants, pesticides and fertilizers, not including payment for García Castro’s own labor and that of the farm worker who helped him. Four years later, in 2023, hopes of selling the blue agave began to fade. Sale prices per kilogram plunged by as much as 92% compared with those between 2017 and 2019. The business was no longer profitable in the short term. Manuel García and his partner abandoned the fields two years ago. The tequila boom Tequila has a protected designation of origin in the states of Guanajuato, Nayarit, Tamaulipas, Michoacán and Jalisco. The drink is considered a national brand and a symbol of Mexican identity. Over the past decade, the tequila industry has boosted its exports and developed premium…This article was originally published on Mongabay"
    ]
   ]
- ],
- [
-  "Yahoo Tech",
-  "Microsoft says Chinese and North Korean hacking groups are now actively using ARTEX in their attacks",
-  "Microsoft says Chinese and North Korean hacking groups are now actively using ARTEX in their attacks Yahoo Tech",
-  "https://tech.yahoo.com/cybersecurity/articles/microsoft-says-chinese-north-korean-152000006.html",
-  "Science",
-  "https://s.yimg.com/lo/mysterio/api/f661ac3a50bad5bd76dce396fe37f79d21a5b6b2e48762590670ea90a44048f0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftechradar_949%2F39b39144a41849b9f0410d1636658bfe.jpg",
-  1795706400
  ],
  [
   "Pop Sci",
@@ -21182,22 +22043,13 @@
   ]
  ],
  [
-  "Roadster Thrust",
-  "Roadster Thrust",
-  "Tap the button below for the full story.",
-  "https://bkhan23544.github.io/roadster-thrust-lab/",
-  "Games",
-  "",
-  1795963671
- ],
- [
   "Daily Trivia",
   "Daily Trivia",
   "Ten questions, one chance per day. Geography, science, pop culture, history and more. Build your daily streak, or play a themed pack: movies and TV, video games or music.",
   "https://www.bored.com/arcade/daily-trivia/",
   "Games",
   "https://www.bored.com/arcade/daily-trivia/thumbnail.webp",
-  1795963671
+  1795964055
  ],
  [
   "History",
@@ -21206,7 +22058,7 @@
   "https://hisorty.app/",
   "Games",
   "https://hisorty.app/og.jpg",
-  1795963671
+  1795964055
  ],
  [
   "Type Fighter II",
@@ -21215,7 +22067,7 @@
   "https://typefighter2.com/",
   "Games",
   "https://typefighter2.com/releases/20261129T114723Z-06b8955329eb-80b76d94/assets/extras/social-card.png",
-  1795963671
+  1795964055
  ],
  [
   "Word Search Rush",
@@ -21224,34 +22076,7 @@
   "https://gamefinity.io/game/word-search-rush",
   "Games",
   "https://cdn.gamefinity.org/word-search-rush/media/ddaf826ff47925fe/og.jpg",
-  1795963671
- ],
- [
-  "Firewood Chop",
-  "Firewood Chop",
-  "Split firewood in 3D — an interactive Three.js experience",
-  "https://screen.toys/firewood/",
-  "Games",
-  "",
-  1795963670
- ],
- [
-  "Elastic Man",
-  "Elastic Man",
-  "just random stuff - play - Elastic Man",
-  "https://www.adultswim.com/etcetera/elastic-man",
-  "Games",
-  "https://i.cdn.turner.com/adultswim/big/img/2019/05/08/adult-swim.jpg",
-  1795963670
- ],
- [
-  "Nuke Simulation",
-  "Nuke Simulation",
-  "Free educational nuke simulator in 3D. Search any city, set yield and burst height, then explore blast radius, thermal effects, fallout, and estimated casualties.",
-  "https://nukesimulation.com/",
-  "Games",
-  "https://nukesimulation.com/og-image.png",
-  1795963670
+  1795964055
  ],
  [
   "Glider",
@@ -21260,7 +22085,7 @@
   "https://glider.game/",
   "Games",
   "https://glider.game/social/glider-free-flight-v2.png",
-  1795963670
+  1795964054
  ],
  [
   "Quick Draw",
@@ -21269,7 +22094,7 @@
   "https://quickdraw.withgoogle.com/",
   "Games",
   "https://quickdraw.withgoogle.com/static/shareimg.png",
-  1795963670
+  1795964054
  ],
  [
   "Forest",
@@ -21278,88 +22103,16 @@
   "https://grassworks.techredux.co/forest-demo",
   "Games",
   "https://grassworks.techredux.co/forest-demo/og-image.jpg",
-  1795963670
+  1795964054
  ],
  [
-  "Spend Elon’s Money",
-  "Spend Elon’s Money",
-  "Tap the button below to play.",
-  "https://neal.fun/spend-elon/",
+  "Roadster Thrust",
+  "Roadster Thrust",
+  "Tap the button below for the full story.",
+  "https://bkhan23544.github.io/roadster-thrust-lab/",
   "Games",
   "",
-  1795963669
- ],
- [
-  "Battle Draw",
-  "Battle Draw",
-  "Tap the button below to play.",
-  "https://neal.fun/battle-draw/",
-  "Games",
-  "",
-  1795963669
- ],
- [
-  "Wobble Tower",
-  "Wobble Tower",
-  "Drop blocks from a swinging crane and stack them as high as you can. Real physics means the tower wobbles, sways in the wind and can topple. How many metres can you reach?",
-  "https://www.bored.com/arcade/wobble-tower/",
-  "Games",
-  "https://www.bored.com/arcade/wobble-tower/thumbnail.webp",
-  1795963669
- ],
- [
-  "Pour Point",
-  "Pour Point",
-  "Hold to pour, let go to stop, and make the surface settle right on the line. Ten pours a day from a glass of water to a swimming pool, scored out of 1,000.",
-  "https://www.bored.com/arcade/pour-point/",
-  "Games",
-  "https://www.bored.com/arcade/pour-point/thumbnail.webp",
-  1795963669
- ],
- [
-  "Tennis",
-  "Tennis",
-  "A colorful paddle game with a ladder of five bots, power shots off the paddle tip and a daily rally to share. Free, no download.",
-  "https://www.bored.com/arcade/tennis/",
-  "Games",
-  "https://www.bored.com/arcade/tennis/thumbnail.webp",
-  1795963669
- ],
- [
-  "Sty Scraper",
-  "Sty Scraper",
-  "Build a tower of junk and rise high above the muck!",
-  "https://vole.wtf/styscraper/",
-  "Games",
-  "https://vole.wtf/styscraper/social.jpg",
-  1795963669
- ],
- [
-  "Stack Slice",
-  "Stack Slice",
-  "Drop sliding blocks to build the tallest tower you can. Overhang gets sliced off and the next block shrinks. Nail the centre for a perfect and chain a combo.",
-  "https://www.bored.com/arcade/stack-slice/",
-  "Games",
-  "https://www.bored.com/arcade/stack-slice/thumbnail.webp",
-  1795963669
- ],
- [
-  "Penga",
-  "Penga",
-  "How many penguins can you save from the royal tyrant?",
-  "https://vole.wtf/penga/",
-  "Games",
-  "https://vole.wtf/penga/social.jpg?v=2",
-  1795963669
- ],
- [
-  "One Stroke",
-  "One Stroke",
-  "Draw one line and drop the marble into the cup. A free daily physics puzzle: ten new sheets every day, three lines each, and a fixed amount of ink per sheet.",
-  "https://gamefinity.io/game/one-stroke",
-  "Games",
-  "https://cdn.gamefinity.org/one-stroke/media/081e0ecff56b816d/og.jpg",
-  1795963669
+  1795964054
  ],
  [
   "Cubicle Wreck",
@@ -21368,7 +22121,7 @@
   "https://www.bored.com/arcade/cubicle-wreck/",
   "Games",
   "https://www.bored.com/arcade/cubicle-wreck/thumbnail.webp?v=2",
-  1795963669
+  1795964053
  ],
  [
   "Rage Pit",
@@ -21377,7 +22130,115 @@
   "https://ragepitgame.com/",
   "Games",
   "",
-  1795963669
+  1795964053
+ ],
+ [
+  "Firewood Chop",
+  "Firewood Chop",
+  "Split firewood in 3D — an interactive Three.js experience",
+  "https://screen.toys/firewood/",
+  "Games",
+  "",
+  1795964053
+ ],
+ [
+  "Elastic Man",
+  "Elastic Man",
+  "just random stuff - play - Elastic Man",
+  "https://www.adultswim.com/etcetera/elastic-man",
+  "Games",
+  "https://i.cdn.turner.com/adultswim/big/img/2019/05/08/adult-swim.jpg",
+  1795964053
+ ],
+ [
+  "Nuke Simulation",
+  "Nuke Simulation",
+  "Free educational nuke simulator in 3D. Search any city, set yield and burst height, then explore blast radius, thermal effects, fallout, and estimated casualties.",
+  "https://nukesimulation.com/",
+  "Games",
+  "https://nukesimulation.com/og-image.png",
+  1795964053
+ ],
+ [
+  "Sty Scraper",
+  "Sty Scraper",
+  "Build a tower of junk and rise high above the muck!",
+  "https://vole.wtf/styscraper/",
+  "Games",
+  "https://vole.wtf/styscraper/social.jpg",
+  1795964052
+ ],
+ [
+  "Stack Slice",
+  "Stack Slice",
+  "Drop sliding blocks to build the tallest tower you can. Overhang gets sliced off and the next block shrinks. Nail the centre for a perfect and chain a combo.",
+  "https://www.bored.com/arcade/stack-slice/",
+  "Games",
+  "https://www.bored.com/arcade/stack-slice/thumbnail.webp",
+  1795964052
+ ],
+ [
+  "Penga",
+  "Penga",
+  "How many penguins can you save from the royal tyrant?",
+  "https://vole.wtf/penga/",
+  "Games",
+  "https://vole.wtf/penga/social.jpg?v=2",
+  1795964052
+ ],
+ [
+  "One Stroke",
+  "One Stroke",
+  "Draw one line and drop the marble into the cup. A free daily physics puzzle: ten new sheets every day, three lines each, and a fixed amount of ink per sheet.",
+  "https://gamefinity.io/game/one-stroke",
+  "Games",
+  "https://cdn.gamefinity.org/one-stroke/media/081e0ecff56b816d/og.jpg",
+  1795964052
+ ],
+ [
+  "Spend Elon’s Money",
+  "Spend Elon’s Money",
+  "Tap the button below to play.",
+  "https://neal.fun/spend-elon/",
+  "Games",
+  "",
+  1795964051
+ ],
+ [
+  "Battle Draw",
+  "Battle Draw",
+  "Tap the button below to play.",
+  "https://neal.fun/battle-draw/",
+  "Games",
+  "",
+  1795964051
+ ],
+ [
+  "Wobble Tower",
+  "Wobble Tower",
+  "Drop blocks from a swinging crane and stack them as high as you can. Real physics means the tower wobbles, sways in the wind and can topple. How many metres can you reach?",
+  "https://www.bored.com/arcade/wobble-tower/",
+  "Games",
+  "https://www.bored.com/arcade/wobble-tower/thumbnail.webp",
+  1795964051
+ ],
+ [
+  "Pour Point",
+  "Pour Point",
+  "Hold to pour, let go to stop, and make the surface settle right on the line. Ten pours a day from a glass of water to a swimming pool, scored out of 1,000.",
+  "https://www.bored.com/arcade/pour-point/",
+  "Games",
+  "https://www.bored.com/arcade/pour-point/thumbnail.webp",
+  1795964051
+ ],
+ [
+  "Tennis",
+  "Tennis",
+  "A colorful paddle game with a ladder of five bots, power shots off the paddle tip and a daily rally to share. Free, no download.",
+  "https://www.bored.com/arcade/tennis/",
+  "Games",
+  "https://www.bored.com/arcade/tennis/thumbnail.webp",
+  1795964051
  ],
  [
   "Bandcamp Daily",
