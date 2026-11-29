@@ -344,19 +344,38 @@ def _walk(o, key):
 def yt_playlist(name, pid, cat):
     """A YouTube playlist: one story per video, in the playlist's own order, so the app can hand them out one at a time, in order."""
     vids = []
+    def grab(data):
+        for r in _walk(data, "playlistVideoRenderer"):
+            vid = r.get("videoId")
+            t = "".join(x.get("text", "") for x in (r.get("title", {}) or {}).get("runs", []))
+            if vid and t and not t.startswith("[") and vid not in [v[0] for v in vids]:
+                vids.append((vid, t))
+        for r in _walk(data, "lockupViewModel"):   # YouTube's newer page layout
+            vid = r.get("contentId")
+            t = (((r.get("metadata") or {}).get("lockupMetadataViewModel") or {}).get("title") or {}).get("content", "")
+            if vid and t and len(vid) == 11 and not t.startswith("[") and vid not in [v[0] for v in vids]:
+                vids.append((vid, t))
     try:
         req = urllib.request.Request("https://www.youtube.com/playlist?list=%s&hl=en" % pid,
                                      headers=dict(UA, **{"Cookie": "CONSENT=YES+1; SOCS=CAI", "Accept-Language": "en-US,en;q=0.9"}))
         page = urllib.request.urlopen(req, timeout=25).read().decode("utf-8", "ignore")
-        m = re.search(r"var ytInitialData\s*=\s*(\{.*?\});\s*</script>", page, re.S)
+        m = re.search(r"ytInitialData\s*=\s*(\{.*?\});\s*</script>", page, re.S)
         if m:
-            for r in _walk(json.loads(m.group(1)), "playlistVideoRenderer"):
-                vid = r.get("videoId")
-                t = "".join(x.get("text", "") for x in (r.get("title", {}) or {}).get("runs", []))
-                if vid and t and not t.startswith("[") and vid not in [v[0] for v in vids]:
-                    vids.append((vid, t))
+            grab(json.loads(m.group(1)))
+        print("  playlist page: %d chars, data %s, %d videos" % (len(page), "found" if m else "NOT found", len(vids)))
     except Exception as e:
         print("  playlist page failed", pid, e)
+    if len(vids) < 2:
+        # second route: YouTube's own data endpoint, which answers servers more often than the web page does
+        try:
+            body = json.dumps({"context": {"client": {"clientName": "WEB", "clientVersion": "2.20250101.00.00", "hl": "en", "gl": "US"}},
+                               "browseId": "VL" + pid}).encode()
+            req = urllib.request.Request("https://www.youtube.com/youtubei/v1/browse?prettyPrint=false", data=body,
+                                         headers=dict(UA, **{"Content-Type": "application/json", "Cookie": "CONSENT=YES+1; SOCS=CAI", "Origin": "https://www.youtube.com"}))
+            grab(json.loads(urllib.request.urlopen(req, timeout=25).read().decode("utf-8", "ignore")))
+            print("  playlist data endpoint: %d videos" % len(vids))
+        except Exception as e:
+            print("  playlist data endpoint failed", pid, e)
     if not vids:
         try:
             feed = urllib.request.urlopen(urllib.request.Request("https://www.youtube.com/feeds/videos.xml?playlist_id=" + pid, headers=UA), timeout=25).read().decode("utf-8", "ignore")
