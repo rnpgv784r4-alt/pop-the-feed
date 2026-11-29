@@ -768,6 +768,12 @@
    "home": "https://www.indiewire.com/",
    "feeds": [],
    "cat": "Entertainment"
+  },
+  {
+   "name": "Yahoo Tech",
+   "home": "https://tech.yahoo.com/?guccounter=1",
+   "feeds": [],
+   "cat": "Science"
   }
  ],
  "topics": [
