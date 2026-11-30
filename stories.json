@@ -95,8 +95,8 @@
  [
   "Americana…",
   "Music Reviews: ‘Fear of Music’ by Talking Heads (Box Set), plus Left Arm Tan and the High Spirits",
-  "Music Reviews: Talking Heads' \"Fear of Music\" reappears as a box set, plus Left Arm Tan's latest and garage rock from the High Spirits.",
-  "https://americanahighways.org/2026/11/29/music-reviews-talking-heads-left-arm-tan-high-spirits/",
+  "Music Reviews: Talking Heads",
+  "https://americanahighways.org/2026/11/29/music-reviews-talking-heads-left-arm-tan-high-spirits/amp/",
   "Art",
   "https://americanahighways.org/wp-content/uploads/2026/11/Talking-Heads.jpeg",
   1795968925
@@ -345,15 +345,6 @@
     "READ: 60-Foot Light Sculpture Transforms Walt Disney Concert Hall Into a Glowing Spark"
    ]
   ]
- ],
- [
-  "KarloBag.eu",
-  "Shane MacGowan: 36 Covers on the 20th Century Paddy Album",
-  "20th Century Paddy brings together 36 Shane MacGowan covers by Springsteen, Waits and U2; half the rights support the Dublin Simon Community charity.",
-  "https://karlobag.eu/en/music/20th-century-paddy-36-shane-macgowan-covers-across-three-discs-with-bruce-spring-5va19/",
-  "Art",
-  "https://karlobag.eu/images/upload/ivyp1.jpg",
-  1795958177
  ],
  [
   "NPR Culture",
@@ -1222,6 +1213,15 @@
     "preview"
    ]
   ]
+ ],
+ [
+  "Inquirer.com",
+  "Finding Duchamp in Philly",
+  "Scene Through the Lens with photographer Tom Gralish.",
+  "https://www.inquirer.com/photo/a/duchamp-philadelphia-museum-readymade-20261128.html",
+  "Art",
+  "https://www.inquirer.com/resizer/v2/XAZ6XRAVWRC45NGUNXF76DOKOY.jpg?auth=954cd664213934d74b8e8646a6026532ea19e8e402f3d299b5cb794e7cc92ff4&width=1400&height=788&smart=true",
+  1795860060
  ],
  [
   "thequietus.com",
@@ -5030,7 +5030,7 @@
   "https://www.youtube.com/watch?v=YyPJDVQ4Cu8",
   "Entertainment",
   "https://i.ytimg.com/vi/YyPJDVQ4Cu8/hqdefault.jpg",
-  1796003300,
+  1796003916,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5045,7 +5045,7 @@
   "https://www.youtube.com/watch?v=3JoKXPO2-L8",
   "Entertainment",
   "https://i.ytimg.com/vi/3JoKXPO2-L8/hqdefault.jpg",
-  1796003299,
+  1796003915,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5060,7 +5060,7 @@
   "https://www.youtube.com/watch?v=X74TQ1UMLxo",
   "Entertainment",
   "https://i.ytimg.com/vi/X74TQ1UMLxo/hqdefault.jpg",
-  1796003298,
+  1796003914,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5075,7 +5075,7 @@
   "https://www.youtube.com/watch?v=PyFx4kS7xJM",
   "Entertainment",
   "https://i.ytimg.com/vi/PyFx4kS7xJM/hqdefault.jpg",
-  1796003297,
+  1796003913,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5090,7 +5090,7 @@
   "https://www.youtube.com/watch?v=phsorPotl5Q",
   "Entertainment",
   "https://i.ytimg.com/vi/phsorPotl5Q/hqdefault.jpg",
-  1796003296,
+  1796003912,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5105,7 +5105,7 @@
   "https://www.youtube.com/watch?v=Q5itZPTiZ9g",
   "Entertainment",
   "https://i.ytimg.com/vi/Q5itZPTiZ9g/hqdefault.jpg",
-  1796003295,
+  1796003911,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5120,7 +5120,7 @@
   "https://www.youtube.com/watch?v=HWhRBA-BKFA",
   "Entertainment",
   "https://i.ytimg.com/vi/HWhRBA-BKFA/hqdefault.jpg",
-  1796003294,
+  1796003910,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5135,7 +5135,7 @@
   "https://www.youtube.com/watch?v=U_17EqTHUIo",
   "Entertainment",
   "https://i.ytimg.com/vi/U_17EqTHUIo/hqdefault.jpg",
-  1796003293,
+  1796003909,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5150,7 +5150,7 @@
   "https://www.youtube.com/watch?v=a8Tb2k8AuDQ",
   "Entertainment",
   "https://i.ytimg.com/vi/a8Tb2k8AuDQ/hqdefault.jpg",
-  1796003292,
+  1796003908,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5165,7 +5165,7 @@
   "https://www.youtube.com/watch?v=UJiI0eHQRnk",
   "Entertainment",
   "https://i.ytimg.com/vi/UJiI0eHQRnk/hqdefault.jpg",
-  1796003291,
+  1796003907,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5180,7 +5180,7 @@
   "https://www.youtube.com/watch?v=Jov6TZ7U-Pw",
   "Entertainment",
   "https://i.ytimg.com/vi/Jov6TZ7U-Pw/hqdefault.jpg",
-  1796003290,
+  1796003906,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5195,7 +5195,7 @@
   "https://www.youtube.com/watch?v=ZdLlMyEO-Sw",
   "Entertainment",
   "https://i.ytimg.com/vi/ZdLlMyEO-Sw/hqdefault.jpg",
-  1796003289,
+  1796003905,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5210,7 +5210,7 @@
   "https://www.youtube.com/watch?v=6BlDivAdYio",
   "Entertainment",
   "https://i.ytimg.com/vi/6BlDivAdYio/hqdefault.jpg",
-  1796003288,
+  1796003904,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5225,7 +5225,7 @@
   "https://www.youtube.com/watch?v=LIrT4MTo7Nc",
   "Entertainment",
   "https://i.ytimg.com/vi/LIrT4MTo7Nc/hqdefault.jpg",
-  1796003287,
+  1796003903,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5240,7 +5240,7 @@
   "https://www.youtube.com/watch?v=JMIa7AyBKX4",
   "Entertainment",
   "https://i.ytimg.com/vi/JMIa7AyBKX4/hqdefault.jpg",
-  1796003286,
+  1796003902,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5255,7 +5255,7 @@
   "https://www.youtube.com/watch?v=kW7nT6nctVo",
   "Entertainment",
   "https://i.ytimg.com/vi/kW7nT6nctVo/hqdefault.jpg",
-  1796003285,
+  1796003901,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5270,7 +5270,7 @@
   "https://www.youtube.com/watch?v=dd-Fy3LHJF8",
   "Entertainment",
   "https://i.ytimg.com/vi/dd-Fy3LHJF8/hqdefault.jpg",
-  1796003284,
+  1796003900,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5285,7 +5285,7 @@
   "https://www.youtube.com/watch?v=vMhZnI1N7OA",
   "Entertainment",
   "https://i.ytimg.com/vi/vMhZnI1N7OA/hqdefault.jpg",
-  1796003283,
+  1796003899,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5300,7 +5300,7 @@
   "https://www.youtube.com/watch?v=wLn1jEQqEMc",
   "Entertainment",
   "https://i.ytimg.com/vi/wLn1jEQqEMc/hqdefault.jpg",
-  1796003282,
+  1796003898,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5315,7 +5315,7 @@
   "https://www.youtube.com/watch?v=Xqwu0Wx4fIQ",
   "Entertainment",
   "https://i.ytimg.com/vi/Xqwu0Wx4fIQ/hqdefault.jpg",
-  1796003281,
+  1796003897,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5330,7 +5330,7 @@
   "https://www.youtube.com/watch?v=59F4FJU6gBE",
   "Entertainment",
   "https://i.ytimg.com/vi/59F4FJU6gBE/hqdefault.jpg",
-  1796003280,
+  1796003896,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5345,7 +5345,7 @@
   "https://www.youtube.com/watch?v=O4j-ZA9kYFI",
   "Entertainment",
   "https://i.ytimg.com/vi/O4j-ZA9kYFI/hqdefault.jpg",
-  1796003279,
+  1796003895,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5360,7 +5360,7 @@
   "https://www.youtube.com/watch?v=usbzVo8lxB0",
   "Entertainment",
   "https://i.ytimg.com/vi/usbzVo8lxB0/hqdefault.jpg",
-  1796003278,
+  1796003894,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5375,7 +5375,7 @@
   "https://www.youtube.com/watch?v=HRs0vrCm84M",
   "Entertainment",
   "https://i.ytimg.com/vi/HRs0vrCm84M/hqdefault.jpg",
-  1796003277,
+  1796003893,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5390,7 +5390,7 @@
   "https://www.youtube.com/watch?v=hCXm09-UCbU",
   "Entertainment",
   "https://i.ytimg.com/vi/hCXm09-UCbU/hqdefault.jpg",
-  1796003276,
+  1796003892,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5405,7 +5405,7 @@
   "https://www.youtube.com/watch?v=qeWiAHSG5E4",
   "Entertainment",
   "https://i.ytimg.com/vi/qeWiAHSG5E4/hqdefault.jpg",
-  1796003275,
+  1796003891,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5420,7 +5420,7 @@
   "https://www.youtube.com/watch?v=cJsKLFrBug4",
   "Entertainment",
   "https://i.ytimg.com/vi/cJsKLFrBug4/hqdefault.jpg",
-  1796003274,
+  1796003890,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5435,7 +5435,7 @@
   "https://www.youtube.com/watch?v=F8qnptkH2Ao",
   "Entertainment",
   "https://i.ytimg.com/vi/F8qnptkH2Ao/hqdefault.jpg",
-  1796003273,
+  1796003889,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5450,7 +5450,7 @@
   "https://www.youtube.com/watch?v=PM3joQKKxvU",
   "Entertainment",
   "https://i.ytimg.com/vi/PM3joQKKxvU/hqdefault.jpg",
-  1796003272,
+  1796003888,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5465,7 +5465,7 @@
   "https://www.youtube.com/watch?v=WisjwmQHPRQ",
   "Entertainment",
   "https://i.ytimg.com/vi/WisjwmQHPRQ/hqdefault.jpg",
-  1796003271,
+  1796003887,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5480,7 +5480,7 @@
   "https://www.youtube.com/watch?v=XfOEPajh0do",
   "Entertainment",
   "https://i.ytimg.com/vi/XfOEPajh0do/hqdefault.jpg",
-  1796003270,
+  1796003886,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5495,7 +5495,7 @@
   "https://www.youtube.com/watch?v=3lHMtaawQaQ",
   "Entertainment",
   "https://i.ytimg.com/vi/3lHMtaawQaQ/hqdefault.jpg",
-  1796003269,
+  1796003885,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5510,7 +5510,7 @@
   "https://www.youtube.com/watch?v=RGqhSRTqsr8",
   "Entertainment",
   "https://i.ytimg.com/vi/RGqhSRTqsr8/hqdefault.jpg",
-  1796003268,
+  1796003884,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5525,7 +5525,7 @@
   "https://www.youtube.com/watch?v=s-z5x2aEOhk",
   "Entertainment",
   "https://i.ytimg.com/vi/s-z5x2aEOhk/hqdefault.jpg",
-  1796003267,
+  1796003883,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5540,7 +5540,7 @@
   "https://www.youtube.com/watch?v=xVVVQjaD-pg",
   "Entertainment",
   "https://i.ytimg.com/vi/xVVVQjaD-pg/hqdefault.jpg",
-  1796003266,
+  1796003882,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5555,7 +5555,7 @@
   "https://www.youtube.com/watch?v=50kEuC0Z4Ew",
   "Entertainment",
   "https://i.ytimg.com/vi/50kEuC0Z4Ew/hqdefault.jpg",
-  1796003265,
+  1796003881,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5570,7 +5570,7 @@
   "https://www.youtube.com/watch?v=wttTpvO69_o",
   "Entertainment",
   "https://i.ytimg.com/vi/wttTpvO69_o/hqdefault.jpg",
-  1796003264,
+  1796003880,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5585,7 +5585,7 @@
   "https://www.youtube.com/watch?v=xISu9LHKWoc",
   "Entertainment",
   "https://i.ytimg.com/vi/xISu9LHKWoc/hqdefault.jpg",
-  1796003263,
+  1796003879,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5600,7 +5600,7 @@
   "https://www.youtube.com/watch?v=B1AdQ_xsb_s",
   "Entertainment",
   "https://i.ytimg.com/vi/B1AdQ_xsb_s/hqdefault.jpg",
-  1796003262,
+  1796003878,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5615,7 +5615,7 @@
   "https://www.youtube.com/watch?v=-BqjW45mKKo",
   "Entertainment",
   "https://i.ytimg.com/vi/-BqjW45mKKo/hqdefault.jpg",
-  1796003261,
+  1796003877,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5630,7 +5630,7 @@
   "https://www.youtube.com/watch?v=K1BmX19R92w",
   "Entertainment",
   "https://i.ytimg.com/vi/K1BmX19R92w/hqdefault.jpg",
-  1796003260,
+  1796003876,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5645,7 +5645,7 @@
   "https://www.youtube.com/watch?v=0DzwXhkBmz8",
   "Entertainment",
   "https://i.ytimg.com/vi/0DzwXhkBmz8/hqdefault.jpg",
-  1796003259,
+  1796003875,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5660,7 +5660,7 @@
   "https://www.youtube.com/watch?v=AKg5aGAyysM",
   "Entertainment",
   "https://i.ytimg.com/vi/AKg5aGAyysM/hqdefault.jpg",
-  1796003258,
+  1796003874,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5675,7 +5675,7 @@
   "https://www.youtube.com/watch?v=Q-1ECtFffiY",
   "Entertainment",
   "https://i.ytimg.com/vi/Q-1ECtFffiY/hqdefault.jpg",
-  1796003257,
+  1796003873,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5690,7 +5690,7 @@
   "https://www.youtube.com/watch?v=O12DwVf556w",
   "Entertainment",
   "https://i.ytimg.com/vi/O12DwVf556w/hqdefault.jpg",
-  1796003256,
+  1796003872,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5705,7 +5705,7 @@
   "https://www.youtube.com/watch?v=QKLj6Ar4Gl4",
   "Entertainment",
   "https://i.ytimg.com/vi/QKLj6Ar4Gl4/hqdefault.jpg",
-  1796003255,
+  1796003871,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5720,7 +5720,7 @@
   "https://www.youtube.com/watch?v=8lV50bsFOos",
   "Entertainment",
   "https://i.ytimg.com/vi/8lV50bsFOos/hqdefault.jpg",
-  1796003254,
+  1796003870,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5735,7 +5735,7 @@
   "https://www.youtube.com/watch?v=OAuHBJ9o21w",
   "Entertainment",
   "https://i.ytimg.com/vi/OAuHBJ9o21w/hqdefault.jpg",
-  1796003253,
+  1796003869,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5750,7 +5750,7 @@
   "https://www.youtube.com/watch?v=bcko474BLTk",
   "Entertainment",
   "https://i.ytimg.com/vi/bcko474BLTk/hqdefault.jpg",
-  1796003252,
+  1796003868,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5765,7 +5765,7 @@
   "https://www.youtube.com/watch?v=MP7pMT6gUgA",
   "Entertainment",
   "https://i.ytimg.com/vi/MP7pMT6gUgA/hqdefault.jpg",
-  1796003251,
+  1796003867,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5780,7 +5780,7 @@
   "https://www.youtube.com/watch?v=qdes2934cKY",
   "Entertainment",
   "https://i.ytimg.com/vi/qdes2934cKY/hqdefault.jpg",
-  1796003250,
+  1796003866,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5795,7 +5795,7 @@
   "https://www.youtube.com/watch?v=m9uVpV8LK10",
   "Entertainment",
   "https://i.ytimg.com/vi/m9uVpV8LK10/hqdefault.jpg",
-  1796003249,
+  1796003865,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5810,7 +5810,7 @@
   "https://www.youtube.com/watch?v=RMkj6tD4wM8",
   "Entertainment",
   "https://i.ytimg.com/vi/RMkj6tD4wM8/hqdefault.jpg",
-  1796003248,
+  1796003864,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5825,7 +5825,7 @@
   "https://www.youtube.com/watch?v=gdXSqg_wORQ",
   "Entertainment",
   "https://i.ytimg.com/vi/gdXSqg_wORQ/hqdefault.jpg",
-  1796003247,
+  1796003863,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5840,7 +5840,7 @@
   "https://www.youtube.com/watch?v=ijkAF_UvhJA",
   "Entertainment",
   "https://i.ytimg.com/vi/ijkAF_UvhJA/hqdefault.jpg",
-  1796003246,
+  1796003862,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5855,7 +5855,7 @@
   "https://www.youtube.com/watch?v=EPz7GHCPdV8",
   "Entertainment",
   "https://i.ytimg.com/vi/EPz7GHCPdV8/hqdefault.jpg",
-  1796003245,
+  1796003861,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5870,7 +5870,7 @@
   "https://www.youtube.com/watch?v=a_akK7Nr9qY",
   "Entertainment",
   "https://i.ytimg.com/vi/a_akK7Nr9qY/hqdefault.jpg",
-  1796003244,
+  1796003860,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5885,7 +5885,7 @@
   "https://www.youtube.com/watch?v=zB2LCAhkx0g",
   "Entertainment",
   "https://i.ytimg.com/vi/zB2LCAhkx0g/hqdefault.jpg",
-  1796003243,
+  1796003859,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5900,7 +5900,7 @@
   "https://www.youtube.com/watch?v=KBbFNoyJA48",
   "Entertainment",
   "https://i.ytimg.com/vi/KBbFNoyJA48/hqdefault.jpg",
-  1796003242,
+  1796003858,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5915,7 +5915,7 @@
   "https://www.youtube.com/watch?v=YKlNJGiCLNs",
   "Entertainment",
   "https://i.ytimg.com/vi/YKlNJGiCLNs/hqdefault.jpg",
-  1796003241,
+  1796003857,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5930,7 +5930,7 @@
   "https://www.youtube.com/watch?v=Sf9ihvL0Usk",
   "Entertainment",
   "https://i.ytimg.com/vi/Sf9ihvL0Usk/hqdefault.jpg",
-  1796003240,
+  1796003856,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5945,7 +5945,7 @@
   "https://www.youtube.com/watch?v=9ZgT207BGiU",
   "Entertainment",
   "https://i.ytimg.com/vi/9ZgT207BGiU/hqdefault.jpg",
-  1796003239,
+  1796003855,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5960,7 +5960,7 @@
   "https://www.youtube.com/watch?v=GfeNCye40SY",
   "Entertainment",
   "https://i.ytimg.com/vi/GfeNCye40SY/hqdefault.jpg",
-  1796003238,
+  1796003854,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5975,7 +5975,7 @@
   "https://www.youtube.com/watch?v=9MdE9ohPCig",
   "Entertainment",
   "https://i.ytimg.com/vi/9MdE9ohPCig/hqdefault.jpg",
-  1796003237,
+  1796003853,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5990,7 +5990,7 @@
   "https://www.youtube.com/watch?v=8RYAGvs1Q-0",
   "Entertainment",
   "https://i.ytimg.com/vi/8RYAGvs1Q-0/hqdefault.jpg",
-  1796003236,
+  1796003852,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6005,7 +6005,7 @@
   "https://www.youtube.com/watch?v=h0IzXeh0XjI",
   "Entertainment",
   "https://i.ytimg.com/vi/h0IzXeh0XjI/hqdefault.jpg",
-  1796003235,
+  1796003851,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6020,7 +6020,7 @@
   "https://www.youtube.com/watch?v=LtVhEwZgvTc",
   "Entertainment",
   "https://i.ytimg.com/vi/LtVhEwZgvTc/hqdefault.jpg",
-  1796003234,
+  1796003850,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6035,7 +6035,7 @@
   "https://www.youtube.com/watch?v=ZzkOw54_VrU",
   "Entertainment",
   "https://i.ytimg.com/vi/ZzkOw54_VrU/hqdefault.jpg",
-  1796003233,
+  1796003849,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6050,7 +6050,7 @@
   "https://www.youtube.com/watch?v=-Dt-YuiSgfI",
   "Entertainment",
   "https://i.ytimg.com/vi/-Dt-YuiSgfI/hqdefault.jpg",
-  1796003232,
+  1796003848,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6065,7 +6065,7 @@
   "https://www.youtube.com/watch?v=i4lJTtldg4I",
   "Entertainment",
   "https://i.ytimg.com/vi/i4lJTtldg4I/hqdefault.jpg",
-  1796003231,
+  1796003847,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6080,7 +6080,7 @@
   "https://www.youtube.com/watch?v=wvA28uYwVIY",
   "Entertainment",
   "https://i.ytimg.com/vi/wvA28uYwVIY/hqdefault.jpg",
-  1796003230,
+  1796003846,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6095,7 +6095,7 @@
   "https://www.youtube.com/watch?v=HNqW1q3gNRw",
   "Entertainment",
   "https://i.ytimg.com/vi/HNqW1q3gNRw/hqdefault.jpg",
-  1796003229,
+  1796003845,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6110,7 +6110,7 @@
   "https://www.youtube.com/watch?v=6uKDf4Ygx9o",
   "Entertainment",
   "https://i.ytimg.com/vi/6uKDf4Ygx9o/hqdefault.jpg",
-  1796003228,
+  1796003844,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6412,6 +6412,15 @@
   1795973855
  ],
  [
+  "Yahoo Sports",
+  "Lamine Yamal equals Real Madrid star Kylian Mbappe’s record after MOTM performance vs Deportivo",
+  "Lamine Yamal was once again the star performer for Barcelona as they secured a comfortable 5-1 victory over Deportivo A Coruna.The Spanish international capped off his performance with an…",
+  "https://sports.yahoo.com/soccer/articles/lamine-yamal-equals-real-madrid-173600622.html",
+  "Entertainment",
+  "https://s.yimg.com/lo/mysterio/api/200afcf535f10df844fb613088cd17948002189c1b48eeece6670377af467bda/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbarca_universal_articles_732%2F9df6156ef6dd4536896ac3656d93593d.jpg",
+  1795973760
+ ],
+ [
   "Far Out",
   "In 1977, Eric Clapton made one of his greatest covers. He changed one word and changed the entire meaning -…",
   "In 1977, Eric Clapton made one of his greatest covers. He changed one word and changed the entire meaning Far Out Magazine",
@@ -6540,13 +6549,13 @@
   ]
  ],
  [
-  "Little White Lies",
-  "Eugene Ashe Reviews and Articles",
-  "Eugene Ashe Reviews and Articles Little White Lies",
-  "https://www.lwlies.com/talent/eugene-ashe",
+  "Collider",
+  "10 HBO Series To Watch Before Kicking the Bucket (#1 Is Actually Flawless)",
+  "10 HBO Series To Watch Before Kicking the Bucket (#1 Is Actually Flawless) Collider",
+  "https://collider.com/hbo-shows-to-watch-bucket-list/",
   "Entertainment",
-  "",
-  1795966021
+  "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/09/sopranos-james-gandolfini-pilot.jpg?w=1600&h=900&fit=crop",
+  1795962672
  ],
  [
   "Collider",
@@ -6620,15 +6629,6 @@
   "Entertainment",
   "",
   1795960800
- ],
- [
-  "Collider",
-  "We Officially Ranked the 10 Best Detective Movies of All Time",
-  "We Officially Ranked the 10 Best Detective Movies of All Time Collider",
-  "https://collider.com/best-detective-movies-of-all-time/",
-  "Entertainment",
-  "https://static0.colliderimages.com/wordpress/wp-content/uploads/2022/10/33e87dd4-07c1-4ff4-bfc1-35b5b281aecd-(1).jpg?w=1600&h=900&fit=crop",
-  1795960572
  ],
  [
   "Far Out",
@@ -6863,6 +6863,24 @@
   "Entertainment",
   "",
   1795923565
+ ],
+ [
+  "Little White Lies",
+  "Quintessa Swindell Reviews and Articles",
+  "Quintessa Swindell Reviews and Articles Little White Lies",
+  "https://www.lwlies.com/talent/quintessa-swindell",
+  "Entertainment",
+  "",
+  1795921559
+ ],
+ [
+  "Search: Patrick Stewart",
+  "Alison Pill And Todd Stashwick Swap ‘Star Trek: Picard’ Stories And Memories Of Patrick Stewart -…",
+  "Alison Pill And Todd Stashwick Swap ‘Star Trek: Picard’ Stories And Memories Of Patrick Stewart TrekMovie.com",
+  "https://trekmovie.com/2026/11/28/alison-pill-and-todd-stashwick-swap-star-trek-picard-stories-and-memories-of-patrick-stewart/",
+  "Entertainment",
+  "https://trekmovie.com/wp-content/uploads/2026/11/alison-pill-todd-stashwick-st-phi-header-trekmovie.jpg",
+  1795919587
  ],
  [
   "Bloody Disgusting",
@@ -7191,24 +7209,6 @@
     "Anyone who makes such an offer or request is not an NPR employee and does not represent NPR."
    ]
   ]
- ],
- [
-  "Mashable",
-  "Guillermo Del Toro totally shut down the Golden Globes' attempt to hurry up his speech",
-  "Don't mess with Guillermo.",
-  "https://mashable.com/article/guillermo-del-toro-golden-globes-awards-speech",
-  "Entertainment",
-  "https://helios-i.mashable.com/imagery/articles/02AmHHlcYnHFKNVjXUZCQ5U/hero-image.fill.size_1200x675.v1623368362.jpg",
-  1795904500
- ],
- [
-  "loud women",
-  "Meet the Never Too Late mentors: Fliss Kitson of The Nightingales",
-  "Meet Fliss Kitson, drummer with The Nightingales and Violet Violet, and guest mentor for LOUD WOMEN’s Never Too Late programme.",
-  "https://loudwomen.org/2026/11/28/meet-the-never-too-late-mentors-fliss-kitson-of-the-nightingales/",
-  "Entertainment",
-  "https://i0.wp.com/loudwomen.org/wp-content/uploads/2026/11/Fliss-Kitson-Never-Too-Late.jpg?fit=960%2C1200&ssl=1",
-  1795902209
  ],
  [
   "Dangerous Minds",
@@ -9987,7 +9987,7 @@
   "https://play.js13kgames.com/virtual-war/",
   "Oddities",
   "",
-  1796003325
+  1796003935
  ],
  [
   "mentalfloss.com",
@@ -13642,6 +13642,24 @@
  ],
  [
   "The New York Times",
+  "Spain Election Live Updates: Early Results Show Right-Wing Bloc Ahead",
+  "Tap the button below for the full story.",
+  "https://www.nytimes.com/live/2026/11/29/world/spain-election-results",
+  "History",
+  "",
+  1796003580
+ ],
+ [
+  "medievalists.net",
+  "Illustrating Jewish history at the Mongol Court: Moses as a Forerunner-Prophet?",
+  "Illustrations of Moses in a Mongol world history reveal connections between Jewish and Islamic traditions, manuscript art and Ilkhanid political power.",
+  "https://www.medievalists.net/2026/11/illustrating-jewish-history-at-the-mongol-court-moses-as-a-forerunner-prophet/",
+  "History",
+  "https://www.medievalists.net/wp-content/uploads/2026/11/Medieval26112910.jpg",
+  1796003339
+ ],
+ [
+  "The New York Times",
   "Pedro Sánchez Loses Re-Election in Spain to Conservatives",
   "Tap the button below for the full story.",
   "https://www.nytimes.com/2026/11/29/world/europe/spain-election-sanchez-vox-feijoo.html",
@@ -13650,12 +13668,39 @@
   1795998926
  ],
  [
+  "Reuters",
+  "Reaction to Spain's People's Party winning the election",
+  "Tap the button below for the full story.",
+  "https://www.reuters.com/world/europe/reaction-spains-peoples-party-winning-election-2026-11-29/",
+  "History",
+  "",
+  1795995591
+ ],
+ [
+  "Reuters",
+  "What happens now after Spain's general election?",
+  "Tap the button below for the full story.",
+  "https://www.reuters.com/world/europe/what-happens-now-after-spains-general-election-2026-11-29/",
+  "History",
+  "",
+  1795994448
+ ],
+ [
+  "The New York Times",
+  "Spain’s Election Could Oust Sánchez, a Left-Wing Hero Abroad",
+  "Tap the button below for the full story.",
+  "https://www.nytimes.com/2026/11/28/world/europe/spain-pedro-sanchez-conservatives-election.html",
+  "History",
+  "",
+  1795993485
+ ],
+ [
   "NPR",
   "Voters in Spain cast ballots in hotly contested elections",
   "A far-right party is poised to play a key role in deciding who controls Spain's government following what many see as the most contentious election in recent memory.",
   "https://www.npr.org/2026/11/29/nx-s1-6054932/spain-elections",
   "History",
-  "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+  "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x3375+0+415/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F98%2Fad%2Fb423c7314e2e826beeb2c6849b05%2Fap26333778215758.jpg",
   1795991029
  ],
  [
@@ -13668,6 +13713,15 @@
   1795990578
  ],
  [
+  "NBC News",
+  "Conservative and far-right parties win Spain’s national elections",
+  "The election is seen as a referendum on Prime Minister Pedro Sánchez who has governed Spain through crises, but also economic growth that, for many, has been eclipsed by cost-of-living…",
+  "https://www.nbcnews.com/world/spain/polls-close-spain-election-rcna611812",
+  "History",
+  "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-03/260303-Sanchez-rs-082581.jpg",
+  1795986180
+ ],
+ [
   "medievalists.net",
   "New Medieval Books: The Brothel and Beyond",
   "Sex work in medieval and early modern Venice was legal but heavily regulated. This book examines how sex workers navigated these restrictions and how the trade operated in different parts…",
@@ -13675,6 +13729,15 @@
   "History",
   "https://www.medievalists.net/wp-content/uploads/2026/10/NewMedieval_Books_The_Brothel_and_Beyond-600x324.png",
   1795983535
+ ],
+ [
+  "Reuters",
+  "Spain's right appears on course for majority in election, survey shows",
+  "Tap the button below for the full story.",
+  "https://www.reuters.com/world/europe/spains-right-appears-course-majority-election-survey-shows-2026-11-29/",
+  "History",
+  "",
+  1795979383
  ],
  [
   "The New York Times",
@@ -13704,49 +13767,13 @@
   1795954070
  ],
  [
-  "NPR",
-  "Spaniards vote in contentious election that could see far-right gains",
-  "Embattled left-wing Prime Minister Pedro Sánchez is fighting for his political survival.",
-  "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez",
-  "History",
-  "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4756x2675+0+248/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F52%2Fe5%2Fea5e4cc141889c2aa69e0a55f084%2Fap26333312366438.jpg",
-  1795945096
- ],
- [
-  "The New York Times",
-  "Who Is Alberto Núñez Feijóo, Spain’s Conservative Opposition Leader?",
+  "Ynetnews",
+  "Worker seriously injured by saw in Jerusalem",
   "Tap the button below for the full story.",
-  "https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html",
+  "https://www.ynetnews.com/article/2ael8ssni",
   "History",
-  "",
-  1795942176
- ],
- [
-  "NPR",
-  "Teens in Spain are backing the far right. Machismo is fueling the fire",
-  "They live in one of the most progressive countries in Europe—and they aren’t old enough to vote. So why are teenage boys in Spain backing a far-right, anti-feminist party they can’t vote…",
-  "https://www.npr.org/2026/11/29/nx-s1-6053985/machismo-fueling-antifeminism-spain-elections",
-  "History",
-  "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3635x2045+0+0/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fcb%2Ffb%2F98c629da42198216d37a6c14169f%2F4f583d7b-c13c-4699-bbf1-b6da0fafdcb1.png",
-  1795939200
- ],
- [
-  "EL PAÍS English",
-  "Spain kicks off an electoral supercycle in Europe",
-  "The height of the far-right wave will be measured across the continent in the coming months, after the defeats of Trump in the United States and Bolsonaro in Brazil",
-  "https://english.elpais.com/spain/2026-11-29/spain-kicks-off-an-electoral-supercycle-in-europe.html",
-  "History",
-  "https://imagenes.elpais.com/resizer/v2/F653UUHO5FL37EQBVAQHS7GU5A.jpg?auth=b68786cccbe559a1345b32ef4fd33ff60d47967d6b841fe15664a0860f54a26c&width=1200",
-  1795927500
- ],
- [
-  "The Times of India",
-  "GSL launches plug-in hybrid dredger for Belgium offshore energy firm",
-  "Marking an important step in Goa Shipyard Limited’s (GSL) strategic diversification into global commercial shipbuilding, the defence public sector undertaking (PSU) launched a trailing…",
-  "https://timesofindia.indiatimes.com/city/goa/gsl-launches-plug-in-hybrid-dredger-for-belgium-offshore-energy-firm/articleshow/136254914.cms?utm_source=newsletter&utm_medium=email&utm_campaign=amp_rss",
-  "History",
-  "https://static.toiimg.com/thumb/msid-136254913,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-  1795923180
+  "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/29/HynwJOK1Xx/HynwJOK1Xx_0_123_1280_723_0_large.jpg",
+  1795944367
  ],
  [
   "medievalists.net",
@@ -13756,24 +13783,6 @@
   "History",
   "https://www.medievalists.net/wp-content/uploads/2026/11/medieval_jokes-600x338.jpg",
   1795913075
- ],
- [
-  "Reuters",
-  "Spain's conservatives win election, expected to rule with far right",
-  "Tap the button below for the full story.",
-  "https://www.reuters.com/world/europe/spain-heads-polls-with-far-right-sight-power-2026-11-29/",
-  "History",
-  "",
-  1795910700
- ],
- [
-  "NPR",
-  "Why Spain's upcoming election matters to the world",
-  "Spaniards go to the polls on Sunday in one of most contested – and polarized – elections in recent memory.",
-  "https://www.npr.org/2026/11/28/nx-s1-6053057-e1/why-spains-upcoming-election-matters-to-the-world",
-  "History",
-  "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
-  1795905077
  ],
  [
   "medievalists.net",
@@ -14676,15 +14685,6 @@
   ]
  ],
  [
-  "medievalists.net",
-  "Jews in Medieval France: Between Tolerance and Persecution",
-  "Jewish life in medieval France was shaped by tolerance, persecution, restrictive laws and the violence of the Crusades and the Black Death.",
-  "https://www.medievalists.net/2026/11/jews-in-medieval-france-between-tolerance-and-persecution/",
-  "History",
-  "https://www.medievalists.net/wp-content/uploads/2026/11/Medievalists-feature-3-scaled.jpg",
-  1795684666
- ],
- [
   "Open Culture",
   "The Illustrated Version of “Alice’s Restaurant”: Watch Arlo Guthrie’s Thanksgiving Counterculture Classic",
   "Alice’s Restaurant. It’s now a Thanksgiving classic, and something of a tradition around here. Recorded in 1967, the 18+ minute counterculture song recounts Arlo Guthrie’s real encounter…",
@@ -14743,15 +14743,6 @@
   "History",
   "",
   1795681663
- ],
- [
-  "History Today",
-  "- History Today",
-  "History Today",
-  "https://www.historytoday.com/user/login?destination=/homepage",
-  "History",
-  "",
-  1795663198
  ],
  [
   "themarginalian.org",
@@ -18639,6 +18630,15 @@
   1794567600
  ],
  [
+  "Aeon",
+  "My grandfather been tell me a lot of story about Lasseter",
+  "A strange man on camelback – the artist Nora Abbott retells her grandfather’s story of a prospector’s last ride - by Aeon Video Watch on Aeon",
+  "https://aeon.co/videos/a-legendary-australian-gold-hunt-told-from-an-aboriginal-perspective",
+  "History",
+  "https://images.aeonmedia.co/images/02c07749-78d1-493a-a9e1-7e47e869d59a/nyinuta-nora-abbott-landscape-2.jpg?width=1200&quality=75&format=auto",
+  1794481260
+ ],
+ [
   "The Conversation",
   "‘I am wretchedly sad’: Bertha Monash’s letters and women on the first world war home front",
   "The letters Bertha wrote to her father John Monash reveal the agonising struggle of women on the home front.",
@@ -19254,7 +19254,7 @@
   "More reviews Yahoo Tech",
   "https://tech.yahoo.com/reviews-and-guides/streaming/3/",
   "Science",
-  "",
+  "https://s.yimg.com/en/images/1574a80b96a9fe539115c8759e59eafd4644512c68fea51a79a75f650ad62509.png",
   1795971805
  ],
  [
@@ -20856,6 +20856,15 @@
   1795573744
  ],
  [
+  "Atlas Obscura",
+  "Natural History Museum of London",
+  "Because Atlas Obscura doesn't have a tag just for the London Museum and because the points on the map all overlap.",
+  "https://www.atlasobscura.com/users/iantheindescribable/lists/natural-history-museum-of-london",
+  "Science",
+  "https://img.atlasobscura.com/s2RDBqFD-V100VSb_0t3pzurFls3AZk5OmbVoYCOD0M/rt:fit/w:600/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy9kMDkz/OTJiMS0wMWJiLTRj/MjgtYTVlOC1lNjBm/OWUwNmVhNTAyNzkx/ZmM0NGU5NjU5OTZk/MWZfdnNjbzVkMDNh/ZTNiMDcyMWIuanBn.jpg",
+  1795527099
+ ],
+ [
   "Britannica",
   "7 Celebrities You Didn’t Know Were Inventors",
   "Tap the button below for the full story.",
@@ -21055,15 +21064,6 @@
   "Science",
   "https://www.quantamagazine.org/wp-content/uploads/2026/11/DNA-Repair-cr-Ada-Zejun-Shen-Default.webp",
   1795447631
- ],
- [
-  "The Mirror",
-  "Small picturesque town named UK's best for independent shops – beating York and Liverpool",
-  "The Dorset seaside town has surpassed York, Edinburgh and Liverpool as the best spot in the UK for independent shops, according to a study by Faire",
-  "https://www.mirror.co.uk/travel/uk-ireland/small-picturesque-town-named-uks-37906018",
-  "Science",
-  "https://i2-prod.mirror.co.uk/article37906017.ece/ALTERNATES/s1200d/0_Lyme-Regis-Harbour-and-beach.jpg",
-  1795438380
  ],
  [
   "NPR Space",
@@ -22001,31 +22001,13 @@
   ]
  ],
  [
-  "Daily Trivia",
-  "Daily Trivia",
-  "Ten questions, one chance per day. Geography, science, pop culture, history and more. Build your daily streak, or play a themed pack: movies and TV, video games or music.",
-  "https://www.bored.com/arcade/daily-trivia/",
-  "Games",
-  "https://www.bored.com/arcade/daily-trivia/thumbnail.webp",
-  1796003299
- ],
- [
-  "History",
-  "History",
-  "A daily puzzle game where you sort historical events into chronological order. How well do you know hisorty?",
-  "https://hisorty.app/",
-  "Games",
-  "https://hisorty.app/og.jpg",
-  1796003299
- ],
- [
   "Type Fighter II",
   "Type Fighter II",
   "Learn touch typing in a free typing game. Type what is on screen to land hits, and pick up the keys a few at a time over five leagues. Play in your browser.",
   "https://typefighter2.com/",
   "Games",
   "https://typefighter2.com/releases/20261129T204551Z-279f71a1a745-b87c404e/assets/extras/social-card.png",
-  1796003299
+  1796003915
  ],
  [
   "Word Search Rush",
@@ -22034,43 +22016,7 @@
   "https://gamefinity.io/game/word-search-rush",
   "Games",
   "https://cdn.gamefinity.org/word-search-rush/media/ddaf826ff47925fe/og.jpg",
-  1796003299
- ],
- [
-  "Forest",
-  "Forest",
-  "Interactive demo of Three.js Grassworks: realistic, wind-swept WebGPU grass for Three.js. Explore an abandoned house in a forest in first person.",
-  "https://grassworks.techredux.co/forest-demo",
-  "Games",
-  "https://grassworks.techredux.co/forest-demo/og-image.jpg",
-  1796003298
- ],
- [
-  "Roadster Thrust",
-  "Roadster Thrust",
-  "Tap the button below for the full story.",
-  "https://bkhan23544.github.io/roadster-thrust-lab/",
-  "Games",
-  "",
-  1796003298
- ],
- [
-  "Nuke Simulation",
-  "Nuke Simulation",
-  "Free educational nuke simulator in 3D. Search any city, set yield and burst height, then explore blast radius, thermal effects, fallout, and estimated casualties.",
-  "https://nukesimulation.com/",
-  "Games",
-  "https://nukesimulation.com/og-image.png",
-  1796003297
- ],
- [
-  "Glider",
-  "Glider",
-  "Play Glider, a free 3D paper airplane game. Explore endless biomes in Free Roam, fly through rings and unlock gliders. Play on mobile or desktop.",
-  "https://glider.game/",
-  "Games",
-  "https://glider.game/social/glider-free-flight-v2.png",
-  1796003297
+  1796003915
  ],
  [
   "Quick Draw",
@@ -22079,43 +22025,43 @@
   "https://quickdraw.withgoogle.com/",
   "Games",
   "https://quickdraw.withgoogle.com/static/shareimg.png",
-  1796003297
+  1796003914
  ],
  [
-  "Penga",
-  "Penga",
-  "How many penguins can you save from the royal tyrant?",
-  "https://vole.wtf/penga/",
+  "Forest",
+  "Forest",
+  "Interactive demo of Three.js Grassworks: realistic, wind-swept WebGPU grass for Three.js. Explore an abandoned house in a forest in first person.",
+  "https://grassworks.techredux.co/forest-demo",
   "Games",
-  "https://vole.wtf/penga/social.jpg?v=2",
-  1796003296
+  "https://grassworks.techredux.co/forest-demo/og-image.jpg",
+  1796003914
  ],
  [
-  "One Stroke",
-  "One Stroke",
-  "Draw one line and drop the marble into the cup. A free daily physics puzzle: ten new sheets every day, three lines each, and a fixed amount of ink per sheet.",
-  "https://gamefinity.io/game/one-stroke",
-  "Games",
-  "https://cdn.gamefinity.org/one-stroke/media/081e0ecff56b816d/og.jpg",
-  1796003296
- ],
- [
-  "Cubicle Wreck",
-  "Cubicle Wreck",
-  "One small empty office and everything in it breaks. How big is your damage bill?",
-  "https://www.bored.com/arcade/cubicle-wreck/",
-  "Games",
-  "https://www.bored.com/arcade/cubicle-wreck/thumbnail.webp?v=2",
-  1796003296
- ],
- [
-  "Rage Pit",
-  "Rage Pit",
-  "Tap the button below to play.",
-  "https://ragepitgame.com/",
+  "Roadster Thrust",
+  "Roadster Thrust",
+  "Tap the button below for the full story.",
+  "https://bkhan23544.github.io/roadster-thrust-lab/",
   "Games",
   "",
-  1796003296
+  1796003914
+ ],
+ [
+  "Daily Trivia",
+  "Daily Trivia",
+  "Ten questions, one chance per day. Geography, science, pop culture, history and more. Build your daily streak, or play a themed pack: movies and TV, video games or music.",
+  "https://www.bored.com/arcade/daily-trivia/",
+  "Games",
+  "https://www.bored.com/arcade/daily-trivia/thumbnail.webp",
+  1796003914
+ ],
+ [
+  "History",
+  "History",
+  "A daily puzzle game where you sort historical events into chronological order. How well do you know hisorty?",
+  "https://hisorty.app/",
+  "Games",
+  "https://hisorty.app/og.jpg",
+  1796003914
  ],
  [
   "Firewood Chop",
@@ -22124,7 +22070,7 @@
   "https://screen.toys/firewood/",
   "Games",
   "",
-  1796003296
+  1796003913
  ],
  [
   "Elastic Man",
@@ -22133,25 +22079,25 @@
   "https://www.adultswim.com/etcetera/elastic-man",
   "Games",
   "https://i.cdn.turner.com/adultswim/big/img/2019/05/08/adult-swim.jpg",
-  1796003296
+  1796003913
  ],
  [
-  "Spend Elon’s Money",
-  "Spend Elon’s Money",
-  "Tap the button below to play.",
-  "https://neal.fun/spend-elon/",
+  "Nuke Simulation",
+  "Nuke Simulation",
+  "Free educational nuke simulator in 3D. Search any city, set yield and burst height, then explore blast radius, thermal effects, fallout, and estimated casualties.",
+  "https://nukesimulation.com/",
   "Games",
-  "",
-  1796003295
+  "https://nukesimulation.com/og-image.png",
+  1796003913
  ],
  [
-  "Battle Draw",
-  "Battle Draw",
-  "Tap the button below to play.",
-  "https://neal.fun/battle-draw/",
+  "Glider",
+  "Glider",
+  "Play Glider, a free 3D paper airplane game. Explore endless biomes in Free Roam, fly through rings and unlock gliders. Play on mobile or desktop.",
+  "https://glider.game/",
   "Games",
-  "",
-  1796003295
+  "https://glider.game/social/glider-free-flight-v2.png",
+  1796003913
  ],
  [
   "Wobble Tower",
@@ -22160,7 +22106,7 @@
   "https://www.bored.com/arcade/wobble-tower/",
   "Games",
   "https://www.bored.com/arcade/wobble-tower/thumbnail.webp",
-  1796003295
+  1796003912
  ],
  [
   "Pour Point",
@@ -22169,7 +22115,7 @@
   "https://www.bored.com/arcade/pour-point/",
   "Games",
   "https://www.bored.com/arcade/pour-point/thumbnail.webp",
-  1796003295
+  1796003912
  ],
  [
   "Tennis",
@@ -22178,7 +22124,7 @@
   "https://www.bored.com/arcade/tennis/",
   "Games",
   "https://www.bored.com/arcade/tennis/thumbnail.webp",
-  1796003295
+  1796003912
  ],
  [
   "Sty Scraper",
@@ -22187,7 +22133,7 @@
   "https://vole.wtf/styscraper/",
   "Games",
   "https://vole.wtf/styscraper/social.jpg",
-  1796003295
+  1796003912
  ],
  [
   "Stack Slice",
@@ -22196,7 +22142,61 @@
   "https://www.bored.com/arcade/stack-slice/",
   "Games",
   "https://www.bored.com/arcade/stack-slice/thumbnail.webp",
-  1796003295
+  1796003912
+ ],
+ [
+  "Penga",
+  "Penga",
+  "How many penguins can you save from the royal tyrant?",
+  "https://vole.wtf/penga/",
+  "Games",
+  "https://vole.wtf/penga/social.jpg?v=2",
+  1796003912
+ ],
+ [
+  "One Stroke",
+  "One Stroke",
+  "Draw one line and drop the marble into the cup. A free daily physics puzzle: ten new sheets every day, three lines each, and a fixed amount of ink per sheet.",
+  "https://gamefinity.io/game/one-stroke",
+  "Games",
+  "https://cdn.gamefinity.org/one-stroke/media/081e0ecff56b816d/og.jpg",
+  1796003912
+ ],
+ [
+  "Cubicle Wreck",
+  "Cubicle Wreck",
+  "One small empty office and everything in it breaks. How big is your damage bill?",
+  "https://www.bored.com/arcade/cubicle-wreck/",
+  "Games",
+  "https://www.bored.com/arcade/cubicle-wreck/thumbnail.webp?v=2",
+  1796003912
+ ],
+ [
+  "Rage Pit",
+  "Rage Pit",
+  "Tap the button below to play.",
+  "https://ragepitgame.com/",
+  "Games",
+  "",
+  1796003912
+ ],
+ [
+  "Spend Elon’s Money",
+  "Spend Elon’s Money",
+  "Tap the button below to play.",
+  "https://neal.fun/spend-elon/",
+  "Games",
+  "",
+  1796003911
+ ],
+ [
+  "Battle Draw",
+  "Battle Draw",
+  "Tap the button below to play.",
+  "https://neal.fun/battle-draw/",
+  "Games",
+  "",
+  1796003911
  ],
  [
   "Bandcamp Daily",
