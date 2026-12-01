@@ -816,6 +816,7 @@ def write_share_pages(stories):
 USER_DB = "https://pop-the-feed-default-rtdb.firebaseio.com"
 USER_CATS, USER_SITES, USER_PER_SITE, USER_MAX_USERS = 3, 8, 15, 60
 USER_TOPICS, USER_PER_TOPIC = 6, 8
+NATIVE_CATS = ["Art", "Entertainment", "Oddities", "History", "Science"]   # users can also add sources and topics to these (only they see them)
 BASE_CATS = {"art", "entertainment", "oddities", "history", "science", "games"}
 
 def _uname(n):
@@ -848,7 +849,7 @@ def user_stories():
             if not isinstance(st, dict):
                 continue
             url, cat = str(st.get("url") or ""), _uname(st.get("cat"))
-            cat = next((c for c in cats if c.lower() == cat.lower()), None)
+            cat = next((c for c in cats + NATIVE_CATS if c.lower() == cat.lower()), None)
             if not cat or not re.match(r"https://[^\s]+$", url):
                 continue
             name = _uname(st.get("name")) or urllib.parse.urlparse(url).netloc.replace("www.", "")
@@ -880,7 +881,7 @@ def user_stories():
             if not isinstance(tp, dict):
                 continue
             q, cat = re.sub(r'["\\<>]', "", str(tp.get("q") or "")).strip()[:40], _uname(tp.get("cat"))
-            cat = next((c for c in cats if c.lower() == cat.lower()), None)
+            cat = next((c for c in cats + NATIVE_CATS if c.lower() == cat.lower()), None)
             if not q or not cat:
                 continue
             FEED_CAP = USER_PER_TOPIC
