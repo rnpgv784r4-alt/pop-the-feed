@@ -107,7 +107,7 @@ async function loadUsers(){const el=$('users');el.innerHTML='<div class="dim">Lo
    const h3=document.createElement('div');h3.className='cat';h3.textContent='Topics';body.appendChild(h3);
    if(!tops.length){const d=document.createElement('div');d.className='dim';d.textContent='None';body.appendChild(d)}
    tops.forEach(x=>{const d=document.createElement('div');d.className='row';d.textContent=x.q+' → '+x.cat;body.appendChild(d)});
-   if(mut.length){const h4=document.createElement('div');h4.className='cat';h4.textContent='Muted';body.appendChild(h4);const d=document.createElement('div');d.className='row';d.style.display='block';d.textContent=mut.map(x=>String(x).replace(/^Search: /,'')).join(', ');body.appendChild(d)}
+   if(mut.length){const h4=document.createElement('div');h4.className='cat';h4.textContent='Muted';body.appendChild(h4);const d=document.createElement('div');d.className='row';d.style.display='block';d.textContent=mut.map(x=>{x=String(x);if(x.startsWith('u:')){try{return 'story from '+new URL(x.slice(2)).hostname.replace(/^www\./,'')}catch(e){return 'a story'}}return x.replace(/^Search: /,'')}).join(', ');body.appendChild(d)}
    const rm=document.createElement('button');rm.className='warn';rm.type='button';rm.textContent='Remove this user\u2019s additions';rm.style.marginTop='10px';let armed=0;rm.onclick=async()=>{if(!armed){armed=1;rm.textContent='Tap again to remove';setTimeout(()=>{armed=0;rm.textContent='Remove this user\u2019s additions'},3500);return}
     const d=await fetch(DB+'/users/'+id+'.json',{method:'DELETE'});if(d.ok)loadUsers();else msg('Could not remove ('+d.status+')')};body.appendChild(rm);
    det.appendChild(body);el.appendChild(det)})}
