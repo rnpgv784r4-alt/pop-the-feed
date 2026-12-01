@@ -786,6 +786,12 @@
    "home": "https://www.dailyartmagazine.com/",
    "feeds": [],
    "cat": "Art"
+  },
+  {
+   "name": "Tiny Skies",
+   "home": "https://tinyskies.vercel.app/",
+   "feeds": [],
+   "cat": "Games"
   }
  ],
  "topics": [
