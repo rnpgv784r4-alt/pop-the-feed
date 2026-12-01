@@ -815,6 +815,7 @@ def write_share_pages(stories):
 # ---- per-user feeds: each phone can add up to 3 categories and a few sources (saved in Firebase by the app) ----
 USER_DB = "https://pop-the-feed-default-rtdb.firebaseio.com"
 USER_CATS, USER_SITES, USER_PER_SITE, USER_MAX_USERS = 3, 8, 15, 60
+USER_TOPICS, USER_PER_TOPIC = 6, 8
 BASE_CATS = {"art", "entertainment", "oddities", "history", "science", "games"}
 
 def _uname(n):
@@ -872,6 +873,38 @@ def user_stories():
             for g in got[:USER_PER_SITE]:
                 g[4] = cat
                 out.append(g)
+        topic_out = []
+        for tp in (u.get("topics") or [])[:USER_TOPICS]:
+            if not isinstance(tp, dict):
+                continue
+            q, cat = re.sub(r'["\\<>]', "", str(tp.get("q") or "")).strip()[:40], _uname(tp.get("cat"))
+            cat = next((c for c in cats if c.lower() == cat.lower()), None)
+            if not q or not cat:
+                continue
+            FEED_CAP = USER_PER_TOPIC
+            try:
+                got = parse(q, get("https://news.google.com/rss/search?q=" + urllib.parse.quote('"%s" when:%dd' % (q, TOPIC_DAYS)) + "&hl=en-US&gl=US&ceid=US:en"))
+            except Exception as e:
+                print("  user topic failed", q, e)
+                got = []
+            for g in got[:USER_PER_TOPIC]:
+                g[0] = "Search: " + q
+                g[4] = cat
+                topic_out.append(g)
+        for g in topic_out:
+            try:
+                if gn_id(g[3]):
+                    r = gn_resolve(g[3])
+                    if r:
+                        g[3] = r
+                if not gn_id(g[3]) and not g[5]:
+                    img, desc = og_meta(g[3])
+                    g[5] = img
+                    if desc and g[2].startswith("Tap the button"):
+                        g[2] = desc
+            except Exception:
+                pass
+        out += topic_out
         seen, uniq = set(), []
         for g in sorted(out, key=lambda x: -x[6]):
             if g[3] not in seen:
