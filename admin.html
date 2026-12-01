@@ -17,20 +17,23 @@ button{background:var(--acc);color:#35024a;font-weight:600;border:0}button.x{bac
 .cat{font-size:12px;color:var(--dim);margin:12px 0 2px;text-transform:uppercase;letter-spacing:.06em}
 small,.dim{color:var(--dim)}#bar{position:fixed;left:0;right:0;bottom:0;background:#2a0239;border-top:1px solid var(--line);padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));display:flex;gap:10px}
 #bar button{flex:1}#bar button.b2{background:#fff}#msg{position:fixed;left:14px;right:14px;bottom:78px;text-align:center;font-size:14px;color:var(--acc)}
+details.acc{background:var(--card);border:1px solid var(--line);border-radius:10px;margin:0 0 10px}details.acc>summary{list-style:none;cursor:pointer;min-height:48px;display:flex;align-items:center;gap:8px;padding:0 12px;font-weight:700}details.acc>summary::-webkit-details-marker{display:none}
+details.acc>summary::after{content:'\25B8';margin-left:auto;color:var(--dim);transition:transform .15s}details.acc[open]>summary::after{transform:rotate(90deg)}details.acc>summary i{font-style:normal;font-weight:600;font-size:12px;color:var(--dim);background:#2a0239;border-radius:10px;padding:2px 8px}
+details.acc>.in{padding:0 12px 12px}details.acc .card{background:#3b0b53;margin:8px 0}details.acc details.acc{background:#3b0b53}.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:middle}.ukv{font-size:13px;color:var(--dim);word-break:break-all}
+button.warn{background:#ff9aa8;color:#35024a}
 </style></head><body>
 <h1>Manage Pop The Feed</h1>
 <div id="tk" class="card"></div>
 <div id="app" hidden>
 <h2>Sites</h2><div id="sites"></div>
-<div class="card"><b>Add a site</b><div class="add"><input id="sn" placeholder="Name (optional)"><input id="su" placeholder="Site or feed address (https://…)" inputmode="url" autocapitalize="off"><select id="sc"></select><button id="sa">Add</button></div><small>If you paste the site's home page, the script looks for its feed on its own.</small></div>
-<h2>Topics &amp; people</h2><div id="topics"></div>
-<div class="card"><div class="add"><input id="tq" placeholder="Name or topic, e.g. David Lynch"><select id="tc"></select><button id="ta">Add</button></div><small>Each run searches the news for this and adds the latest stories to that color.</small></div>
-<h2>Blocked articles</h2><div id="blocked"></div>
-<div class="card"><div class="add"><input id="bq" placeholder="Article link, site, or words in the title" autocapitalize="off"><button id="ba">Block</button></div></div>
-<h2>Pinned articles</h2><div id="pins"></div>
-<div class="card"><div class="add"><input id="pu" placeholder="Article link (https://…)" inputmode="url" autocapitalize="off"><select id="pc"></select><button id="pa">Pin</button></div><small>Pinned articles stay at the top of their color until you remove them.</small></div>
-<h2>Song of the week</h2><div id="song"></div>
-<div class="card"><div class="add"><input id="mu" placeholder="YouTube link, Spotify link, or an .mp3 link" inputmode="url" autocapitalize="off"><button id="ma">Set song</button></div><small>Players tap the small music note in the banner to play it. Setting a new song replaces the old one. Tap Save to publish.</small></div>
+<details class="acc"><summary>Add a site</summary><div class="in"><div class="add"><input id="sn" placeholder="Name (optional)"><input id="su" placeholder="Site or feed address (https://…)" inputmode="url" autocapitalize="off"><select id="sc"></select><button id="sa">Add</button></div><small>If you paste the site's home page, the script looks for its feed on its own.</small></div></details>
+<h2>More</h2>
+<details class="acc"><summary>Topics &amp; people <i id="n_topics">0</i></summary><div class="in"><div id="topics"></div><div class="card"><div class="add"><input id="tq" placeholder="Name or topic, e.g. David Lynch"><select id="tc"></select><button id="ta">Add</button></div><small>Each run searches the news for this and adds the latest stories to that color.</small></div></div></details>
+<details class="acc"><summary>Blocked articles <i id="n_blocked">0</i></summary><div class="in"><div id="blocked"></div><div class="card"><div class="add"><input id="bq" placeholder="Article link, site, or words in the title" autocapitalize="off"><button id="ba">Block</button></div></div></div></details>
+<details class="acc"><summary>Pinned articles <i id="n_pins">0</i></summary><div class="in"><div id="pins"></div><div class="card"><div class="add"><input id="pu" placeholder="Article link (https://…)" inputmode="url" autocapitalize="off"><select id="pc"></select><button id="pa">Pin</button></div><small>Pinned articles stay at the top of their color until you remove them.</small></div></div></details>
+<details class="acc"><summary>Song of the week</summary><div class="in"><div id="song"></div><div class="card"><div class="add"><input id="mu" placeholder="YouTube link, Spotify link, or an .mp3 link" inputmode="url" autocapitalize="off"><button id="ma">Set song</button></div><small>Players tap the small music note in the banner to play it. Setting a new song replaces the old one. Tap Save to publish.</small></div></div></details>
+<h2>Users</h2>
+<details class="acc"><summary>User additions <i id="n_users">0</i></summary><div class="in"><div id="users"></div><button id="ur" type="button">Refresh</button><div><small>Each phone's own categories and sources, saved from the gear icon in the app. Their stories are fetched on every update and only show on that phone.</small></div></div></details>
 </div>
 <div id="msg"></div>
 <div id="bar" hidden><button id="save">Save</button><button id="run" class="b2">Save &amp; update now</button></div>
@@ -39,7 +42,7 @@ const CATS=['Art','Entertainment','Oddities','History','Science','Games'];
 const host=location.hostname.split('.')[0],seg=location.pathname.split('/')[1];
 const OWNER=localStorage.getItem('ptf_owner')||(location.hostname.endsWith('github.io')?host:'rnpgv784r4-alt');
 const REPO=localStorage.getItem('ptf_repo')||(location.hostname.endsWith('github.io')&&seg?seg:'pop-the-feed');
-const $=id=>document.getElementById(id);let tok=localStorage.getItem('ptf_token')||'',cfg=null,sha=null,dirty=false,music={song:''},msha=null,mdirty=false;
+const $=id=>document.getElementById(id);const openCats=new Set();let tok=localStorage.getItem('ptf_token')||'',cfg=null,sha=null,dirty=false,music={song:''},msha=null,mdirty=false;
 const msg=t=>{$('msg').textContent=t};
 const api=(p,o={})=>fetch('https://api.github.com/repos/'+OWNER+'/'+REPO+p,Object.assign({},o,{headers:{Authorization:'Bearer '+tok,Accept:'application/vnd.github+json','Content-Type':'application/json'}}));
 const opts=sel=>{sel.innerHTML=CATS.map(c=>'<option>'+c+'</option>').join('')};['sc','tc','pc'].forEach(i=>opts($(i)));
@@ -53,15 +56,15 @@ async function load(){
   if(r.status===404){cfg={sites:[],topics:[],blocked:[],pins:[]};sha=null}else{const j=await r.json();sha=j.sha;cfg=JSON.parse(dec(j.content))}
   ['sites','topics','blocked','pins'].forEach(k=>cfg[k]=cfg[k]||[]);
   try{const m=await api('/contents/music.json?ref=main');if(m.status===404){music={song:''};msha=null}else if(m.ok){const mj=await m.json();msha=mj.sha;music=JSON.parse(dec(mj.content))||{song:''}}}catch(e){}
-  msg('');$('app').hidden=false;$('bar').hidden=false;draw()}
+  msg('');$('app').hidden=false;$('bar').hidden=false;draw();loadUsers()}
  catch(e){msg('Could not load: '+e.message)}}
 function row(label,fn,extra){const d=document.createElement('div');d.className='row';const s=document.createElement('span');s.textContent=label;d.appendChild(s);if(extra)d.appendChild(extra);const b=document.createElement('button');b.className='x';b.textContent='×';b.setAttribute('aria-label','Remove');b.onclick=()=>{fn();dirty=true;draw()};d.appendChild(b);return d}
 function draw(){
  const S=$('sites');S.innerHTML='';
- CATS.forEach(c=>{const items=cfg.sites.filter(x=>x.cat===c);if(!items.length)return;const h=document.createElement('div');h.className='cat';h.textContent=c;S.appendChild(h);const card=document.createElement('div');card.className='card';
-  items.forEach(x=>{const sel=document.createElement('select');sel.innerHTML=CATS.map(k=>'<option'+(k===x.cat?' selected':'')+'>'+k+'</option>').join('');sel.onchange=()=>{x.cat=sel.value;dirty=true;draw()};card.appendChild(row(x.name,()=>{cfg.sites=cfg.sites.filter(y=>y!==x)},sel))});S.appendChild(card)});
+ CATS.forEach(c=>{const items=cfg.sites.filter(x=>x.cat===c);if(!items.length)return;const det=document.createElement('details');det.className='acc';det.open=openCats.has(c);det.ontoggle=()=>{det.open?openCats.add(c):openCats.delete(c)};const sm=document.createElement('summary');sm.textContent=c+' ';const ct=document.createElement('i');ct.textContent=items.length;sm.appendChild(ct);det.appendChild(sm);const card=document.createElement('div');card.className='in';
+  items.forEach(x=>{const sel=document.createElement('select');sel.innerHTML=CATS.map(k=>'<option'+(k===x.cat?' selected':'')+'>'+k+'</option>').join('');sel.onchange=()=>{x.cat=sel.value;dirty=true;draw()};card.appendChild(row(x.name,()=>{cfg.sites=cfg.sites.filter(y=>y!==x)},sel))});det.appendChild(card);S.appendChild(det)});
  const list=(id,arr,lab)=>{const el=$(id);el.innerHTML='';if(!arr.length){el.innerHTML='<div class="dim">None yet</div>';return}const card=document.createElement('div');card.className='card';arr.forEach(x=>card.appendChild(row(lab(x),()=>{arr.splice(arr.indexOf(x),1)})));el.appendChild(card)};
- list('topics',cfg.topics,x=>x.q+' · '+x.cat);list('blocked',cfg.blocked,x=>x);list('pins',cfg.pins,x=>x.cat+' · '+x.url);
+ list('topics',cfg.topics,x=>x.q+' · '+x.cat);list('blocked',cfg.blocked,x=>x);list('pins',cfg.pins,x=>x.cat+' · '+x.url);$('n_topics').textContent=cfg.topics.length;$('n_blocked').textContent=cfg.blocked.length;$('n_pins').textContent=cfg.pins.length;
  const SG=$('song');SG.innerHTML='';if(music.song){const card=document.createElement('div');card.className='card';card.appendChild(row(songLabel(music.song),()=>{music.song='';mdirty=true}));SG.appendChild(card)}else SG.innerHTML='<div class="dim">No song set. The music note stays hidden.</div>';
  msg(dirty||mdirty?'Unsaved changes':'')}
 const clean=v=>v.trim();
@@ -87,5 +90,24 @@ async function saveCfg(){
  sha=(await r.json()).content.sha;dirty=false;draw();msg('Saved ✓');return true}
 $('save').onclick=()=>{save()};
 $('run').onclick=async()=>{if(!(await save()))return;msg('Starting update…');const r=await api('/actions/workflows/update.yml/dispatches',{method:'POST',body:JSON.stringify({ref:'main'})});msg(r.status===204?'Saved. Update started — new stories in about a minute.':'Saved, but the update did not start ('+r.status+'). The token needs Actions: read and write.')};
+const DB='https://pop-the-feed-default-rtdb.firebaseio.com',PAL={Art:'#D63384',Entertainment:'#E8603C',Oddities:'#E8A020',History:'#8E7BE0',Science:'#1FA58C'};
+const ago=t=>{if(!t)return'';const m=Math.max(0,(Date.now()-t)/6e4|0);return m<60?m+' min ago':m<1440?(m/60|0)+' h ago':(m/1440|0)+' d ago'};
+async function loadUsers(){const el=$('users');el.innerHTML='<div class="dim">Loading…</div>';
+ try{const r=await fetch(DB+'/users.json');if(!r.ok){el.innerHTML='<div class="dim">Could not read users ('+r.status+'). In Firebase, the rules need to allow reading and writing /users.</div>';return}
+  const all=(await r.json())||{},ids=Object.keys(all).sort((a,b)=>((all[b]&&all[b].ts)||0)-((all[a]&&all[a].ts)||0));$('n_users').textContent=ids.length;el.innerHTML='';
+  if(!ids.length){el.innerHTML='<div class="dim">No one has added anything yet.</div>';return}
+  ids.forEach(id=>{const u=all[id]||{},cats=u.cats||[],sites=u.sites||[];const det=document.createElement('details');det.className='acc';const sm=document.createElement('summary');sm.textContent='User '+id.slice(0,6)+' ';const ct=document.createElement('i');ct.textContent=cats.length+' cat · '+sites.length+' src'+(u.ts?' · '+ago(u.ts):'');sm.appendChild(ct);det.appendChild(sm);
+   const body=document.createElement('div');body.className='in';
+   const h=document.createElement('div');h.className='cat';h.textContent='Categories';body.appendChild(h);
+   if(!cats.length){const d=document.createElement('div');d.className='dim';d.textContent='None';body.appendChild(d)}
+   cats.forEach(c=>{const d=document.createElement('div');d.className='row';const dot=document.createElement('span');dot.className='dot';dot.style.cssText='flex:0 0 10px;background:'+(PAL[c.col]||'#999');const t=document.createElement('span');t.textContent=c.n+' · '+(c.col||'');d.appendChild(dot);d.appendChild(t);body.appendChild(d)});
+   const h2=document.createElement('div');h2.className='cat';h2.textContent='Sources';body.appendChild(h2);
+   if(!sites.length){const d=document.createElement('div');d.className='dim';d.textContent='None';body.appendChild(d)}
+   sites.forEach(x=>{const d=document.createElement('div');d.className='row';d.style.display='block';const a=document.createElement('div');a.textContent=x.name+' → '+x.cat;const b=document.createElement('div');b.className='ukv';b.textContent=x.url;d.appendChild(a);d.appendChild(b);body.appendChild(d)});
+   const rm=document.createElement('button');rm.className='warn';rm.type='button';rm.textContent='Remove this user\u2019s additions';rm.style.marginTop='10px';let armed=0;rm.onclick=async()=>{if(!armed){armed=1;rm.textContent='Tap again to remove';setTimeout(()=>{armed=0;rm.textContent='Remove this user\u2019s additions'},3500);return}
+    const d=await fetch(DB+'/users/'+id+'.json',{method:'DELETE'});if(d.ok)loadUsers();else msg('Could not remove ('+d.status+')')};body.appendChild(rm);
+   det.appendChild(body);el.appendChild(det)})}
+ catch(e){el.innerHTML='<div class="dim">Could not load users: '+e.message+'</div>'}}
+$('ur').onclick=loadUsers;
 tokenUI();load();
 </script></body></html>

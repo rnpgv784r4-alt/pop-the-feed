@@ -812,6 +812,80 @@ def write_share_pages(stories):
             pass
     print("share pages:", len(keep))
 
+# ---- per-user feeds: each phone can add up to 3 categories and a few sources (saved in Firebase by the app) ----
+USER_DB = "https://pop-the-feed-default-rtdb.firebaseio.com"
+USER_CATS, USER_SITES, USER_PER_SITE, USER_MAX_USERS = 3, 8, 15, 60
+BASE_CATS = {"art", "entertainment", "oddities", "history", "science", "games"}
+
+def _uname(n):
+    return re.sub(r"[\"\\<>]", "", str(n or "")).strip()[:14]
+
+def user_stories():
+    """Reads every user's saved categories and sources and writes s/u-<id>.json with their stories."""
+    global FEED_CAP
+    try:
+        users = json.loads(get(USER_DB + "/users.json?orderBy=%22ts%22&limitToLast=" + str(USER_MAX_USERS)).decode("utf-8", "ignore")) or {}
+    except Exception as e:
+        print("user feeds: could not read users:", e)
+        return
+    if not isinstance(users, dict):
+        return
+    os.makedirs("s", exist_ok=True)
+    n_users = 0
+    for uid, u in users.items():
+        if not re.fullmatch(r"[A-Za-z0-9]{12,40}", str(uid)) or not isinstance(u, dict):
+            continue
+        cats = []
+        for c in (u.get("cats") or [])[:USER_CATS]:
+            nm = _uname(c.get("n") if isinstance(c, dict) else "")
+            if nm and nm.lower() not in BASE_CATS and nm.lower() not in [x.lower() for x in cats]:
+                cats.append(nm)
+        out = []
+        for st in (u.get("sites") or [])[:USER_SITES]:
+            if not isinstance(st, dict):
+                continue
+            url, cat = str(st.get("url") or ""), _uname(st.get("cat"))
+            cat = next((c for c in cats if c.lower() == cat.lower()), None)
+            if not cat or not re.match(r"https://[^\s]+$", url):
+                continue
+            name = _uname(st.get("name")) or urllib.parse.urlparse(url).netloc.replace("www.", "")
+            FEED_CAP = USER_PER_SITE
+            got = []
+            try:
+                if re.search(r"(/feed|/rss|\.xml|\.rss|/atom)", url, re.I):
+                    got = parse(name, get(url))
+                if not got:
+                    for f in discover(url):
+                        got = parse(name, get(f))
+                        if got:
+                            break
+            except Exception as e:
+                print("  user site failed", name, e)
+            if not got:
+                try:
+                    dom = urllib.parse.urlparse(url).netloc.lower().replace("www.", "")
+                    got = parse(name, get("https://news.google.com/rss/search?q=" + urllib.parse.quote("site:%s when:30d" % dom) + "&hl=en-US&gl=US&ceid=US:en"))
+                    for g in got:
+                        g[0] = name
+                except Exception as e:
+                    print("  user site fallback failed", name, e)
+            for g in got[:USER_PER_SITE]:
+                g[4] = cat
+                out.append(g)
+        seen, uniq = set(), []
+        for g in sorted(out, key=lambda x: -x[6]):
+            if g[3] not in seen:
+                seen.add(g[3])
+                uniq.append(g)
+        uniq = uniq[:90]
+        try:
+            json.dump(uniq, open(os.path.join("s", "u-%s.json" % uid), "w"), ensure_ascii=False)
+            n_users += 1
+            print("user", uid[:6], len(cats), "categories,", len(uniq), "stories")
+        except Exception as e:
+            print("user file failed", uid[:6], e)
+    print("user feeds:", n_users, "users")
+
 URL_TOPICS = []   # a web address typed into Topics: treated like a pinned article
 
 def game_story(name, home):
@@ -944,6 +1018,10 @@ def main():
             print("share pages failed:", ex)
     else:
         print("too few stories; keeping old file")
+    try:
+        user_stories()
+    except Exception as ex:
+        print("user feeds failed:", ex)
 
 if __name__ == "__main__":
     main()
