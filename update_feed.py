@@ -825,12 +825,14 @@ def user_stories():
     """Reads every user's saved categories and sources and writes s/u-<id>.json with their stories."""
     global FEED_CAP
     try:
-        users = json.loads(get(USER_DB + "/users.json?orderBy=%22ts%22&limitToLast=" + str(USER_MAX_USERS)).decode("utf-8", "ignore")) or {}
+        users = json.loads(get(USER_DB + "/users.json").decode("utf-8", "ignore")) or {}
     except Exception as e:
         print("user feeds: could not read users:", e)
         return
     if not isinstance(users, dict):
         return
+    # newest saves first, only the most recent USER_MAX_USERS (done here: Firebase needs an index for server-side sorting)
+    users = dict(sorted(users.items(), key=lambda kv: -((kv[1].get("ts") if isinstance(kv[1], dict) and isinstance(kv[1].get("ts"), (int, float)) else 0)))[:USER_MAX_USERS])
     os.makedirs("s", exist_ok=True)
     n_users = 0
     for uid, u in users.items():
