@@ -816,6 +816,8 @@ def write_share_pages(stories):
 USER_DB = "https://pop-the-feed-default-rtdb.firebaseio.com"
 USER_CATS, USER_SITES, USER_PER_SITE, USER_MAX_USERS = 3, 8, 15, 60
 USER_TOPICS, USER_PER_TOPIC = 6, 8
+USER_PL_RE = re.compile(r"(?:youtube\.com|youtu\.be)/[^\s]*?[?&]list=([A-Za-z0-9_-]{10,})", re.I)   # also catches a video link that carries a playlist (watch?v=...&list=...)
+USER_PLAYLIST_MAX = 50   # videos kept from each YouTube playlist a user adds
 NATIVE_CATS = ["Art", "Entertainment", "Oddities", "History", "Science"]   # users can also add sources and topics to these (only they see them)
 BASE_CATS = {"art", "entertainment", "oddities", "history", "science", "games"}
 
@@ -853,6 +855,17 @@ def user_stories():
             if not cat or not re.match(r"https://[^\s]+$", url):
                 continue
             name = _uname(st.get("name")) or urllib.parse.urlparse(url).netloc.replace("www.", "")
+            pm = PLAYLIST_RE.search(url) or USER_PL_RE.search(url)
+            if pm:
+                # a YouTube playlist: its own videos, in the playlist's order (the app hands them out one at a time)
+                try:
+                    pl = yt_playlist(name, pm.group(1), cat)[:USER_PLAYLIST_MAX]
+                except Exception as e:
+                    pl = []
+                    print("  user playlist failed", name, e)
+                print("  user playlist", name, len(pl), "videos")
+                out += pl
+                continue
             FEED_CAP = USER_PER_SITE
             got = []
             try:
@@ -913,7 +926,9 @@ def user_stories():
             if g[3] not in seen:
                 seen.add(g[3])
                 uniq.append(g)
-        uniq = uniq[:90]
+        isser = lambda g: len(g) > 8 and isinstance(g[8], dict) and g[8].get("series")
+        # playlist videos keep their order and are never cut; everything else is capped
+        uniq = sorted([g for g in uniq if isser(g)], key=lambda g: (str(g[8]["series"]), g[8]["seq"])) + [g for g in uniq if not isser(g)][:90]
         try:
             json.dump(uniq, open(os.path.join("s", "u-%s.json" % uid), "w"), ensure_ascii=False)
             n_users += 1
