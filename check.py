@@ -124,6 +124,87 @@ except ImportError:
 except Exception as e:
     warn("Browser test could not finish", str(e)[:200])
 
+# 7. Out-of-date pieces: GitHub action versions, Node/Python end-of-life, outside packages
+#    Looks things up online when it can; otherwise uses the dates known when this file was written.
+import datetime, glob, urllib.request
+TODAY = datetime.date.today()
+def fetch_json(url):
+    h = {"User-Agent": "ptf-health-check", "Accept": "application/json"}
+    if "api.github.com" in url and os.environ.get("GITHUB_TOKEN"):
+        h["Authorization"] = "Bearer " + os.environ["GITHUB_TOKEN"]
+    try:
+        with urllib.request.urlopen(urllib.request.Request(url, headers=h), timeout=10) as r:
+            return json.load(r)
+    except Exception:
+        return None
+
+wf_text = {}
+for p in sorted(glob.glob(os.path.join(ROOT, ".github", "workflows", "*.y*ml"))):
+    wf_text[os.path.basename(p)] = open(p, encoding="utf-8").read()
+
+# 7a. Action versions (e.g. actions/checkout@v4)
+KNOWN_ACTIONS = {"actions/checkout": 5, "actions/setup-node": 5, "actions/setup-python": 6}  # fallback, Dec 2026
+old_actions, looked_up = [], True
+for wf, txt in wf_text.items():
+    for name, ver in sorted(set(re.findall(r"uses:\s*([\w.-]+/[\w.-]+)@v(\d+)", txt))):
+        latest = None
+        d = fetch_json(f"https://api.github.com/repos/{name}/releases/latest")
+        if d and re.match(r"v?(\d+)", str(d.get("tag_name", ""))):
+            latest = int(re.match(r"v?(\d+)", d["tag_name"]).group(1))
+        else:
+            looked_up = False; latest = KNOWN_ACTIONS.get(name)
+        if latest and int(ver) < latest:
+            old_actions.append(f"{name}@v{ver} in {wf} (newest: v{latest})")
+if old_actions:
+    warn("Older GitHub action versions: " + "; ".join(old_actions),
+         "Old versions keep working for a while, then GitHub turns them off and the hourly update or this check stops.")
+else:
+    ok("GitHub action versions are current" + ("" if looked_up else " (checked against saved list)"),
+       "Old ones eventually get switched off by GitHub.")
+
+# 7b. Node and Python end-of-life
+EOL = {("nodejs", "18"): "2025-04-30", ("nodejs", "20"): "2026-04-30", ("nodejs", "22"): "2027-04-30",
+       ("nodejs", "24"): "2028-04-30", ("python", "3.9"): "2025-10-31", ("python", "3.10"): "2026-10-31",
+       ("python", "3.11"): "2027-10-31", ("python", "3.12"): "2028-10-31", ("python", "3.13"): "2029-10-31"}
+def eol_date(prod, cycle):
+    d = fetch_json(f"https://endoflife.date/api/{prod}/{cycle}.json")
+    v = d.get("eol") if isinstance(d, dict) else None
+    if isinstance(v, str):
+        try: return datetime.date.fromisoformat(v)
+        except ValueError: pass
+    s = EOL.get((prod, cycle))
+    return datetime.date.fromisoformat(s) if s else None
+used = set()
+for wf, txt in wf_text.items():
+    for v in re.findall(r"node-version:\s*['\"]?(\d+)", txt): used.add(("nodejs", "Node", v, wf))
+    for v in re.findall(r"python-version:\s*['\"]?(\d+\.\d+)", txt): used.add(("python", "Python", v, wf))
+eol_bad, eol_soon, eol_ok = [], [], []
+for prod, label, v, wf in sorted(used):
+    d = eol_date(prod, v)
+    if not d: eol_soon.append(f"{label} {v} in {wf} (support date unknown)"); continue
+    if d <= TODAY: eol_bad.append(f"{label} {v} in {wf} (support ended {d:%b %Y})")
+    elif (d - TODAY).days < 183: eol_soon.append(f"{label} {v} in {wf} (support ends {d:%b %Y})")
+    else: eol_ok.append(f"{label} {v}")
+if eol_bad: warn("Out of support: " + "; ".join(eol_bad), "No more security fixes. Move to a newer version soon.")
+if eol_soon: warn("Support ending soon: " + "; ".join(eol_soon), "Plan to move to a newer version.")
+if eol_ok and not eol_bad and not eol_soon:
+    ok("Node and Python versions are still supported (" + ", ".join(eol_ok) + ")", "Old versions stop getting security fixes.")
+
+# 7c. Outside packages: the hourly update should only use Python's built-in parts
+extra = set()
+for f in ("update_feed.py",):
+    p = os.path.join(ROOT, f)
+    if not os.path.exists(p): continue
+    for m in re.findall(r"^\s*(?:import|from)\s+([\w.]+(?:\s*,\s*[\w.]+)*)", read(f), re.M):
+        for name in re.split(r"\s*,\s*", m):
+            top = name.split(".")[0].split(" ")[0]
+            if top and top not in sys.stdlib_module_names: extra.add(top)
+if extra:
+    warn("update_feed.py uses outside packages: " + ", ".join(sorted(extra)),
+         "The hourly update doesn't install them, so it may fail. Outside packages also need updating over time.")
+else:
+    ok("The hourly update uses no outside packages", "Nothing extra to install or keep up to date.")
+
 # Report
 icon = {"ok": "✅", "warn": "⚠️", "bad": "❌"}
 lines = ["# Pop The Feed health check", ""]

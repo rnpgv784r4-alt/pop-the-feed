@@ -4,19 +4,26 @@ on:
     branches: [main]
     paths-ignore: ['stories.json', 's/**']
   pull_request:
+  schedule:
+    - cron: '23 13 * * 1'   # Mondays, about 7-8 AM Central
   workflow_dispatch:
+permissions:
+  contents: read
 jobs:
   check:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with: { node-version: 20 }
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: 24 }
+      - uses: actions/setup-python@v6
         with: { python-version: '3.12' }
       - name: Install browser for the page test
         run: |
           pip install playwright
           playwright install --with-deps chromium
       - name: Run health check
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 check.py
