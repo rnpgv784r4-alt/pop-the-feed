@@ -150,7 +150,10 @@ def bad_body(body):
 def reader_body(raw, desc=""):
     """Reader view content, ONLY from the full text a publisher puts in its own feed (content:encoded).
     Returns [["p",text],["h",text],["i",url],...] (+ ["m",""] when cut short), or None when the feed only has an excerpt."""
-    raw = re.sub(r"(?is)<(script|style|figcaption|iframe|noscript|aside|form)\b.*?</\1>", " ", raw or "")
+    # a YouTube video in the article is kept (as its ID) so the Reader can play it in place
+    raw = re.sub(r"(?is)<iframe\b[^>]*?(?:data-src|src)=[\"'][^\"']*?youtube(?:-nocookie)?\.com/embed/([A-Za-z0-9_-]{11})[^>]*>.*?</iframe>",
+                 lambda m: "\n\x02" + m.group(1) + "\x02\n", raw or "")
+    raw = re.sub(r"(?is)<(script|style|figcaption|iframe|noscript|aside|form)\b.*?</\1>", " ", raw)
     raw = re.sub(r"(?is)<!--.*?-->", " ", raw)
     raw = re.sub(r"(?is)</?(?:picture|source|svg|path|button|video|audio|track)\b[^<>]*>", " ", raw)
     raw = re.sub(r"<[^<>]*>", lambda m: re.sub(r"\s+", " ", m.group(0)), raw)   # tags split over lines must not leak
@@ -163,6 +166,11 @@ def reader_body(raw, desc=""):
     for line in raw.split("\n"):
         line = line.strip()
         if not line:
+            continue
+        if line.startswith("\x02"):
+            vid = line.strip("\x02")
+            if re.fullmatch(r"[A-Za-z0-9_-]{11}", vid) and sum(1 for b in out if b[0] == "v") < 2 and ["v", vid] not in out:
+                out.append(["v", vid])
             continue
         if line.startswith("\x00"):
             u = good_img(line.strip("\x00"))
@@ -341,10 +349,32 @@ def _walk(o, key):
         for v in o:
             yield from _walk(v, key)
 
+def _pl_meta(data, meta):
+    """Fill meta with the playlist's own title ("pt") and its channel ("by"), from whichever page layout YouTube sent."""
+    def txt(o):
+        if isinstance(o, str): return o
+        if isinstance(o, dict):
+            if "simpleText" in o: return o["simpleText"]
+            if "runs" in o: return "".join(r.get("text", "") for r in o["runs"])
+            if "content" in o and isinstance(o["content"], str): return o["content"]
+        return ""
+    for r in _walk(data, "playlistMetadataRenderer"):
+        if isinstance(r, dict) and not meta.get("pt"): meta["pt"] = txt(r.get("title"))
+    for r in _walk(data, "ownerText"):
+        if r and not meta.get("by"): meta["by"] = txt(r)
+    for h in _walk(data, "pageHeaderViewModel"):   # newer layout: the channel shows as "by <name>"
+        for c in _walk(h, "content"):
+            if isinstance(c, str) and c.startswith("by ") and not meta.get("by"): meta["by"] = c[3:].strip()
+    for r in _walk(data, "shortBylineText"):        # last resort: the channel of most of its videos
+        b = txt(r)
+        if b: meta.setdefault("_bylines", []).append(b)
+
 def yt_playlist(name, pid, cat):
     """A YouTube playlist: one story per video, in the playlist's own order, so the app can hand them out one at a time, in order."""
-    vids = []
+    vids, meta = [], {}
     def grab(data):
+        try: _pl_meta(data, meta)
+        except Exception: pass
         for r in _walk(data, "playlistVideoRenderer"):
             vid = r.get("videoId")
             t = "".join(x.get("text", "") for x in (r.get("title", {}) or {}).get("runs", []))
@@ -390,11 +420,24 @@ def yt_playlist(name, pid, cat):
             print("  playlist: used the 15-video feed for", pid)
         except Exception as e:
             print("  playlist feed failed", pid, e)
+    if not meta.get("by") and meta.get("_bylines"):
+        bl = meta["_bylines"]; meta["by"] = max(set(bl), key=bl.count)
+    if not meta.get("by") or not meta.get("pt"):
+        try:   # the small RSS feed names the playlist and its channel
+            feed = urllib.request.urlopen(urllib.request.Request("https://www.youtube.com/feeds/videos.xml?playlist_id=" + pid, headers=UA), timeout=20).read().decode("utf-8", "ignore")
+            top = feed.split("<entry>")[0]
+            t = re.search(r"<title>([^<]*)", top); a = re.search(r"<author>\s*<name>([^<]*)", top)
+            if t and not meta.get("pt"): meta["pt"] = html.unescape(t.group(1)).strip()
+            if a and not meta.get("by"): meta["by"] = html.unescape(a.group(1)).strip()
+        except Exception as e:
+            print("  playlist name lookup failed", pid, e)
+    info = {k: meta[k][:80] for k in ("pt", "by") if meta.get(k)}
+    print("  playlist", pid, "title:", info.get("pt", "?"), "| by:", info.get("by", "?"))
     now = int(time.time())
     out = []
     for k, (vid, t) in enumerate(vids, 1):
         out.append([name, t, "Video %d of %d in %s." % (k, len(vids), name), "https://www.youtube.com/watch?v=" + vid, cat,
-                    "https://i.ytimg.com/vi/%s/hqdefault.jpg" % vid, now - k, [], {"series": pid, "seq": k, "of": len(vids)}])
+                    "https://i.ytimg.com/vi/%s/hqdefault.jpg" % vid, now - k, [], dict({"series": pid, "seq": k, "of": len(vids)}, **info)])
     return out
 
 def pick(stories):
