@@ -822,6 +822,12 @@
    "home": "https://trackracer.io/",
    "feeds": [],
    "cat": "Games"
+  },
+  {
+   "name": "Live Science",
+   "home": "https://www.livescience.com/premium?utm_source=internal_nav&utm_medium=mobile_header_nav&utm_campaign=live_science_pro",
+   "feeds": [],
+   "cat": "Science"
   }
  ],
  "topics": [
