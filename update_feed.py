@@ -808,6 +808,49 @@ def share_id(url):
         out = "0123456789abcdefghijklmnopqrstuvwxyz"[r] + out
     return out.rjust(9, "0")
 
+# the page a shared Daily album link opens: same look as the Daily window in the app, with Bandcamp's player ready to press
+PAGE_TPL = """<!doctype html><html lang="en"><head><meta charset="utf-8"><!--g:{{NOW}}--><!--v:4--><title>{{TITLE}}</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta property="og:type" content="music.album"><meta property="og:site_name" content="Pop The Feed">
+<meta property="og:title" content="{{TITLE}}"><meta property="og:description" content="{{DESC}}">
+<meta property="og:image" content="{{IMG}}"><meta property="og:url" content="{{URL}}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800&display=swap">
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%}
+body{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:18px 0;color:#f3e9fb;font:13px Tahoma,Verdana,sans-serif;
+background:radial-gradient(70% 38% at 12% 8%,#2aa8a0 0,transparent 70%),radial-gradient(60% 34% at 92% 14%,#e0402a 0,transparent 70%),radial-gradient(70% 36% at 10% 56%,#e8a21e 0,transparent 70%),radial-gradient(64% 36% at 94% 62%,#d2278c 0,transparent 70%),radial-gradient(70% 34% at 50% 100%,#2aa8a0 0,transparent 70%),#4b1a78}
+#dc{width:min(90vw,420px);border-radius:22px;background:linear-gradient(rgba(54,24,61,.76),rgba(56,26,63,.8));-webkit-backdrop-filter:blur(7px) saturate(1.25);backdrop-filter:blur(7px) saturate(1.25);box-shadow:0 14px 40px rgba(10,0,25,.5),inset 0 0 0 1px rgba(214,190,255,.28);overflow:hidden}
+#dt{height:60px;display:flex;align-items:center;gap:10px;padding:0 8px 0 14px;border-radius:22px 22px 0 0;background:linear-gradient(rgba(224,202,244,.86),rgba(210,184,232,.8));border-bottom:1px solid rgba(255,255,255,.35);color:#2c1631}
+#dt i{flex:none;display:block;width:26px;height:26px;border-radius:50%;opacity:.78;background:radial-gradient(ellipse 32% 24% at 32% 26%,rgba(255,255,255,.95),rgba(255,255,255,0)),radial-gradient(circle at 50% 50%,transparent 58%,#6a33b0 100%),radial-gradient(circle at 35% 30%,#c9a4f5,#8f55d6 60%,#6a33b0);box-shadow:inset 0 0 0 1px rgba(255,255,255,.55),inset 0 -3px 6px rgba(70,20,120,.3)}
+#dt span{display:flex;flex-direction:column;justify-content:center;gap:3px;min-width:0}
+#dt em{font-style:normal;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-family:'Montserrat','Avenir Next',Arial,sans-serif;font-weight:800;text-transform:uppercase;color:#2c1631}
+#dt em:first-child{font-size:16px;line-height:1;letter-spacing:.04em}#dt em:last-child{font-size:19px;line-height:1}
+#db{padding:14px 16px}
+#dr{display:flex;gap:12px;align-items:flex-start;margin:0 0 10px}
+#dimg{width:96px;height:96px;flex:none;border:1px solid #ad80e4;border-radius:4px;background:#2f1736;object-fit:cover}
+#dk{font:700 11px Tahoma,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#c3a1f9}
+#dh{margin:3px 0;font:700 18px/1.25 Georgia,'Times New Roman',serif;color:#fff}
+#dby{color:#d9c4ee;font:13px Tahoma,sans-serif}
+#dbl{margin:0 0 10px;font:14px/1.45 Georgia,'Times New Roman',serif;color:#f1e6fa}
+#dpw{margin:0 0 6px;border:1px solid #ad80e4;border-radius:4px;overflow:hidden;background:#dfc6f1}
+#dpl{display:block;width:100%;height:120px;border:0}
+#dnr{display:flex;align-items:center;gap:12px;margin:0 0 12px}
+#dnx{display:block;padding:10px 16px;border:2px solid #a870c0;border-radius:10px;background:#43284b;color:#fff;text-decoration:none;font:700 15px -apple-system,'Helvetica Neue',Arial,sans-serif}
+#dct{color:#c9b2e0;font:700 13px -apple-system,'Helvetica Neue',Arial,sans-serif}
+#dhint{margin:0 0 10px;color:#c9b2e0;font:12px/1.35 Tahoma,sans-serif}
+#dlk a{display:block;margin:0 0 8px;padding:10px 12px;border:2px solid #fff;border-radius:6px;color:#fff;text-decoration:none;font:700 14px Tahoma,Verdana,sans-serif}
+</style></head><body><div id="dc"><div id="dt"><i></i><span><em>Bandcamp Daily</em><em>Album of the Day</em></span></div>
+<div id="db"><div id="dr">{{COVER}}<div><div id="dk">Album of the Day</div><div id="dh">{{ALBUM}}</div><div id="dby">{{ARTIST}}</div></div></div>
+<p id="dbl">{{BLURB}}</p>
+<div id="dpw"><iframe id="dpl" title="Bandcamp player" src="{{PLAYER}}" allow="autoplay; encrypted-media" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+<div id="dnr"><a id="dnx" href="{{NEXT}}">Next artist &#8250;</a>{{CTR}}</div>
+<p id="dhint">Press play above. Tap Next artist to hear the other picks on Pop The Feed.</p>
+<div id="dlk">{{LINKS}}</div></div></div></body></html>"""
+
+
 def write_share_pages(stories):
     """One tiny page per story in s/: gives chat apps and social sites a title + picture, then opens the app on that story."""
     import html, re as _re
@@ -843,6 +886,37 @@ def write_share_pages(stories):
                 '<script>location.replace(%s)</script><p><a href="%s">Open in Pop The Feed</a></p></body></html>'
                 ) % (now, e(title), e(title), e(desc[:300]), e(img), e(SITE + "s/" + sid + ".html"), e(target), json.dumps(target), e(target))
         open(fn, "w", encoding="utf-8").write(page)
+    # Daily music: one page per album (today's pick and the "next artist" ones). It gives the text message a cover + title, then opens the Daily window on that album.
+    for st in stories:
+        if st[4] != "DailyMusic":
+            continue
+        ex = st[8] if len(st) > 8 and isinstance(st[8], dict) else {}
+        items = [{"album": ex.get("album") or st[1], "artist": ex.get("artist") or "", "blurb": ex.get("blurb") or st[2] or "", "player": ex.get("player") or "", "img": st[5], "links": ex.get("links") or [], "url": st[3]}]
+        items += [m for m in (ex.get("more") or []) if isinstance(m, dict)]
+        for pos, it in enumerate(items):
+            pl = it.get("player") or ""
+            if not pl.startswith("https://bandcamp.com/EmbeddedPlayer/"):
+                continue
+            did = share_id(pl)
+            keep.add("d" + did + ".html")
+            title = (it.get("album") or "Album of the Day") + ((" \u2014 " + it["artist"]) if it.get("artist") else "")
+            desc = "Bandcamp Daily pick. " + (it.get("blurb") or "Press play on Pop The Feed.")
+            img = it.get("img") if str(it.get("img") or "").startswith("http") else SITE + "apple-touch-icon.PNG"
+            e = lambda x: html.escape(x or "", quote=True)
+            target = "../index.html?d=" + did
+            player = pl.replace("bgcol=ffffff", "bgcol=dfc6f1").replace("linkcol=0687f5", "linkcol=5b2d91")
+            cover = ('<img id="dimg" src="%s" alt="" referrerpolicy="no-referrer">' % e(img)) if str(it.get("img") or "").startswith("http") else ""
+            lks = ""
+            for l in list(it.get("links") or []) + ([{"n": "Read the review", "u": it.get("url")}] if str(it.get("url") or "").startswith("http") else []):
+                if isinstance(l, dict) and str(l.get("u") or "").startswith("http"):
+                    lks += '<a href="%s" target="_blank" rel="noopener noreferrer">%s &#8250;</a>' % (e(l["u"]), e(l.get("n") or "Bandcamp"))
+            ctr = ('<span id="dct">Artist %d of %d</span>' % (pos + 1, len(items))) if len(items) > 1 else ""
+            page = PAGE_TPL
+            for k, v in (("{{NOW}}", str(now)), ("{{TITLE}}", e(title)), ("{{DESC}}", e(desc[:300])), ("{{IMG}}", e(img)), ("{{URL}}", e(SITE + "s/d" + did + ".html")),
+                         ("{{COVER}}", cover), ("{{ALBUM}}", e(it.get("album") or "Album of the Day")), ("{{ARTIST}}", ("by " + e(it["artist"])) if it.get("artist") else ""),
+                         ("{{BLURB}}", e(it.get("blurb") or "")), ("{{PLAYER}}", e(player)), ("{{NEXT}}", e(target)), ("{{CTR}}", ctr), ("{{LINKS}}", lks)):
+                page = page.replace(k, v)
+            open(os.path.join("s", "d" + did + ".html"), "w", encoding="utf-8").write(page)
     # drop pages of stories that left the feed more than 30 days ago
     for f in os.listdir("s"):
         if f in keep or not f.endswith(".html"):
