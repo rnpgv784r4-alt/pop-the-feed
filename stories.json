@@ -1,6 +1,33 @@
 [
  [
   "fangoria.com",
+  "RESIDENT EVIL REQUIEM DLC Brings A Fan Favorite Character Back To The Series",
+  "Watch the first trailer for ECHOES OF SPENCER right here.",
+  "https://www.fangoria.com/resident-evil-requiem-dlc/",
+  "Art",
+  "https://www.fangoria.com/wp-content/uploads/2026/12/REQUIEM-ECHOES-OF-SPENCER.png",
+  1796957191
+ ],
+ [
+  "Stereogum",
+  "The Weeknd & Michael McDonald Perform Their GTA 6 Songs At The Game Awards, Justice Drop Score Feat. Djo…",
+  "The post The Weeknd & Michael McDonald Perform Their <em>GTA 6</em> Songs At The Game Awards, Justice Drop Score Feat.",
+  "https://stereogum.com/2535117/the-weeknd-michael-mcdonald-perform-their-gta-6-songs-at-the-game-awards-justice-drop-score-feat-djo-boys-noize-more/news/",
+  "Art",
+  "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/GettyImages-2308682766.jpg?w=564",
+  1796954700
+ ],
+ [
+  "Lost Coast Outpost",
+  "The Saul Smith Stewart Quintet: The LoCO Lowdown",
+  "Humboldt County",
+  "https://lostcoastoutpost.com/lowdown/events/the-saul-smith-stewart-quintet-with-special-guests/",
+  "Art",
+  "https://lostcoastoutpost.com/media/uploads/event/56777/image.png",
+  1796954471
+ ],
+ [
+  "fangoria.com",
   "Top Horror Movies Streaming This Week",
   "ROSE OF NEVADA and THE SUBSTANCE roll into this week's top ten and favorites like INSIDIOUS: OUT OF THE FURTHER and GREEN ROOM are stoking the heat for the most popular scary movies on…",
   "https://www.fangoria.com/top-horror-movies-streaming-this-week/",
@@ -364,15 +391,6 @@
   1796939661
  ],
  [
-  "Stereogum",
-  "Mogwai Share Previously Unreleased “If Not Destroyed: True” From New Happy Tears Comp",
-  "Scottish post-rock veterans Mogwai will be kicking off the new year by dropping the career-spanning compilation Happy Tears. The one new song on the album is the Iggy Pop collab…",
-  "https://stereogum.com/2533218/mogwai-share-previously-unreleased-if-not-destroyed-true-from-new-happy-tears-comp/music/",
-  "Art",
-  "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/Mogwai.jpg?w=564",
-  1796939197
- ],
- [
   "news.artnet.com",
   "The Guggenheim Abu Dhabi Has Huge Ambitions. Does It Deliver?",
   "The Frank Gehry–designed mega-museum puts art from the Global South front and center. The post The Guggenheim Abu Dhabi Has Huge Ambitions. Does It Deliver?",
@@ -570,15 +588,6 @@
   ]
  ],
  [
-  "Lost Coast Outpost",
-  "The Saul Smith Stewart Quintet: The LoCO Lowdown",
-  "Humboldt County",
-  "https://lostcoastoutpost.com/lowdown/events/the-saul-smith-stewart-quintet-with-special-guests/",
-  "Art",
-  "https://lostcoastoutpost.com/media/uploads/event/56777/image.png",
-  1796932871
- ],
- [
   "fangoria.com",
   "THE MUMMY Gets A New Comic Series Ahead Of BOOK OF THE DEAD",
   "Ahead of a new film next year, Universal is revealing what happened between the first two MUMMY movies in a new comic series.",
@@ -632,15 +641,6 @@
   "Art",
   "https://www.fangoria.com/wp-content/uploads/2026/12/image-2-copy.jpg",
   1796930103
- ],
- [
-  "fangoria.com",
-  "Two Horror Classics Are Coming Back To Theaters Next Year Thanks To Fathom",
-  "Fathom Entertainment is bringing two horror classics back to theaters as a part of their Big Screen Classics series in 2027. Get all the details here.",
-  "https://www.fangoria.com/lost-boys-poltergeist-rerelease-fathom/",
-  "Art",
-  "https://www.fangoria.com/wp-content/uploads/2024/03/2._Poltergeist_Metro-Goldwyn-Mayer.png",
-  1796928347
  ],
  [
   "news.artnet.com",
@@ -1620,6 +1620,15 @@
   "Art",
   "",
   1796911215
+ ],
+ [
+  "Cool Hunting",
+  "Marcel Dzama Invites Miami Into a Surreal Lunar World",
+  "The Moon has a mouth, and it’s inviting you in. For “Who Loves the Moon?,” a new immersive installation by Marcel Dzama, the celestial body becomes an oversized architectural portal, it…",
+  "https://coolhunting.com/culture/marcel-dzama-invites-miami-into-a-surreal-lunar-world/",
+  "Art",
+  "https://coolhunting.com/wp-content/uploads/2026/12/Who-Loves-the-Moon-by-Marcel-Dzama_Capital-One-and-The-Cultivist-2026_29-scaled.jpg",
+  1796904120
  ],
  [
   "Print Magazine",
@@ -2711,15 +2720,6 @@
   "Art",
   "https://cdn.glidemagazine.com/wp-content/uploads/2018/05/03160305/philcollins5.jpg",
   1796853417
- ],
- [
-  "GQ",
-  "Tyler, the Creator Made the Supreme Box Logo Feel Fresh Again",
-  "The Grammy winner returned to a familiar favorite to top off his cozy courtside fit.",
-  "https://www.gq.com/story/tyler-the-creator-supreme-cap-12-9-2026",
-  "Art",
-  "https://media.gq.com/photos/6b198227995e18634b21940a/16:9/w_1280,c_limit/2308394078",
-  1796852421
  ],
  [
   "NPR Culture",
@@ -5790,7 +5790,7 @@
   "https://www.youtube.com/watch?v=XnvrJJPEmbo",
   "Entertainment",
   "https://i.ytimg.com/vi/XnvrJJPEmbo/hqdefault.jpg",
-  1796953696,
+  1796957313,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5807,7 +5807,7 @@
   "https://www.youtube.com/watch?v=YyPJDVQ4Cu8",
   "Entertainment",
   "https://i.ytimg.com/vi/YyPJDVQ4Cu8/hqdefault.jpg",
-  1796953695,
+  1796957312,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5824,7 +5824,7 @@
   "https://www.youtube.com/watch?v=3JoKXPO2-L8",
   "Entertainment",
   "https://i.ytimg.com/vi/3JoKXPO2-L8/hqdefault.jpg",
-  1796953694,
+  1796957311,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5841,7 +5841,7 @@
   "https://www.youtube.com/watch?v=X74TQ1UMLxo",
   "Entertainment",
   "https://i.ytimg.com/vi/X74TQ1UMLxo/hqdefault.jpg",
-  1796953693,
+  1796957310,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5858,7 +5858,7 @@
   "https://www.youtube.com/watch?v=PyFx4kS7xJM",
   "Entertainment",
   "https://i.ytimg.com/vi/PyFx4kS7xJM/hqdefault.jpg",
-  1796953692,
+  1796957309,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5875,7 +5875,7 @@
   "https://www.youtube.com/watch?v=phsorPotl5Q",
   "Entertainment",
   "https://i.ytimg.com/vi/phsorPotl5Q/hqdefault.jpg",
-  1796953691,
+  1796957308,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5892,7 +5892,7 @@
   "https://www.youtube.com/watch?v=Q5itZPTiZ9g",
   "Entertainment",
   "https://i.ytimg.com/vi/Q5itZPTiZ9g/hqdefault.jpg",
-  1796953690,
+  1796957307,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5909,7 +5909,7 @@
   "https://www.youtube.com/watch?v=HWhRBA-BKFA",
   "Entertainment",
   "https://i.ytimg.com/vi/HWhRBA-BKFA/hqdefault.jpg",
-  1796953689,
+  1796957306,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5926,7 +5926,7 @@
   "https://www.youtube.com/watch?v=U_17EqTHUIo",
   "Entertainment",
   "https://i.ytimg.com/vi/U_17EqTHUIo/hqdefault.jpg",
-  1796953688,
+  1796957305,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5943,7 +5943,7 @@
   "https://www.youtube.com/watch?v=a8Tb2k8AuDQ",
   "Entertainment",
   "https://i.ytimg.com/vi/a8Tb2k8AuDQ/hqdefault.jpg",
-  1796953687,
+  1796957304,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5960,7 +5960,7 @@
   "https://www.youtube.com/watch?v=UJiI0eHQRnk",
   "Entertainment",
   "https://i.ytimg.com/vi/UJiI0eHQRnk/hqdefault.jpg",
-  1796953686,
+  1796957303,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5977,7 +5977,7 @@
   "https://www.youtube.com/watch?v=Jov6TZ7U-Pw",
   "Entertainment",
   "https://i.ytimg.com/vi/Jov6TZ7U-Pw/hqdefault.jpg",
-  1796953685,
+  1796957302,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5994,7 +5994,7 @@
   "https://www.youtube.com/watch?v=ZdLlMyEO-Sw",
   "Entertainment",
   "https://i.ytimg.com/vi/ZdLlMyEO-Sw/hqdefault.jpg",
-  1796953684,
+  1796957301,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6011,7 +6011,7 @@
   "https://www.youtube.com/watch?v=6BlDivAdYio",
   "Entertainment",
   "https://i.ytimg.com/vi/6BlDivAdYio/hqdefault.jpg",
-  1796953683,
+  1796957300,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6028,7 +6028,7 @@
   "https://www.youtube.com/watch?v=LIrT4MTo7Nc",
   "Entertainment",
   "https://i.ytimg.com/vi/LIrT4MTo7Nc/hqdefault.jpg",
-  1796953682,
+  1796957299,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6045,7 +6045,7 @@
   "https://www.youtube.com/watch?v=JMIa7AyBKX4",
   "Entertainment",
   "https://i.ytimg.com/vi/JMIa7AyBKX4/hqdefault.jpg",
-  1796953681,
+  1796957298,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6062,7 +6062,7 @@
   "https://www.youtube.com/watch?v=kW7nT6nctVo",
   "Entertainment",
   "https://i.ytimg.com/vi/kW7nT6nctVo/hqdefault.jpg",
-  1796953680,
+  1796957297,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6079,7 +6079,7 @@
   "https://www.youtube.com/watch?v=dd-Fy3LHJF8",
   "Entertainment",
   "https://i.ytimg.com/vi/dd-Fy3LHJF8/hqdefault.jpg",
-  1796953679,
+  1796957296,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6096,7 +6096,7 @@
   "https://www.youtube.com/watch?v=vMhZnI1N7OA",
   "Entertainment",
   "https://i.ytimg.com/vi/vMhZnI1N7OA/hqdefault.jpg",
-  1796953678,
+  1796957295,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6113,7 +6113,7 @@
   "https://www.youtube.com/watch?v=wLn1jEQqEMc",
   "Entertainment",
   "https://i.ytimg.com/vi/wLn1jEQqEMc/hqdefault.jpg",
-  1796953677,
+  1796957294,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6130,7 +6130,7 @@
   "https://www.youtube.com/watch?v=Xqwu0Wx4fIQ",
   "Entertainment",
   "https://i.ytimg.com/vi/Xqwu0Wx4fIQ/hqdefault.jpg",
-  1796953676,
+  1796957293,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6147,7 +6147,7 @@
   "https://www.youtube.com/watch?v=59F4FJU6gBE",
   "Entertainment",
   "https://i.ytimg.com/vi/59F4FJU6gBE/hqdefault.jpg",
-  1796953675,
+  1796957292,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6164,7 +6164,7 @@
   "https://www.youtube.com/watch?v=O4j-ZA9kYFI",
   "Entertainment",
   "https://i.ytimg.com/vi/O4j-ZA9kYFI/hqdefault.jpg",
-  1796953674,
+  1796957291,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6181,7 +6181,7 @@
   "https://www.youtube.com/watch?v=usbzVo8lxB0",
   "Entertainment",
   "https://i.ytimg.com/vi/usbzVo8lxB0/hqdefault.jpg",
-  1796953673,
+  1796957290,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6198,7 +6198,7 @@
   "https://www.youtube.com/watch?v=HRs0vrCm84M",
   "Entertainment",
   "https://i.ytimg.com/vi/HRs0vrCm84M/hqdefault.jpg",
-  1796953672,
+  1796957289,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6215,7 +6215,7 @@
   "https://www.youtube.com/watch?v=hCXm09-UCbU",
   "Entertainment",
   "https://i.ytimg.com/vi/hCXm09-UCbU/hqdefault.jpg",
-  1796953671,
+  1796957288,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6232,7 +6232,7 @@
   "https://www.youtube.com/watch?v=qeWiAHSG5E4",
   "Entertainment",
   "https://i.ytimg.com/vi/qeWiAHSG5E4/hqdefault.jpg",
-  1796953670,
+  1796957287,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6249,7 +6249,7 @@
   "https://www.youtube.com/watch?v=cJsKLFrBug4",
   "Entertainment",
   "https://i.ytimg.com/vi/cJsKLFrBug4/hqdefault.jpg",
-  1796953669,
+  1796957286,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6266,7 +6266,7 @@
   "https://www.youtube.com/watch?v=F8qnptkH2Ao",
   "Entertainment",
   "https://i.ytimg.com/vi/F8qnptkH2Ao/hqdefault.jpg",
-  1796953668,
+  1796957285,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6283,7 +6283,7 @@
   "https://www.youtube.com/watch?v=PM3joQKKxvU",
   "Entertainment",
   "https://i.ytimg.com/vi/PM3joQKKxvU/hqdefault.jpg",
-  1796953667,
+  1796957284,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6300,7 +6300,7 @@
   "https://www.youtube.com/watch?v=WisjwmQHPRQ",
   "Entertainment",
   "https://i.ytimg.com/vi/WisjwmQHPRQ/hqdefault.jpg",
-  1796953666,
+  1796957283,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6317,7 +6317,7 @@
   "https://www.youtube.com/watch?v=XfOEPajh0do",
   "Entertainment",
   "https://i.ytimg.com/vi/XfOEPajh0do/hqdefault.jpg",
-  1796953665,
+  1796957282,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6334,7 +6334,7 @@
   "https://www.youtube.com/watch?v=3lHMtaawQaQ",
   "Entertainment",
   "https://i.ytimg.com/vi/3lHMtaawQaQ/hqdefault.jpg",
-  1796953664,
+  1796957281,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6351,7 +6351,7 @@
   "https://www.youtube.com/watch?v=RGqhSRTqsr8",
   "Entertainment",
   "https://i.ytimg.com/vi/RGqhSRTqsr8/hqdefault.jpg",
-  1796953663,
+  1796957280,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6368,7 +6368,7 @@
   "https://www.youtube.com/watch?v=s-z5x2aEOhk",
   "Entertainment",
   "https://i.ytimg.com/vi/s-z5x2aEOhk/hqdefault.jpg",
-  1796953662,
+  1796957279,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6385,7 +6385,7 @@
   "https://www.youtube.com/watch?v=xVVVQjaD-pg",
   "Entertainment",
   "https://i.ytimg.com/vi/xVVVQjaD-pg/hqdefault.jpg",
-  1796953661,
+  1796957278,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6402,7 +6402,7 @@
   "https://www.youtube.com/watch?v=50kEuC0Z4Ew",
   "Entertainment",
   "https://i.ytimg.com/vi/50kEuC0Z4Ew/hqdefault.jpg",
-  1796953660,
+  1796957277,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6419,7 +6419,7 @@
   "https://www.youtube.com/watch?v=wttTpvO69_o",
   "Entertainment",
   "https://i.ytimg.com/vi/wttTpvO69_o/hqdefault.jpg",
-  1796953659,
+  1796957276,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6436,7 +6436,7 @@
   "https://www.youtube.com/watch?v=xISu9LHKWoc",
   "Entertainment",
   "https://i.ytimg.com/vi/xISu9LHKWoc/hqdefault.jpg",
-  1796953658,
+  1796957275,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6453,7 +6453,7 @@
   "https://www.youtube.com/watch?v=B1AdQ_xsb_s",
   "Entertainment",
   "https://i.ytimg.com/vi/B1AdQ_xsb_s/hqdefault.jpg",
-  1796953657,
+  1796957274,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6470,7 +6470,7 @@
   "https://www.youtube.com/watch?v=-BqjW45mKKo",
   "Entertainment",
   "https://i.ytimg.com/vi/-BqjW45mKKo/hqdefault.jpg",
-  1796953656,
+  1796957273,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6487,7 +6487,7 @@
   "https://www.youtube.com/watch?v=K1BmX19R92w",
   "Entertainment",
   "https://i.ytimg.com/vi/K1BmX19R92w/hqdefault.jpg",
-  1796953655,
+  1796957272,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6504,7 +6504,7 @@
   "https://www.youtube.com/watch?v=0DzwXhkBmz8",
   "Entertainment",
   "https://i.ytimg.com/vi/0DzwXhkBmz8/hqdefault.jpg",
-  1796953654,
+  1796957271,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6521,7 +6521,7 @@
   "https://www.youtube.com/watch?v=AKg5aGAyysM",
   "Entertainment",
   "https://i.ytimg.com/vi/AKg5aGAyysM/hqdefault.jpg",
-  1796953653,
+  1796957270,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6538,7 +6538,7 @@
   "https://www.youtube.com/watch?v=Q-1ECtFffiY",
   "Entertainment",
   "https://i.ytimg.com/vi/Q-1ECtFffiY/hqdefault.jpg",
-  1796953652,
+  1796957269,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6555,7 +6555,7 @@
   "https://www.youtube.com/watch?v=O12DwVf556w",
   "Entertainment",
   "https://i.ytimg.com/vi/O12DwVf556w/hqdefault.jpg",
-  1796953651,
+  1796957268,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6572,7 +6572,7 @@
   "https://www.youtube.com/watch?v=QKLj6Ar4Gl4",
   "Entertainment",
   "https://i.ytimg.com/vi/QKLj6Ar4Gl4/hqdefault.jpg",
-  1796953650,
+  1796957267,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6589,7 +6589,7 @@
   "https://www.youtube.com/watch?v=8lV50bsFOos",
   "Entertainment",
   "https://i.ytimg.com/vi/8lV50bsFOos/hqdefault.jpg",
-  1796953649,
+  1796957266,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6606,7 +6606,7 @@
   "https://www.youtube.com/watch?v=OAuHBJ9o21w",
   "Entertainment",
   "https://i.ytimg.com/vi/OAuHBJ9o21w/hqdefault.jpg",
-  1796953648,
+  1796957265,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6623,7 +6623,7 @@
   "https://www.youtube.com/watch?v=bcko474BLTk",
   "Entertainment",
   "https://i.ytimg.com/vi/bcko474BLTk/hqdefault.jpg",
-  1796953647,
+  1796957264,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6640,7 +6640,7 @@
   "https://www.youtube.com/watch?v=MP7pMT6gUgA",
   "Entertainment",
   "https://i.ytimg.com/vi/MP7pMT6gUgA/hqdefault.jpg",
-  1796953646,
+  1796957263,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6657,7 +6657,7 @@
   "https://www.youtube.com/watch?v=qdes2934cKY",
   "Entertainment",
   "https://i.ytimg.com/vi/qdes2934cKY/hqdefault.jpg",
-  1796953645,
+  1796957262,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6674,7 +6674,7 @@
   "https://www.youtube.com/watch?v=m9uVpV8LK10",
   "Entertainment",
   "https://i.ytimg.com/vi/m9uVpV8LK10/hqdefault.jpg",
-  1796953644,
+  1796957261,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6691,7 +6691,7 @@
   "https://www.youtube.com/watch?v=RMkj6tD4wM8",
   "Entertainment",
   "https://i.ytimg.com/vi/RMkj6tD4wM8/hqdefault.jpg",
-  1796953643,
+  1796957260,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6708,7 +6708,7 @@
   "https://www.youtube.com/watch?v=gdXSqg_wORQ",
   "Entertainment",
   "https://i.ytimg.com/vi/gdXSqg_wORQ/hqdefault.jpg",
-  1796953642,
+  1796957259,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6725,7 +6725,7 @@
   "https://www.youtube.com/watch?v=ijkAF_UvhJA",
   "Entertainment",
   "https://i.ytimg.com/vi/ijkAF_UvhJA/hqdefault.jpg",
-  1796953641,
+  1796957258,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6742,7 +6742,7 @@
   "https://www.youtube.com/watch?v=EPz7GHCPdV8",
   "Entertainment",
   "https://i.ytimg.com/vi/EPz7GHCPdV8/hqdefault.jpg",
-  1796953640,
+  1796957257,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6759,7 +6759,7 @@
   "https://www.youtube.com/watch?v=a_akK7Nr9qY",
   "Entertainment",
   "https://i.ytimg.com/vi/a_akK7Nr9qY/hqdefault.jpg",
-  1796953639,
+  1796957256,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6776,7 +6776,7 @@
   "https://www.youtube.com/watch?v=zB2LCAhkx0g",
   "Entertainment",
   "https://i.ytimg.com/vi/zB2LCAhkx0g/hqdefault.jpg",
-  1796953638,
+  1796957255,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6793,7 +6793,7 @@
   "https://www.youtube.com/watch?v=KBbFNoyJA48",
   "Entertainment",
   "https://i.ytimg.com/vi/KBbFNoyJA48/hqdefault.jpg",
-  1796953637,
+  1796957254,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6810,7 +6810,7 @@
   "https://www.youtube.com/watch?v=YKlNJGiCLNs",
   "Entertainment",
   "https://i.ytimg.com/vi/YKlNJGiCLNs/hqdefault.jpg",
-  1796953636,
+  1796957253,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6827,7 +6827,7 @@
   "https://www.youtube.com/watch?v=Sf9ihvL0Usk",
   "Entertainment",
   "https://i.ytimg.com/vi/Sf9ihvL0Usk/hqdefault.jpg",
-  1796953635,
+  1796957252,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6844,7 +6844,7 @@
   "https://www.youtube.com/watch?v=9ZgT207BGiU",
   "Entertainment",
   "https://i.ytimg.com/vi/9ZgT207BGiU/hqdefault.jpg",
-  1796953634,
+  1796957251,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6861,7 +6861,7 @@
   "https://www.youtube.com/watch?v=GfeNCye40SY",
   "Entertainment",
   "https://i.ytimg.com/vi/GfeNCye40SY/hqdefault.jpg",
-  1796953633,
+  1796957250,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6878,7 +6878,7 @@
   "https://www.youtube.com/watch?v=9MdE9ohPCig",
   "Entertainment",
   "https://i.ytimg.com/vi/9MdE9ohPCig/hqdefault.jpg",
-  1796953632,
+  1796957249,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6895,7 +6895,7 @@
   "https://www.youtube.com/watch?v=8RYAGvs1Q-0",
   "Entertainment",
   "https://i.ytimg.com/vi/8RYAGvs1Q-0/hqdefault.jpg",
-  1796953631,
+  1796957248,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6912,7 +6912,7 @@
   "https://www.youtube.com/watch?v=h0IzXeh0XjI",
   "Entertainment",
   "https://i.ytimg.com/vi/h0IzXeh0XjI/hqdefault.jpg",
-  1796953630,
+  1796957247,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6929,7 +6929,7 @@
   "https://www.youtube.com/watch?v=LtVhEwZgvTc",
   "Entertainment",
   "https://i.ytimg.com/vi/LtVhEwZgvTc/hqdefault.jpg",
-  1796953629,
+  1796957246,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6946,7 +6946,7 @@
   "https://www.youtube.com/watch?v=ZzkOw54_VrU",
   "Entertainment",
   "https://i.ytimg.com/vi/ZzkOw54_VrU/hqdefault.jpg",
-  1796953628,
+  1796957245,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6963,7 +6963,7 @@
   "https://www.youtube.com/watch?v=-Dt-YuiSgfI",
   "Entertainment",
   "https://i.ytimg.com/vi/-Dt-YuiSgfI/hqdefault.jpg",
-  1796953627,
+  1796957244,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6980,7 +6980,7 @@
   "https://www.youtube.com/watch?v=i4lJTtldg4I",
   "Entertainment",
   "https://i.ytimg.com/vi/i4lJTtldg4I/hqdefault.jpg",
-  1796953626,
+  1796957243,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6997,7 +6997,7 @@
   "https://www.youtube.com/watch?v=wvA28uYwVIY",
   "Entertainment",
   "https://i.ytimg.com/vi/wvA28uYwVIY/hqdefault.jpg",
-  1796953625,
+  1796957242,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -7014,7 +7014,7 @@
   "https://www.youtube.com/watch?v=HNqW1q3gNRw",
   "Entertainment",
   "https://i.ytimg.com/vi/HNqW1q3gNRw/hqdefault.jpg",
-  1796953624,
+  1796957241,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -7031,7 +7031,7 @@
   "https://www.youtube.com/watch?v=6uKDf4Ygx9o",
   "Entertainment",
   "https://i.ytimg.com/vi/6uKDf4Ygx9o/hqdefault.jpg",
-  1796953623,
+  1796957240,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -7040,6 +7040,114 @@
    "pt": "Travel Vlog",
    "by": "Mei Time"
   }
+ ],
+ [
+  "Bloody Disgusting",
+  "[TGA 2026] “Echoes of Spencer” DLC Announced for ‘Resident Evil Requiem’, Launching March 19 [Trailer]",
+  "Capcom keeps the Resident Evil coming with the “Echoes of Spencer” DLC for Resident Evil Requiem. Launching March 19, as was teased earlier this year, this new story DLC will focus on…",
+  "https://bloody-disgusting.com/video-games/3978150/tga-2026-echoes-of-spencer-dlc-announced-for-resident-evil-requiem-launching-march-19-trailer/",
+  "Entertainment",
+  "https://bloody-disgusting.com/wp-content/uploads/2026/12/echoesofspencer.jpg",
+  1796956668,
+  [
+   [
+    "p",
+    "Capcom keeps the Resident Evil coming with the “ Echoes of Spencer” DLC for Resident Evil Requiem . Launching March 19 , as was teased earlier this year , this new story DLC will focus on Oswell E. Spencer."
+   ],
+   [
+    "p",
+    "In addition, Capcom also revealed Resident Evil Fragments , a new animated anthology series focusing on various characters from the Resident Evil universe, past and present. The series will launch in 2027, but you can enjoy the first three episodes as part of the upcoming Resident Evil Requiem Anniversary Edition ."
+   ],
+   [
+    "p",
+    "Resident Evil Requiem , which is up for several awards tonight, is available for the Nintendo Switch 2 , PC via Steam and Epic Games Store , PlayStation 5 , and the Xbox Series ."
+   ],
+   [
+    "v",
+    "1d4wjnZDWh0"
+   ]
+  ]
+ ],
+ [
+  "Bloody Disgusting",
+  "[TGA 2026] Switch 2 Exclusive ‘The Duskbloods’ Launches March 18 [Trailer]",
+  "FromSoftware has followed up from the previously-announced delay of The Duskbloods in a big way at The Game Awards with a March 18 release date. The Duskbloods is a…",
+  "https://bloody-disgusting.com/video-games/3978147/tga-2026-switch-2-exclusive-the-duskbloods-launches-march-18-trailer/",
+  "Entertainment",
+  "https://bloody-disgusting.com/wp-content/uploads/2026/12/theduskblood.jpg",
+  1796954870,
+  [
+   [
+    "p",
+    "FromSoftware has followed up from the previously-announced delay of The Duskbloods in a big way at The Game Awards with a March 18 release date."
+   ],
+   [
+    "p",
+    "The Duskbloods is a player-versus-player-versus-environment Souls-like, which sees up to eight players battling amongst themselves until one is left standing. Players take on the role as a member of the “Bloodsworn,” a group that has “gone beyond humanity” thanks to special blood. Their goal is to become the “First Blood.”"
+   ],
+   [
+    "p",
+    "As human society reaches an end, First Blood flows in an event known as the ‘Twilight of Humanity.’ The Bloodsworn are summoned to the Twilight of Humanity across a variety of different times and places in a bid to obtain First Blood."
+   ],
+   [
+    "v",
+    "a3yJtmrlIIU"
+   ]
+  ]
+ ],
+ [
+  "Bloody Disgusting",
+  "[TGA 2026] ‘Resident Evil’ Creator Shinji Mikami Reveals ‘Project Sanguis’ and ‘Codename: Rain’ [Trailer]",
+  "Resident Evil creator Shinji Mikami is at it again, announcing not one but two horror titles at The Game Awards 2026. While still early in development, both received trailers at the event…",
+  "https://bloody-disgusting.com/video-games/3978143/tga-2026-resident-evil-creator-shinji-mikami-reveals-project-sanguis-and-codename-rain-trailer/",
+  "Entertainment",
+  "https://bloody-disgusting.com/wp-content/uploads/2026/12/projectsanguis.jpg",
+  1796954504,
+  [
+   [
+    "p",
+    "Resident Evil creator Shinji Mikami is at it again, announcing not one but two horror titles at The Game Awards 2026. While still early in development, both received trailers at the event, kicking off with the appropriately bloody Project Sanguis ."
+   ],
+   [
+    "p",
+    "Published by by SHIFT UP and devleoped by Mikami’s UNBOUND, the teaser for Project Sanguis has demons and demonic abilities, gunplay, and of course, plenty of blood."
+   ],
+   [
+    "v",
+    "BFFgYhD5ZXA"
+   ],
+   [
+    "p",
+    "The second title, also published by SHIFT UP, is Codename: Rain . While not bloody, the game definitely has a creepy vibe, and focuses on sound in its gameplay, as well as its foes."
+   ],
+   [
+    "v",
+    "ijqLdYB8RZA"
+   ]
+  ]
+ ],
+ [
+  "Bloody Disgusting",
+  "[TGA 2026] Dark Fantasy Roguelike ‘Witchfire’ Fully Launches February 16 [Trailer]",
+  "After The Astronauts dropped the final major Early Access update for Witchfire this past June, the devs have finally revealed a February 16, 2027 release date for Steam and Epic Games…",
+  "https://bloody-disgusting.com/video-games/3978139/tga-2026-dark-fantasy-roguelike-witchfire-fully-launches-february-16-trailer/",
+  "Entertainment",
+  "https://bloody-disgusting.com/wp-content/uploads/2026/12/witchfire.jpg",
+  1796953789,
+  [
+   [
+    "p",
+    "After The Astronauts dropped the final major Early Access update for Witchfire this past June, the devs have finally revealed a February 16, 2027 release date for Steam and Epic Games Store. Accompanying the announcement is a release date trailer."
+   ],
+   [
+    "p",
+    "From the creators of Painkiller and Bulletstorm , Witchfire is a first-person shooter set in a grimdark fantasy world in which a deadly war rages between powerful witches and the Church. In this alternate reality, witches are very real and very dangerous— but so is the witch hunter, also known as a “preyer”. Armed by Vatican sorcerers, players wield an ungodly array of guns and forbidden magic as they combat dark terrors on behalf of their shadowy benefactors."
+   ],
+   [
+    "v",
+    "TPX_zvZ497s"
+   ]
+  ]
  ],
  [
   "Bloody Disgusting",
@@ -7084,6 +7192,15 @@
   "Entertainment",
   "",
   1796949806
+ ],
+ [
+  "Search: Denis Villeneuve",
+  "‘Dune: Part Three’ Review: Timothée Chalamet and Zendaya Impress but Denis Villeneuve’s Trilogy Capper Favors…",
+  "‘Dune: Part Three’ Review: Timothée Chalamet and Zendaya Impress but Denis Villeneuve’s Trilogy Capper Favors Majestic Spectacle Over Story The Hollywood Reporter",
+  "https://www.hollywoodreporter.com/movies/movie-reviews/dune-part-three-review-timothee-chalamet-zendaya-1236772979/",
+  "Entertainment",
+  "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/rev-1-DUN3-11092rv2_High_Res_JPEG-H-2026.jpg?w=1296&h=730&crop=1",
+  1796949398
  ],
  [
   "Gizmodo",
@@ -7198,13 +7315,13 @@
   ]
  ],
  [
-  "Search: Denis Villeneuve",
-  "‘Dune: Part Three’ Review: Timothée Chalamet and Zendaya Impress but Denis Villeneuve’s Trilogy Capper Favors…",
-  "‘Dune: Part Three’ Review: Timothée Chalamet and Zendaya Impress but Denis Villeneuve’s Trilogy Capper Favors Majestic Spectacle Over Story The Hollywood Reporter",
-  "https://www.hollywoodreporter.com/movies/movie-reviews/dune-part-three-review-timothee-chalamet-zendaya-1236772979/",
+  "Collider",
+  "The 10 Greatest Action Movies of 2026, Ranked",
+  "The 10 Greatest Action Movies of 2026, Ranked Collider",
+  "https://collider.com/best-action-movies-2026-ranked/",
   "Entertainment",
-  "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/rev-1-DUN3-11092rv2_High_Res_JPEG-H-2026.jpg?w=1296&h=730&crop=1",
-  1796942653
+  "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/07/the-odyssey-2026.jpg?w=1600&h=900&fit=crop",
+  1796942712
  ],
  [
   "Bloody Disgusting",
@@ -8270,15 +8387,6 @@
   ]
  ],
  [
-  "Search: Denis Villeneuve",
-  "Dune: Part Three review – Denis Villeneuve’s stunningly spectacular sci-fi fable reaches its monumental…",
-  "Dune: Part Three review – Denis Villeneuve’s stunningly spectacular sci-fi fable reaches its monumental conclusion The Guardian",
-  "https://www.theguardian.com/film/2026/dec/09/dune-part-three-review-timothee-chalamet-zendaya-robert-pattinsond-denis-villeneuve",
-  "Entertainment",
-  "https://i.guim.co.uk/img/media/38c6838f0cba2df0b81df3de79a34c68ad0d8a82/1002_79_1870_1497/master/1870.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctcmV2aWV3LTQucG5n&enable=upscale&s=40652d044883ec7d5a314d38c7faec00",
-  1796921760
- ],
- [
   "Bloody Disgusting",
   "Ken Russell’s Restored NC-17 Horror Classic ‘The Devils’ Comes to Digital Next Week",
   "After a successful box office run, Warner Bros. Clockwork is bringing the 4K restoration of Ken Russell’s controversial 1971 horror movie The Devils, in all its controversial NC-17 glory…",
@@ -8429,15 +8537,6 @@
   1796919973
  ],
  [
-  "Collider",
-  "HBO’s Hit ‘Game of Thrones’ Spin-Off Officially Returns in First Season 2 Trailer",
-  "HBO’s Hit ‘Game of Thrones’ Spin-Off Officially Returns in First Season 2 Trailer Collider",
-  "https://collider.com/a-knight-of-the-seven-kingdoms-season-2-trailer-release-date/",
-  "Entertainment",
-  "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/03/finn-bennett-a-knight-of-the-seven-kingdoms.jpg?w=1600&h=900&fit=crop",
-  1796919409
- ],
- [
   "Bloody Disgusting",
   "‘Hell Motel: Murder at Red Mountain’ Trailer – Shudder Series from ‘Slasher’ Creators Returns in January",
   "The second season of Shudder‘s “Hell Motel” from “Slasher” creators Aaron Martin & Ian Carpenter is titled “Hell Motel: Murder at Red Mountain,” and the trailer has arrived. “Hell Motel…",
@@ -8586,45 +8685,6 @@
   ]
  ],
  [
-  "Bloody Disgusting",
-  "A Young Girl Makes a Deal with a Monster in Dark Fairy Tale ‘The Muglur’ First Look",
-  "Argentine filmmaker Lucila Las Heras channels Guillermo del Toro and Pan’s Labyrinth in her feature film debut, The Muglur, which sees a young girl strike up a bargain with an otherworldly…",
-  "https://bloody-disgusting.com/movie/3978031/a-young-girl-makes-a-deal-with-a-monster-in-dark-fairy-tale-the-muglur-first-look/",
-  "Entertainment",
-  "https://i0.wp.com/bloody-disgusting.com/wp-content/uploads/2026/12/muglur.jpg?resize=1024%2C576&ssl=1",
-  1796916823,
-  [
-   [
-    "p",
-    "Argentine filmmaker Lucila Las Heras channels Guillermo del Toro and Pan’s Labyrinth in her feature film debut, The Muglur , which sees a young girl strike up a bargain with an otherworldly creature while living under oppressive conditions. This time, though, the bargain is of a Faustian variety in this Mexican co-production."
-   ],
-   [
-    "p",
-    "The dark fairy tale is set to make its world premiere at the International Film Festival Rotterdam (IFFR) next month in the Bright Future program, which is designed for “ a selection of feature-length debuts, characterised by original subject matter and an individual style, representing the cutting edge of contemporary filmmaking. ”"
-   ],
-   [
-    "p",
-    "In The Muglur : “ Struggling to write a fantasy novel under the thumb of her alcoholic father, Aurora makes a Faustian bargain with a strange creature: the Muglur. But what price will it ask of her? The answer will be found at the dark heart of this claustrophobic fairy tale. “"
-   ],
-   [
-    "p",
-    "Luciana Grasso, Juan Manuel Bernal, Hernán Mendoza , and Úrsula Pruneda star in the film written and directed by Las Heras."
-   ],
-   [
-    "p",
-    "IFFR writes : “ This bold debut feature from Argentine filmmaker Lucila Las Heras is a Mexican co-production with shades of early Guillermo del Toro. But its palette of tonal shifts are all its own: it slides from macabre fable to domestic drama to childlike horror, with an unusual lightness and scrappy tactility. Monsters abound in this dark fairy tale, but not all of them are supernatural. The looming figure of patriarchal violence, the all-consuming lust for artistic success, the skeletons in the family closet – Aurora will have to face all of them, one way or another."
-   ],
-   [
-    "p",
-    "“ And yet there really is a creature at the centre of this cautionary tale. Squelching around the basement, summoned by offerings and ink-staining all it touches, the Muglur appears in Aurora’s life as if from her own imagination. But like the fantasy novel that she has been stuck on, there’s no telling where this will end. Will the Muglur turn out to be Aurora’s fairy godmother, or Robert Johnson’s devil at the crossroads? “"
-   ],
-   [
-    "p",
-    "So far, The Muglur sounds like a darker, more domestic riff on del Toro’s dark fairy tale classic . The images released by the festival support that. IFFR runs from January 28 to February 7, so expect to hear more on this dark fairy tale then."
-   ]
-  ]
- ],
- [
   "Little White Lies",
   "Shen Jiani Reviews and Articles",
   "Shen Jiani Reviews and Articles Little White Lies",
@@ -8659,88 +8719,6 @@
   "Entertainment",
   "",
   1796915940
- ],
- [
-  "Bloody Disgusting",
-  "Battle Kaiju and Mutated Fish Monsters in Co-op Fishing Nightmare ‘CHUMS’ Next Year [Trailer]",
-  "More horror fishing gaming is on the way, this time from Outerloop Games in CHUMS, a co-op fishing nightmare in which everything goes wrong with the right people. The game will release on…",
-  "https://bloody-disgusting.com/video-games/3978018/battle-kaiju-and-mutated-fish-monsters-in-co-op-fishing-nightmare-chums-next-year-trailer/",
-  "Entertainment",
-  "https://bloody-disgusting.com/wp-content/uploads/2026/12/chums.jpg",
-  1796913031,
-  [
-   [
-    "p",
-    "More horror fishing gaming is on the way, this time from Outerloop Games in CHUMS , a co-op fishing nightmare in which everything goes wrong with the right people. The game will release on PC via Steam in early 2027, with consoles to be determined."
-   ],
-   [
-    "p",
-    "“After shipping two multi-year production-sized games, we jammed on a smaller project. This game would become CHUMS ,” says Co-Founder and Creative Director at Outerloop Games, Chandana Ekanayake .“ CHUMS is playful, celebratory, and something we’re already proud of developing. Grab a friend or two or eight! As they say: the more, the merrier.”"
-   ],
-   [
-    "p",
-    "CHUMS asks one central question: Will you and your group of friends escape from a fortress infested by mutated fishes and kaiju, or sink under the pressure? You and your friends (or CHUMS, to be specific) are trapped in a sea fortress infested by mutated fish monsters. You must navigate your upgradable boat through multi-layered waterways, battle sea creatures with your fishing weapons, and team up against giant kaiju to make your escape."
-   ],
-   [
-    "p",
-    "After discovering the truth behind the mysteries engulfing you and your friends, will you still be CHUMS in the end? Or will you get CHUMMED by the sea?"
-   ],
-   [
-    "p",
-    "Work together to escape a multi-layered fortress and the monsters within. The horrors persist, but so do you and your friends. Use whatever weapons you and your team have at your disposal to defeat mutated sea creatures. Show who’s at the top of the food chain… at least until the kaijus arrive."
-   ],
-   [
-    "p",
-    "You’ll need to strategize when facing dangerous environmental trials like whirlpools, sea mines, fish spawns, and more. Something about your boat is strange… but you have to master its physics, upgrade its powers, and keep it alive until the end."
-   ],
-   [
-    "v",
-    "6y4BD6fVkmE"
-   ]
-  ]
- ],
- [
-  "Bloody Disgusting",
-  "Night Terrors Come For An Entire Arctic Town In ‘Skinamarink’ Director’s ‘The Land of Nod’ Teaser",
-  "Kyle Edward Ball‘s Skinamarink was one of the most polarizing horror releases of 2023, and his sophomore effort, The Land of Nod, may follow suit in 2027 based on the first teaser. Instead…",
-  "https://bloody-disgusting.com/movie/3978028/night-terrors-come-for-an-entire-arctic-town-in-skinamarink-directors-the-land-of-nod-teaser/",
-  "Entertainment",
-  "https://i0.wp.com/bloody-disgusting.com/wp-content/uploads/2026/12/the-land-of-nod-poster-scaled.jpg?resize=1728%2C2560&ssl=1",
-  1796912631,
-  [
-   [
-    "p",
-    "Kyle Edward Ball ‘s Skinamarink was one of the most polarizing horror releases of 2023, and his sophomore effort, The Land of Nod , may follow suit in 2027 based on the first teaser . Instead of one home subjected to nightmares personified in experimental form, an entire Arctic town is inundated."
-   ],
-   [
-    "p",
-    "Set in 1967, here’s the synopsis for The Land of Nod : “ A small town in the frozen expanse of the Canadian North hosts an indescribable presence that manifests amid a freak snowstorm. As calls for help go unanswered, the line between tundra and dreamscape blurs, and the mystery of what’s terrorizing the town compounds into something more bone-chilling than the cold. “"
-   ],
-   [
-    "p",
-    "Clare Coulter, Huxley Fisher, Pamela Matthews, Duane Howard, Edward Simon, Phillip Forest Lewitski , and Aviva Mongillo star."
-   ],
-   [
-    "p",
-    "Based on the teaser below, Ball will take his lo-fi analog explorations back to the late ’60s , and it’s as strange as it is unsettling. Between Ball’s previous film and the new movie’s title, we can likely expect more surreal and nightmarish experiences to be brought to life . The “ Land of Nod ” is an idiom for sleep, though in Biblical terms it refers to the place where Cain was exiled after murdering his brother Abel."
-   ],
-   [
-    "p",
-    "Producer Josh Safdie , the director of Uncut Gems and Marty Supreme , recently teased that Ball may have outdone himself on the analog horror here. “ This is like no horror film ever made … The very concept of the jump scare changes in this! ” Safdie shared. “ This latest film is so disturbing in such a unique way … It gets into inner psychology, [evoking] that feeling as a kid when you turned the lights off and felt the need to run , like you’re running away from the darkness. You turn the lights off and think, ‘ Oh sh-t, I’ve got to get out of this room . ’"
-   ],
-   [
-    "p",
-    "Producers include Ronald Bronstein, Eli Bush and Josh Safdie under their production banner Central Pictures; SpectreVision’s Lawrence Inglee, Daniel Noah and Elijah Wood; as well as Tatiana Bears and Bruno Vernaschi Berman. Theo Vieljeux will executive produce."
-   ],
-   [
-    "p",
-    "The Land of Nod doesn’t yet have a release date but is expected to debut sometime in the spring of 2027 after its Sundance premiere next month."
-   ],
-   [
-    "v",
-    "h5yNXyg_wU4"
-   ]
-  ]
  ],
  [
   "Nintendo Life",
@@ -8890,51 +8868,13 @@
   1796909418
  ],
  [
-  "Bloody Disgusting",
-  "Brutal Soulslike ‘Salt and Sacrilege’ Announced for PC, Consoles in 2027 [Trailer]",
-  "Ska Studios and developer Devoured Studios are returning to the Salt Soulslike series, announcing Salt and Sacrilege. The third entry in the series will launch in 2027 for PC via Steam…",
-  "https://bloody-disgusting.com/video-games/3978012/brutal-soulslike-salt-and-sacrilege-announced-for-pc-consoles-in-2027-trailer/",
+  "iXBT.games",
+  "Zach Cregger came up with an unusual idea for the “Siren Head” adaptation",
+  "The filmmakers hope to surprise viewers.",
+  "https://ixbt.games/en/news/2026/12/10/zach-cregger-came-up-with-an-unusual-idea-for-the-siren-head-adaptation.amp.html",
   "Entertainment",
-  "https://i0.wp.com/bloody-disgusting.com/wp-content/uploads/2026/12/saltsacrilege.jpg?fit=900%2C580&ssl=1",
-  1796905832,
-  [
-   [
-    "p",
-    "Ska Studios and developer Devoured Studios are returning to the Salt Soulslike series, announcing Salt and Sacrilege . The third entry in the series will launch in 2027 for PC via Steam , PlayStation 5, Nintendo Switch, Nintendo Switch 2, and the Xbox Series. Revealed during Day of the Devs: The Game Awards Edition 2026, Salt and Sacrilege returns to the series’ roots with fast-paced brutal action."
-   ],
-   [
-    "p",
-    "“ Salt and Sacrilege was born from an idea I had all the way back in 2010 and represents the culmination of everything we’ve learned as developers over the last few decades,” said Ska Studios founder James Silva . “We’re immensely proud of how Salt and Sacrilege is shaping up, and we can’t wait to show you more as we prepare to launch on PC and consoles next year.”"
-   ],
-   [
-    "p",
-    "Players will embark on a blood-stained journey as a disgraced member of a knightly order, falsely accused of a crime and left to rot in the depths of Castle Tristin. Progress through a seamless 2D open world inhabited by deadly foes and packed with bleak biomes to explore. Uncover secrets, find valuable treasure, and catch cutthroat enemies unaware to gain an edge in combat."
-   ],
-   [
-    "p",
-    "Salt and Sacrilege emphasizes dynamic build variety across melee, magic, and ranged weaponry. You’ll cleave foes in half with swords, deflecting incoming blows and timing parries to break enemy spirit before delivering gruesome executions."
-   ],
-   [
-    "p",
-    "The game will feature four new magic schools, with each school’s drawbacks being mitigated with charms, items, and the synergistic effects of neighboring schools: Diabolotries, where wickedness meets divine judgment to cleanse casters; Santifications, whose ritual circles produce powerful effects and damage specters; Putremancies, which poison casters and apply status to enemies; and Bloodlettings, where casters harm themselves to leech health from foes."
-   ],
-   [
-    "p",
-    "Experiment with builds to create a tailored experience, using an expansive skill tree to unlock passive and active abilities that help in combat and exploration. Uncover and equip over 100 weapons and 50 armor sets. Grow stronger by leveling up and mastering attacks, timing parries, and avoiding incoming blows during visceral showdowns."
-   ],
-   [
-    "p",
-    "You can seek refuge from Tristin’s harsh environments at the Cleansing Waters, safe hubs that you populate with the ghosts of your fallen foes. The inhabitants serve as helpful craftspeople and guides, offering insight into the world, powerful weapons and armor, and even acting as allies in combat."
-   ],
-   [
-    "p",
-    "Salt and Sacrilege will also support seamless online co-op. Gather a friend and adventure through the realm together or use drop-in/drop-out matchmaking to gain a temporary ally during the game’s 40-plus boss fights."
-   ],
-   [
-    "v",
-    "G-MkN_pnJGk"
-   ]
-  ]
+  "https://media.ixbt.games/1600x900/smart/jpeg/ixbt-images/1752892/4a48c28c-13ef-4472-a457-2e4e812d1c40.jpg",
+  1796904000
  ],
  [
   "Little White Lies",
@@ -11088,7 +11028,25 @@
   "https://play.js13kgames.com/virtual-war/",
   "Oddities",
   "",
-  1796953725
+  1796957342
+ ],
+ [
+  "Far Out Magazine",
+  "The songs Jim Morrison hated once they were recorded",
+  "To Jim Morrison, The Doors' greatest songs were living things but the moment they were recorded, he felt, something essential about them died.",
+  "https://faroutmagazine.co.uk/the-songs-that-jim-morrison-hated-once-they-were-recorded/",
+  "Oddities",
+  "https://cdn1.faroutmagazine.co.uk/uploads/1/2025/03/Jim-Morrison-The-Doors-1968-Far-Out-Magazine.jpg",
+  1796954400
+ ],
+ [
+  "Kottke",
+  "Teaser Trailer for Spaceballs: The New One",
+  "This is looks fun, a proper 80s throwback. I can’t believe they got Rick Moranis out of retirement — this is the first theatrical release he’s been in since 1996 . 1 He was in a documentary…",
+  "https://kottke.org/26/12/teaser-trailer-for-spaceballs-the-new-one",
+  "Oddities",
+  "https://i.ytimg.com/vi/ykEF7XkoZUY/maxresdefault.jpg",
+  1796954340
  ],
  [
   "Kottke",
@@ -13474,15 +13432,6 @@
   1796821200
  ],
  [
-  "Boing Boing",
-  "These bubble-like storm clouds are real, not AI",
-  "These fluffy, bubble-like clouds are called mammatus clouds. They often appear before a severe storm. They are so unusual-looking that it is hard to believe they are real, but none of these…",
-  "https://boingboing.net/2026/12/09/mammatus-clouds-not-ai.html",
-  "Oddities",
-  "https://i0.wp.com/boingboing.net/wp-content/uploads/2026/12/mammatus-clouds-not-ai.jpg?fit=1280%2C960&quality=89&ssl=1",
-  1796821200
- ],
- [
   "Long Reads",
   "Inside the Chinese City Where Furniture Dupes Are Made",
   "\"Across social media, influencers share the fake luxury pieces they got directly from China—for one-tenth the price. Here’s where that viral sofa came from.\"",
@@ -14853,15 +14802,6 @@
   1796394554
  ],
  [
-  "BroadwayWorld",
-  "THE UNTITLED UNAUTHORIZED HUNTER S. THOMPSON MUSICAL to Receive New York Workshop",
-  "Tap the button below for the full story.",
-  "https://www.broadwayworld.com/article/THE-UNTITLED-UNAUTHORIZED-HUNTER-S-THOMPSON-MUSICAL-to-Receive-New-York-Workshop-20261204",
-  "Oddities",
-  "",
-  1796392822
- ],
- [
   "messynessychic.com",
   "13 Things I Found on the Internet Today (Vol. 784)",
   "1. That time Notre Dame Cathedral in Paris became the HQ of a French Revolutionary Cult, complete with a living woman portraying a goddess During the French Revolution, revolutionaries…",
@@ -15210,15 +15150,6 @@
   "Oddities",
   "https://www.laphamsquarterly.org/sites/default/files/styles/thumbnail/public/images/roundtable/dybbuk-2.jpg?itok=wdteb2Ze",
   0
- ],
- [
-  "Search: Hildegard of Bingen",
-  "The New York Times. . The pathbreaking Spanish pop star Rosalía recently took over the New York Times…",
-  "The New York Times. . The pathbreaking Spanish pop star Rosalía recently took over the New York Times newsroom for a special concert featuring songs from her latest album, “LUX,” to kick…",
-  "https://www.facebook.com/nytimes/videos/the-pathbreaking-spanish-pop-star-rosal%C3%ADa-recently-took-over-the-new-york-times-/28704568659218134/",
-  "History",
-  "https://scontent-iad3-2.xx.fbcdn.net/v/t15.5256-10/947647866_28704578639217136_4849412972816330816_n.jpg?_nc_cat=1&ccb=1-7&_nc_sid=596eb7&_nc_ohc=_fYU8Z_PrLkQ7kNvwGHxAE8&_nc_oc=AdrVQ8PI8am2zQOS2ElVdmMCqF3KiHYwN1GakUZsZ7HMSGVy7oRje-hV5wSb39J9pPc&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=eTDA6Pe94cdjHCe_W3KPQQ&_nc_ss=7030f&oh=00_AQUWXpdAbTjXAwWKHoCacsOmlqBGDEmoJpBVA_pT8f2a5w&oe=6B21413C",
-  1796932846
  ],
  [
   "medievalists.net",
@@ -17265,7 +17196,7 @@
   "'Give Me the Ball!' directors Liz Garbus and Elizabeth Wolff discuss Billie Jean King's fight for equal pay and women's rights and why winning meant more than championships See more from…",
   "https://www.facebook.com/deadline/videos/give-me-the-ball-directors-liz-garbus-and-elizabeth-wolff-discuss-billie-jean-ki/2722883691521387/",
   "History",
-  "https://scontent-iad6-1.xx.fbcdn.net/v/t15.5256-10/947786770_1156770543951054_7031905635044311966_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=a27664&_nc_ohc=0Y34j-S6ShoQ7kNvwHkXjG3&_nc_oc=AdrvTByLQDo8hnL4t4Rike6glyiSyMtg1IxyoQNfNFqBCPWzhaTTJaacGbvGmCDtn_k&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=C6ZeGUPJmChuI8_b_1uTpA&_nc_ss=7030f&oh=00_AQUU69m7QTDnoQV59Urgli0xJzT49_R3qtoGbCCGlc10QA&oe=6B210D66",
+  "https://scontent-atl3-1.xx.fbcdn.net/v/t15.5256-10/947786770_1156770543951054_7031905635044311966_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=a27664&_nc_ohc=0Y34j-S6ShoQ7kNvwHwGWVN&_nc_oc=Adpu0nR9kljKKorfzHXZp48Yur0lNIR3-tIY57o8UhRnWB-L2pz_NHYvsUwuznsv3-U&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&_nc_gid=SmCf76UYiWpbw-MhQGOBPw&_nc_ss=7030f&oh=00_AQXrcPhoIlvUDWH5L39M3HhoVCL5v2ydS-KvknUMUchAbg&oe=6B2145A6",
   1796752415
  ],
  [
@@ -17276,6 +17207,15 @@
   "History",
   "https://www.medievalists.net/wp-content/uploads/2026/12/medieval26120801.jpg",
   1796750402
+ ],
+ [
+  "Classic FM",
+  "21 of the greatest women composers in classical music",
+  "From Hildegard in the 12th century through to the present day, women have made a significant contribution to classical music which has often been overlooked...",
+  "https://www.classicfm.com/discover-music/latest/great-women-composers/",
+  "History",
+  "",
+  1796750012
  ],
  [
   "The Public Domain Review",
@@ -21188,7 +21128,43 @@
   "https://www.audubon.org/great-lakes/news/riemer-provisions-celebrates-audubon-bird-friendly-land-certification-riemer",
   "Science",
   "https://media.audubon.org/2026-12/Aud_APA-2016_Eastern-Meadowlark_Photo-Sheri-Douse.jpg?width=1200&height=630&auto=webp&quality=90&fit=crop&enable=upscale",
-  1796957248
+  1796959333
+ ],
+ [
+  "Phys.org",
+  "Electron microscopy reveals how spiral grooves emerge on chiral gold nanoparticles",
+  "Chirality is a property found throughout nature. Our hands are the best-known example: They are mirror images of each other but cannot be perfectly superimposed. In chemistry and biology…",
+  "https://phys.org/news/2026-12-electron-microscopy-reveals-spiral-grooves.html",
+  "Science",
+  "https://scx1.b-cdn.net/csz/news/tmb/2026/following-the-footprin.jpg",
+  1796956801
+ ],
+ [
+  "The Kid Should See This",
+  "Plating a raspberry custard dessert: Mister Rogers visits restaurateur B. Smith",
+  "In this July 1996 clip from Mister Rogers’ Neighborhood, Fred Rogers visits trailblazing restaurateur B. Smith at her New York City restaurant. After she introduces a few basics of a…",
+  "https://thekidshouldseethis.com/post/plating-a-raspberry-custard-dessert-mister-rogers-visits-restaurateur-b-smith",
+  "Science",
+  "https://thekidshouldseethis.com/wp-content/uploads/2026/12/b-smith-dessert-mister-rogers-00.png",
+  1796956404
+ ],
+ [
+  "Phys.org",
+  "Scientists identify unfamiliar seaweed species in San Diego waters",
+  "Seaweeds growing on the docks of San Diego Bay and Mission Bay may be more than meets the eye. A new study published Dec. 8 in Phycologia led by researchers at UC San Diego's Scripps…",
+  "https://phys.org/news/2026-12-scientists-unfamiliar-seaweed-species-san.html",
+  "Science",
+  "https://scx1.b-cdn.net/csz/news/tmb/2026/scripps-scientists-unc.jpg",
+  1796955602
+ ],
+ [
+  "Phys.org",
+  "Enigmatic planetary nebulae remain key to Milky Way's chemical enrichment",
+  "First discovered more than 200 years ago, our cosmos's still enigmatic planetary nebulae have only grudgingly given up their secrets. Even their name is confusing; they have nothing…",
+  "https://phys.org/news/2026-12-enigmatic-planetary-nebulae-key-milky.html",
+  "Science",
+  "https://scx1.b-cdn.net/csz/news/tmb/2026/enigmatic-planetary-ne.jpg",
+  1796954404
  ],
  [
   "Phys.org",
@@ -21198,15 +21174,6 @@
   "Science",
   "https://scx1.b-cdn.net/csz/news/tmb/2026/shopping-online.jpg",
   1796953201
- ],
- [
-  "Phys.org",
-  "NASA upgrades weather models for weeks, months ahead",
-  "With a historically strong El Niño this winter, many people may have questions about their local weather outlook: Will it be rainier than normal in three weeks? How much will it cost to…",
-  "https://phys.org/news/2026-12-nasa-weather-weeks-months.html",
-  "Science",
-  "https://scx1.b-cdn.net/csz/news/tmb/2026/nasa-upgrades-weather.jpg",
-  1796952601
  ],
  [
   "Mongabay",
@@ -21224,15 +21191,6 @@
   ]
  ],
  [
-  "Phys.org",
-  "Hope is the thing with hooves—Arabian oryx takes another step on the road to recovery",
-  "The Arabian oryx has been reclassified as Near Threatened on the IUCN Red List of Threatened Species. This latest downlisting is another landmark moment in the remarkable resurgence of an…",
-  "https://phys.org/news/2026-12-hooves-arabian-oryx-road-recovery.html",
-  "Science",
-  "https://scx1.b-cdn.net/csz/news/tmb/2026/carefully-securing-tom.jpg",
-  1796950804
- ],
- [
   "Mongabay",
   "Indigenous villages turn against solar plant project in the Philippines, report finds",
   "More than three decades after the 1991 eruption of Mount Pinatubo displaced Ayta communities in northern Philippines, resettled families say a solar project is cutting them off from the…",
@@ -21246,15 +21204,6 @@
     "More than three decades after the 1991 eruption of Mount Pinatubo displaced Ayta communities in northern Philippines, resettled families say a solar project is cutting them off from the mountains where they rebuilt their lives, according to a grassroots environment and community assessment. “Our culture is in the trees and the forest,” Ayta leader Trolie Romualdo said. “That is where we practice the activities that form part of our culture.” The assessment, published on Dec. 2, 2026, was conducted by Indigenous rights group KATRIBU and science advocacy group AGHAM, which took on a three-day mission to examine the project — which so far covers about 200 hectares (494 acres), across four barangays (villages) — and to speak with about 70 residents. According to AboitizPower, the company which develops the Olongapo Solar Power Plant, the project supports the Philippines’ target of increasing renewable energy to 35% of the power-generation mix by 2030 and 50% by 2040. In an emailed response to Mongabay, AboitizPower (which owns the project company AP Renewable Energy Corporation (APREC) through its renewable energy arm, Aboitiz Renewables) said Phase 1 of the project, rated at 221 megawatts, began supplying power in December 2025. The Department of Energy included it among 22 renewable-energy projects being fast-tracked. Now living in the upland villages of Olongapo City in Central Luzon region, Ayta families depend on the nearby forests and farms for food, income, medicine and cultural practices. But fencing and access restrictions around the solar power project have made traditional areas…This article was originally published on Mongabay"
    ]
   ]
- ],
- [
-  "Phys.org",
-  "X-rays reveal how a protein senses light by slowly unfolding",
-  "In an international collaboration, scientists from National Taiwan University and the European Synchrotron Radiation Facility have followed, in fine time steps, how a cryptochrome, a type…",
-  "https://phys.org/news/2026-12-rays-reveal-protein-slowly-unfolding.html",
-  "Science",
-  "https://scx1.b-cdn.net/csz/news/tmb/2026/x-rays-reveal-how-a-pr-1.jpg",
-  1796949604
  ],
  [
   "The Kid Should See This",
@@ -21279,6 +21228,15 @@
     "Thomás de Lara is a young farmer from the state of Rio Grande do Sul in southern Brazil. He inherited 1,100 hectares (about 2,700 acres) of Pampa grasslands that had been in his family for the last 60 years. There, they grazed livestock and grew rice, soybeans, and corn using mechanized plowing and chemical fertilizers. When Thomás took over the farm 10 years ago, he decided to do things differently: reduce the impact on the soil and produce food more sustainably. “The Pampa is the Brazilian natural biome with the least legal protection,” he says. “Everywhere you look there are identical farms, expanding farther and producing with the same methods.” According to the MapBiomas land-use mapping project, the Brazilian Pampa has shrunk by 30% over the past 40 years, with soybean expansion the main driver. “We wanted to restore soil health, to work with living soils. And we became the local weirdos,” Thomás tells Mongabay. His first step was to cut back on synthetic fungicides and insecticides, replacing them with biological inputs. He says that allows insects, microorganisms, and other wildlife to work for the soil and plants. “There are many crops that depend on pollination by bats, bees, and small or large animals. When you use synthetic products, the populations of these species decline. Now we try to protect them and we manufacture our own bio-inputs,” Thomás says. He adds he’s already managed to eliminate nearly 95% of chemical insecticides and fungicides from the farm. He’s also decided to…This article was originally published on Mongabay"
    ]
   ]
+ ],
+ [
+  "IMDb",
+  "Hedy Lamarr",
+  "Tap the button below for the full story.",
+  "https://www.imdb.com/fr/media/rm127375360/nm0001443",
+  "Science",
+  "",
+  1796944852
  ],
  [
   "Audubon",
@@ -23291,15 +23249,6 @@
   1796761223
  ],
  [
-  "The Kid Should See This",
-  "NASA’s Roman Telescope: Billion-pixel Carina and Orion nebula views",
-  "In pursuit of answers about dark energy, dark matter, and exoplanets, NASA launched the Nancy Grace Roman Space Telescope on August 30, 2026. Just over three months later, on December 7th…",
-  "https://thekidshouldseethis.com/post/nasa-roman-telescope-first-images-carina-orion-nebula-videos",
-  "Science",
-  "https://thekidshouldseethis.com/wp-content/uploads/2026/12/ayxpufz5bws.jpg",
-  1796757906
- ],
- [
   "NPR Science",
   "Trump cut funding for an Arctic climate report. Scientists produced it anyway",
   "This year's Arctic Report Card finds climate change continues to warm the region faster than the rest of the planet. The scientific community rallied to finish the report after it lost…",
@@ -23998,15 +23947,6 @@
   "Science",
   "https://www.quantamagazine.org/wp-content/uploads/2026/12/ColdResistance-crOlgaAleksandrova-Default.webp",
   1796397386
- ],
- [
-  "Puente de Mando",
-  "The ship “Hedy Lamarr” showcases Balearia's image",
-  "Tap the button below for the full story.",
-  "https://www.puentedemando.com/en/hedy-lamarr-ship-balearia/",
-  "Science",
-  "",
-  1796371162
  ],
  [
   "thesciverse",
@@ -24808,49 +24748,13 @@
   ]
  ],
  [
-  "Track Racer",
-  "Track Racer",
-  "No download, no sign-up: race toy cars on hand-built block maps against the clock and your own ghost, drift and earn medals. Play free in your browser.",
-  "https://trackracer.io/",
-  "Games",
-  "https://trackracer.io/assets/brand/og-card.jpg",
-  1796953699
- ],
- [
   "Krillion",
   "Krillion",
   "Seven prompts a day. Rare answers sink you deeper. How far down can you go?",
   "https://krillion.io/",
   "Games",
   "https://krillion.io/og.png",
-  1796953699
- ],
- [
-  "Slow Roads",
-  "Slow Roads",
-  "Endless driving zen",
-  "https://slowroads.io/",
-  "Games",
-  "https://slowroads.io/meta-winter-01.jpg",
-  1796953698
- ],
- [
-  "Polytrack",
-  "Polytrack",
-  "A low-poly racing game with loops, jumps and high speeds, where every millisecond counts.",
-  "https://www.kodub.com/apps/polytrack",
-  "Games",
-  "https://www.kodub.com/apps/polytrack/image",
-  1796953698
- ],
- [
-  "Terrain Rider",
-  "Terrain Rider",
-  "Play Terrain Rider, a free mountain biking game and physics-based MTB simulator in your browser. Customize bikes, ride real terrain, and race timed trails online.",
-  "https://terrainrider.com/",
-  "Games",
-  "https://terrainrider.com/products/terrain-rider/meta/og.png",
-  1796953698
+  1796957317
  ],
  [
   "Off Road Earth",
@@ -24859,7 +24763,16 @@
   "https://offroadearth.com/",
   "Games",
   "https://offroadearth.com/meta/og.png",
-  1796953698
+  1796957316
+ ],
+ [
+  "Track Racer",
+  "Track Racer",
+  "No download, no sign-up: race toy cars on hand-built block maps against the clock and your own ghost, drift and earn medals. Play free in your browser.",
+  "https://trackracer.io/",
+  "Games",
+  "https://trackracer.io/assets/brand/og-card.jpg",
+  1796957316
  ],
  [
   "Tiny Skies",
@@ -24868,43 +24781,34 @@
   "https://tinyskies.vercel.app/",
   "Games",
   "https://tinyskies.vercel.app/social-card.png?v=2",
-  1796953697
+  1796957315
  ],
  [
-  "Word Search Rush",
-  "Word Search Rush",
-  "Play Word Search Rush, a free daily word search: three new grids every day, the same for everyone. Find all 18 hidden words fast to score more. One try a day.",
-  "https://gamefinity.io/game/word-search-rush",
+  "Slow Roads",
+  "Slow Roads",
+  "Endless driving zen",
+  "https://slowroads.io/",
   "Games",
-  "https://cdn.gamefinity.org/word-search-rush/media/048a9a2b7805629f/og.jpg",
-  1796953696
+  "https://slowroads.io/meta-winter-01.jpg",
+  1796957315
  ],
  [
-  "Forest",
-  "Forest",
-  "Interactive demo of Three.js Grassworks: realistic, wind-swept WebGPU grass for Three.js. Explore an abandoned house in a forest in first person.",
-  "https://grassworks.techredux.co/forest-demo",
+  "Polytrack",
+  "Polytrack",
+  "A low-poly racing game with loops, jumps and high speeds, where every millisecond counts.",
+  "https://www.kodub.com/apps/polytrack",
   "Games",
-  "https://grassworks.techredux.co/forest-demo/og-image.jpg",
-  1796953695
+  "https://www.kodub.com/apps/polytrack/image",
+  1796957315
  ],
  [
-  "Roadster Thrust",
-  "Roadster Thrust",
-  "Tap the button below for the full story.",
-  "https://bkhan23544.github.io/roadster-thrust-lab/",
+  "Terrain Rider",
+  "Terrain Rider",
+  "Play Terrain Rider, a free mountain biking game and physics-based MTB simulator in your browser. Customize bikes, ride real terrain, and race timed trails online.",
+  "https://terrainrider.com/",
   "Games",
-  "",
-  1796953695
- ],
- [
-  "Daily Trivia",
-  "Daily Trivia",
-  "Ten questions, one chance per day. Geography, science, pop culture, history and more. Build your daily streak, or play a themed pack: movies and TV, video games or music.",
-  "https://www.bored.com/arcade/daily-trivia/",
-  "Games",
-  "https://www.bored.com/arcade/daily-trivia/thumbnail.webp",
-  1796953695
+  "https://terrainrider.com/products/terrain-rider/meta/og.png",
+  1796957315
  ],
  [
   "History",
@@ -24913,7 +24817,7 @@
   "https://hisorty.app/",
   "Games",
   "https://hisorty.app/og.jpg",
-  1796953695
+  1796957312
  ],
  [
   "Type Fighter II",
@@ -24922,25 +24826,16 @@
   "https://typefighter2.com/",
   "Games",
   "https://typefighter2.com/releases/20261208T211120Z-9f8ff4517658-f36eae7c/assets/extras/social-card.png",
-  1796953695
+  1796957312
  ],
  [
-  "Elastic Man",
-  "Elastic Man",
-  "just random stuff - play - Elastic Man",
-  "https://www.adultswim.com/etcetera/elastic-man",
+  "Word Search Rush",
+  "Word Search Rush",
+  "Play Word Search Rush, a free daily word search: three new grids every day, the same for everyone. Find all 18 hidden words fast to score more. One try a day.",
+  "https://gamefinity.io/game/word-search-rush",
   "Games",
-  "https://i.cdn.turner.com/adultswim/big/img/2019/05/08/adult-swim.jpg",
-  1796953694
- ],
- [
-  "Nuke Simulation",
-  "Nuke Simulation",
-  "Free educational nuke simulator in 3D. Search any city, set yield and burst height, then explore blast radius, thermal effects, fallout, and estimated casualties.",
-  "https://nukesimulation.com/",
-  "Games",
-  "https://nukesimulation.com/og-image.png",
-  1796953694
+  "https://cdn.gamefinity.org/word-search-rush/media/048a9a2b7805629f/og.jpg",
+  1796957312
  ],
  [
   "Glider",
@@ -24949,7 +24844,7 @@
   "https://glider.game/",
   "Games",
   "https://glider.game/social/glider-free-flight-v2.png",
-  1796953694
+  1796957311
  ],
  [
   "Quick Draw",
@@ -24958,7 +24853,34 @@
   "https://quickdraw.withgoogle.com/",
   "Games",
   "https://quickdraw.withgoogle.com/static/shareimg.png",
-  1796953694
+  1796957311
+ ],
+ [
+  "Forest",
+  "Forest",
+  "Interactive demo of Three.js Grassworks: realistic, wind-swept WebGPU grass for Three.js. Explore an abandoned house in a forest in first person.",
+  "https://grassworks.techredux.co/forest-demo",
+  "Games",
+  "https://grassworks.techredux.co/forest-demo/og-image.jpg",
+  1796957311
+ ],
+ [
+  "Roadster Thrust",
+  "Roadster Thrust",
+  "Tap the button below for the full story.",
+  "https://bkhan23544.github.io/roadster-thrust-lab/",
+  "Games",
+  "",
+  1796957311
+ ],
+ [
+  "Daily Trivia",
+  "Daily Trivia",
+  "Ten questions, one chance per day. Geography, science, pop culture, history and more. Build your daily streak, or play a themed pack: movies and TV, video games or music.",
+  "https://www.bored.com/arcade/daily-trivia/",
+  "Games",
+  "https://www.bored.com/arcade/daily-trivia/thumbnail.webp",
+  1796957311
  ],
  [
   "Firewood Chop",
@@ -24967,25 +24889,25 @@
   "https://screen.toys/firewood/",
   "Games",
   "",
-  1796953693
+  1796957310
  ],
  [
-  "Sty Scraper",
-  "Sty Scraper",
-  "Build a tower of junk and rise high above the muck!",
-  "https://vole.wtf/styscraper/",
+  "Elastic Man",
+  "Elastic Man",
+  "just random stuff - play - Elastic Man",
+  "https://www.adultswim.com/etcetera/elastic-man",
   "Games",
-  "https://vole.wtf/styscraper/social.jpg",
-  1796953692
+  "https://i.cdn.turner.com/adultswim/big/img/2019/05/08/adult-swim.jpg",
+  1796957310
  ],
  [
-  "Stack Slice",
-  "Stack Slice",
-  "Drop sliding blocks to build the tallest tower you can. Overhang gets sliced off and the next block shrinks. Nail the centre for a perfect and chain a combo.",
-  "https://www.bored.com/arcade/stack-slice/",
+  "Nuke Simulation",
+  "Nuke Simulation",
+  "Free educational nuke simulator in 3D. Search any city, set yield and burst height, then explore blast radius, thermal effects, fallout, and estimated casualties.",
+  "https://nukesimulation.com/",
   "Games",
-  "https://www.bored.com/arcade/stack-slice/thumbnail.webp",
-  1796953692
+  "https://nukesimulation.com/og-image.png",
+  1796957310
  ],
  [
   "Penga",
@@ -24994,7 +24916,7 @@
   "https://vole.wtf/penga/",
   "Games",
   "https://vole.wtf/penga/social.jpg?v=2",
-  1796953692
+  1796957309
  ],
  [
   "One Stroke",
@@ -25003,7 +24925,7 @@
   "https://gamefinity.io/game/one-stroke",
   "Games",
   "https://cdn.gamefinity.org/one-stroke/media/d9855361c3193e16/og.jpg",
-  1796953692
+  1796957309
  ],
  [
   "Cubicle Wreck",
@@ -25012,7 +24934,7 @@
   "https://www.bored.com/arcade/cubicle-wreck/",
   "Games",
   "https://www.bored.com/arcade/cubicle-wreck/thumbnail.webp?v=2",
-  1796953692
+  1796957309
  ],
  [
   "Rage Pit",
@@ -25021,7 +24943,7 @@
   "https://ragepitgame.com/",
   "Games",
   "https://ragepitgame.com/opengraph-image?ba2d18bcf540821c",
-  1796953692
+  1796957309
  ],
  [
   "Spend Elon’s Money",
@@ -25030,7 +24952,7 @@
   "https://neal.fun/spend-elon/",
   "Games",
   "",
-  1796953691
+  1796957308
  ],
  [
   "Battle Draw",
@@ -25039,7 +24961,7 @@
   "https://neal.fun/battle-draw/",
   "Games",
   "",
-  1796953691
+  1796957308
  ],
  [
   "Wobble Tower",
@@ -25048,7 +24970,7 @@
   "https://www.bored.com/arcade/wobble-tower/",
   "Games",
   "https://www.bored.com/arcade/wobble-tower/thumbnail.webp",
-  1796953691
+  1796957308
  ],
  [
   "Pour Point",
@@ -25057,7 +24979,7 @@
   "https://www.bored.com/arcade/pour-point/",
   "Games",
   "https://www.bored.com/arcade/pour-point/thumbnail.webp",
-  1796953691
+  1796957308
  ],
  [
   "Tennis",
@@ -25066,7 +24988,25 @@
   "https://www.bored.com/arcade/tennis/",
   "Games",
   "https://www.bored.com/arcade/tennis/thumbnail.webp",
-  1796953691
+  1796957308
+ ],
+ [
+  "Sty Scraper",
+  "Sty Scraper",
+  "Build a tower of junk and rise high above the muck!",
+  "https://vole.wtf/styscraper/",
+  "Games",
+  "https://vole.wtf/styscraper/social.jpg",
+  1796957308
+ ],
+ [
+  "Stack Slice",
+  "Stack Slice",
+  "Drop sliding blocks to build the tallest tower you can. Overhang gets sliced off and the next block shrinks. Nail the centre for a perfect and chain a combo.",
+  "https://www.bored.com/arcade/stack-slice/",
+  "Games",
+  "https://www.bored.com/arcade/stack-slice/thumbnail.webp",
+  1796957308
  ],
  [
   "Bandcamp Daily",
