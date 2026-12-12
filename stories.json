@@ -18,15 +18,6 @@
   1797040021
  ],
  [
-  "WSJ",
-  "Monet’s House Was a Masterclass in Color. Here’s How to Decorate Like Him.",
-  "Tap the button below for the full story.",
-  "https://www.wsj.com/style/design/monet-giverny-house-interiors-inspiration-79e93729",
-  "Art",
-  "",
-  1797037200
- ],
- [
   "A Closer Listen",
   "ACL 2026 ~ Top Ten Drone",
   "One can feel the darkness in these releases, whose themes range from commentaries on war and famine to indictments of the response. The drone genre is no stranger to darkness; in fact…",
@@ -115,6 +106,15 @@
   1797032533
  ],
  [
+  "WSJ",
+  "Monet’s House Was a Masterclass in Color. Here’s How to Decorate Like Him.",
+  "Tap the button below for the full story.",
+  "https://www.wsj.com/style/design/monet-giverny-house-interiors-inspiration-79e93729",
+  "Art",
+  "",
+  1797031886
+ ],
+ [
   "NPR Culture",
   "Chef José Andrés talks about the chaos of working dinner service early in his career",
   "José Andrés has made a career off of feeding people, whether at his Michelin starred restaurants or with his aid organization World Central Kitchen.",
@@ -174,10 +174,10 @@
  [
   "openPR.com",
   "Keith Gebert Opens National Mental Health Scholarship",
-  "Tap the button below for the full story.",
+  "Image https www globalnewslines com uploads 2026 12 1796938351 jpg Keith Gebert entrepreneur investor author and philanthropist Keith Gebert entrepreneur investor author and philanthropist…",
   "https://www.openpr.com/news/4714282/keith-gebert-opens-national-mental-health-scholarship",
   "Art",
-  "",
+  "https://cdn.open-pr.com/c/1/c11226588_g.jpg",
   1797025566
  ],
  [
@@ -5856,7 +5856,7 @@
   "https://www.youtube.com/watch?v=XnvrJJPEmbo",
   "Entertainment",
   "https://i.ytimg.com/vi/XnvrJJPEmbo/hqdefault.jpg",
-  1797050887,
+  1797054478,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5873,7 +5873,7 @@
   "https://www.youtube.com/watch?v=YyPJDVQ4Cu8",
   "Entertainment",
   "https://i.ytimg.com/vi/YyPJDVQ4Cu8/hqdefault.jpg",
-  1797050886,
+  1797054477,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5890,7 +5890,7 @@
   "https://www.youtube.com/watch?v=3JoKXPO2-L8",
   "Entertainment",
   "https://i.ytimg.com/vi/3JoKXPO2-L8/hqdefault.jpg",
-  1797050885,
+  1797054476,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5907,7 +5907,7 @@
   "https://www.youtube.com/watch?v=X74TQ1UMLxo",
   "Entertainment",
   "https://i.ytimg.com/vi/X74TQ1UMLxo/hqdefault.jpg",
-  1797050884,
+  1797054475,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5924,7 +5924,7 @@
   "https://www.youtube.com/watch?v=PyFx4kS7xJM",
   "Entertainment",
   "https://i.ytimg.com/vi/PyFx4kS7xJM/hqdefault.jpg",
-  1797050883,
+  1797054474,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5941,7 +5941,7 @@
   "https://www.youtube.com/watch?v=phsorPotl5Q",
   "Entertainment",
   "https://i.ytimg.com/vi/phsorPotl5Q/hqdefault.jpg",
-  1797050882,
+  1797054473,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5958,7 +5958,7 @@
   "https://www.youtube.com/watch?v=Q5itZPTiZ9g",
   "Entertainment",
   "https://i.ytimg.com/vi/Q5itZPTiZ9g/hqdefault.jpg",
-  1797050881,
+  1797054472,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5975,7 +5975,7 @@
   "https://www.youtube.com/watch?v=HWhRBA-BKFA",
   "Entertainment",
   "https://i.ytimg.com/vi/HWhRBA-BKFA/hqdefault.jpg",
-  1797050880,
+  1797054471,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5992,7 +5992,7 @@
   "https://www.youtube.com/watch?v=U_17EqTHUIo",
   "Entertainment",
   "https://i.ytimg.com/vi/U_17EqTHUIo/hqdefault.jpg",
-  1797050879,
+  1797054470,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6009,7 +6009,7 @@
   "https://www.youtube.com/watch?v=a8Tb2k8AuDQ",
   "Entertainment",
   "https://i.ytimg.com/vi/a8Tb2k8AuDQ/hqdefault.jpg",
-  1797050878,
+  1797054469,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6026,7 +6026,7 @@
   "https://www.youtube.com/watch?v=UJiI0eHQRnk",
   "Entertainment",
   "https://i.ytimg.com/vi/UJiI0eHQRnk/hqdefault.jpg",
-  1797050877,
+  1797054468,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6043,7 +6043,7 @@
   "https://www.youtube.com/watch?v=Jov6TZ7U-Pw",
   "Entertainment",
   "https://i.ytimg.com/vi/Jov6TZ7U-Pw/hqdefault.jpg",
-  1797050876,
+  1797054467,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6060,7 +6060,7 @@
   "https://www.youtube.com/watch?v=ZdLlMyEO-Sw",
   "Entertainment",
   "https://i.ytimg.com/vi/ZdLlMyEO-Sw/hqdefault.jpg",
-  1797050875,
+  1797054466,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6077,7 +6077,7 @@
   "https://www.youtube.com/watch?v=6BlDivAdYio",
   "Entertainment",
   "https://i.ytimg.com/vi/6BlDivAdYio/hqdefault.jpg",
-  1797050874,
+  1797054465,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6094,7 +6094,7 @@
   "https://www.youtube.com/watch?v=LIrT4MTo7Nc",
   "Entertainment",
   "https://i.ytimg.com/vi/LIrT4MTo7Nc/hqdefault.jpg",
-  1797050873,
+  1797054464,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6111,7 +6111,7 @@
   "https://www.youtube.com/watch?v=JMIa7AyBKX4",
   "Entertainment",
   "https://i.ytimg.com/vi/JMIa7AyBKX4/hqdefault.jpg",
-  1797050872,
+  1797054463,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6128,7 +6128,7 @@
   "https://www.youtube.com/watch?v=kW7nT6nctVo",
   "Entertainment",
   "https://i.ytimg.com/vi/kW7nT6nctVo/hqdefault.jpg",
-  1797050871,
+  1797054462,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6145,7 +6145,7 @@
   "https://www.youtube.com/watch?v=dd-Fy3LHJF8",
   "Entertainment",
   "https://i.ytimg.com/vi/dd-Fy3LHJF8/hqdefault.jpg",
-  1797050870,
+  1797054461,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6162,7 +6162,7 @@
   "https://www.youtube.com/watch?v=vMhZnI1N7OA",
   "Entertainment",
   "https://i.ytimg.com/vi/vMhZnI1N7OA/hqdefault.jpg",
-  1797050869,
+  1797054460,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6179,7 +6179,7 @@
   "https://www.youtube.com/watch?v=wLn1jEQqEMc",
   "Entertainment",
   "https://i.ytimg.com/vi/wLn1jEQqEMc/hqdefault.jpg",
-  1797050868,
+  1797054459,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6196,7 +6196,7 @@
   "https://www.youtube.com/watch?v=Xqwu0Wx4fIQ",
   "Entertainment",
   "https://i.ytimg.com/vi/Xqwu0Wx4fIQ/hqdefault.jpg",
-  1797050867,
+  1797054458,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6213,7 +6213,7 @@
   "https://www.youtube.com/watch?v=59F4FJU6gBE",
   "Entertainment",
   "https://i.ytimg.com/vi/59F4FJU6gBE/hqdefault.jpg",
-  1797050866,
+  1797054457,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6230,7 +6230,7 @@
   "https://www.youtube.com/watch?v=O4j-ZA9kYFI",
   "Entertainment",
   "https://i.ytimg.com/vi/O4j-ZA9kYFI/hqdefault.jpg",
-  1797050865,
+  1797054456,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6247,7 +6247,7 @@
   "https://www.youtube.com/watch?v=usbzVo8lxB0",
   "Entertainment",
   "https://i.ytimg.com/vi/usbzVo8lxB0/hqdefault.jpg",
-  1797050864,
+  1797054455,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6264,7 +6264,7 @@
   "https://www.youtube.com/watch?v=HRs0vrCm84M",
   "Entertainment",
   "https://i.ytimg.com/vi/HRs0vrCm84M/hqdefault.jpg",
-  1797050863,
+  1797054454,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6281,7 +6281,7 @@
   "https://www.youtube.com/watch?v=hCXm09-UCbU",
   "Entertainment",
   "https://i.ytimg.com/vi/hCXm09-UCbU/hqdefault.jpg",
-  1797050862,
+  1797054453,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6298,7 +6298,7 @@
   "https://www.youtube.com/watch?v=qeWiAHSG5E4",
   "Entertainment",
   "https://i.ytimg.com/vi/qeWiAHSG5E4/hqdefault.jpg",
-  1797050861,
+  1797054452,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6315,7 +6315,7 @@
   "https://www.youtube.com/watch?v=cJsKLFrBug4",
   "Entertainment",
   "https://i.ytimg.com/vi/cJsKLFrBug4/hqdefault.jpg",
-  1797050860,
+  1797054451,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6332,7 +6332,7 @@
   "https://www.youtube.com/watch?v=F8qnptkH2Ao",
   "Entertainment",
   "https://i.ytimg.com/vi/F8qnptkH2Ao/hqdefault.jpg",
-  1797050859,
+  1797054450,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6349,7 +6349,7 @@
   "https://www.youtube.com/watch?v=PM3joQKKxvU",
   "Entertainment",
   "https://i.ytimg.com/vi/PM3joQKKxvU/hqdefault.jpg",
-  1797050858,
+  1797054449,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6366,7 +6366,7 @@
   "https://www.youtube.com/watch?v=WisjwmQHPRQ",
   "Entertainment",
   "https://i.ytimg.com/vi/WisjwmQHPRQ/hqdefault.jpg",
-  1797050857,
+  1797054448,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6383,7 +6383,7 @@
   "https://www.youtube.com/watch?v=XfOEPajh0do",
   "Entertainment",
   "https://i.ytimg.com/vi/XfOEPajh0do/hqdefault.jpg",
-  1797050856,
+  1797054447,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6400,7 +6400,7 @@
   "https://www.youtube.com/watch?v=3lHMtaawQaQ",
   "Entertainment",
   "https://i.ytimg.com/vi/3lHMtaawQaQ/hqdefault.jpg",
-  1797050855,
+  1797054446,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6417,7 +6417,7 @@
   "https://www.youtube.com/watch?v=RGqhSRTqsr8",
   "Entertainment",
   "https://i.ytimg.com/vi/RGqhSRTqsr8/hqdefault.jpg",
-  1797050854,
+  1797054445,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6434,7 +6434,7 @@
   "https://www.youtube.com/watch?v=s-z5x2aEOhk",
   "Entertainment",
   "https://i.ytimg.com/vi/s-z5x2aEOhk/hqdefault.jpg",
-  1797050853,
+  1797054444,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6451,7 +6451,7 @@
   "https://www.youtube.com/watch?v=xVVVQjaD-pg",
   "Entertainment",
   "https://i.ytimg.com/vi/xVVVQjaD-pg/hqdefault.jpg",
-  1797050852,
+  1797054443,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6468,7 +6468,7 @@
   "https://www.youtube.com/watch?v=50kEuC0Z4Ew",
   "Entertainment",
   "https://i.ytimg.com/vi/50kEuC0Z4Ew/hqdefault.jpg",
-  1797050851,
+  1797054442,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6485,7 +6485,7 @@
   "https://www.youtube.com/watch?v=wttTpvO69_o",
   "Entertainment",
   "https://i.ytimg.com/vi/wttTpvO69_o/hqdefault.jpg",
-  1797050850,
+  1797054441,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6502,7 +6502,7 @@
   "https://www.youtube.com/watch?v=xISu9LHKWoc",
   "Entertainment",
   "https://i.ytimg.com/vi/xISu9LHKWoc/hqdefault.jpg",
-  1797050849,
+  1797054440,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6519,7 +6519,7 @@
   "https://www.youtube.com/watch?v=B1AdQ_xsb_s",
   "Entertainment",
   "https://i.ytimg.com/vi/B1AdQ_xsb_s/hqdefault.jpg",
-  1797050848,
+  1797054439,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6536,7 +6536,7 @@
   "https://www.youtube.com/watch?v=-BqjW45mKKo",
   "Entertainment",
   "https://i.ytimg.com/vi/-BqjW45mKKo/hqdefault.jpg",
-  1797050847,
+  1797054438,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6553,7 +6553,7 @@
   "https://www.youtube.com/watch?v=K1BmX19R92w",
   "Entertainment",
   "https://i.ytimg.com/vi/K1BmX19R92w/hqdefault.jpg",
-  1797050846,
+  1797054437,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6570,7 +6570,7 @@
   "https://www.youtube.com/watch?v=0DzwXhkBmz8",
   "Entertainment",
   "https://i.ytimg.com/vi/0DzwXhkBmz8/hqdefault.jpg",
-  1797050845,
+  1797054436,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6587,7 +6587,7 @@
   "https://www.youtube.com/watch?v=AKg5aGAyysM",
   "Entertainment",
   "https://i.ytimg.com/vi/AKg5aGAyysM/hqdefault.jpg",
-  1797050844,
+  1797054435,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6604,7 +6604,7 @@
   "https://www.youtube.com/watch?v=Q-1ECtFffiY",
   "Entertainment",
   "https://i.ytimg.com/vi/Q-1ECtFffiY/hqdefault.jpg",
-  1797050843,
+  1797054434,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6621,7 +6621,7 @@
   "https://www.youtube.com/watch?v=O12DwVf556w",
   "Entertainment",
   "https://i.ytimg.com/vi/O12DwVf556w/hqdefault.jpg",
-  1797050842,
+  1797054433,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6638,7 +6638,7 @@
   "https://www.youtube.com/watch?v=QKLj6Ar4Gl4",
   "Entertainment",
   "https://i.ytimg.com/vi/QKLj6Ar4Gl4/hqdefault.jpg",
-  1797050841,
+  1797054432,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6655,7 +6655,7 @@
   "https://www.youtube.com/watch?v=8lV50bsFOos",
   "Entertainment",
   "https://i.ytimg.com/vi/8lV50bsFOos/hqdefault.jpg",
-  1797050840,
+  1797054431,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6672,7 +6672,7 @@
   "https://www.youtube.com/watch?v=OAuHBJ9o21w",
   "Entertainment",
   "https://i.ytimg.com/vi/OAuHBJ9o21w/hqdefault.jpg",
-  1797050839,
+  1797054430,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6689,7 +6689,7 @@
   "https://www.youtube.com/watch?v=bcko474BLTk",
   "Entertainment",
   "https://i.ytimg.com/vi/bcko474BLTk/hqdefault.jpg",
-  1797050838,
+  1797054429,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6706,7 +6706,7 @@
   "https://www.youtube.com/watch?v=MP7pMT6gUgA",
   "Entertainment",
   "https://i.ytimg.com/vi/MP7pMT6gUgA/hqdefault.jpg",
-  1797050837,
+  1797054428,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6723,7 +6723,7 @@
   "https://www.youtube.com/watch?v=qdes2934cKY",
   "Entertainment",
   "https://i.ytimg.com/vi/qdes2934cKY/hqdefault.jpg",
-  1797050836,
+  1797054427,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6740,7 +6740,7 @@
   "https://www.youtube.com/watch?v=m9uVpV8LK10",
   "Entertainment",
   "https://i.ytimg.com/vi/m9uVpV8LK10/hqdefault.jpg",
-  1797050835,
+  1797054426,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6757,7 +6757,7 @@
   "https://www.youtube.com/watch?v=RMkj6tD4wM8",
   "Entertainment",
   "https://i.ytimg.com/vi/RMkj6tD4wM8/hqdefault.jpg",
-  1797050834,
+  1797054425,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6774,7 +6774,7 @@
   "https://www.youtube.com/watch?v=gdXSqg_wORQ",
   "Entertainment",
   "https://i.ytimg.com/vi/gdXSqg_wORQ/hqdefault.jpg",
-  1797050833,
+  1797054424,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6791,7 +6791,7 @@
   "https://www.youtube.com/watch?v=ijkAF_UvhJA",
   "Entertainment",
   "https://i.ytimg.com/vi/ijkAF_UvhJA/hqdefault.jpg",
-  1797050832,
+  1797054423,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6808,7 +6808,7 @@
   "https://www.youtube.com/watch?v=EPz7GHCPdV8",
   "Entertainment",
   "https://i.ytimg.com/vi/EPz7GHCPdV8/hqdefault.jpg",
-  1797050831,
+  1797054422,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6825,7 +6825,7 @@
   "https://www.youtube.com/watch?v=a_akK7Nr9qY",
   "Entertainment",
   "https://i.ytimg.com/vi/a_akK7Nr9qY/hqdefault.jpg",
-  1797050830,
+  1797054421,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6842,7 +6842,7 @@
   "https://www.youtube.com/watch?v=zB2LCAhkx0g",
   "Entertainment",
   "https://i.ytimg.com/vi/zB2LCAhkx0g/hqdefault.jpg",
-  1797050829,
+  1797054420,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6859,7 +6859,7 @@
   "https://www.youtube.com/watch?v=KBbFNoyJA48",
   "Entertainment",
   "https://i.ytimg.com/vi/KBbFNoyJA48/hqdefault.jpg",
-  1797050828,
+  1797054419,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6876,7 +6876,7 @@
   "https://www.youtube.com/watch?v=YKlNJGiCLNs",
   "Entertainment",
   "https://i.ytimg.com/vi/YKlNJGiCLNs/hqdefault.jpg",
-  1797050827,
+  1797054418,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6893,7 +6893,7 @@
   "https://www.youtube.com/watch?v=Sf9ihvL0Usk",
   "Entertainment",
   "https://i.ytimg.com/vi/Sf9ihvL0Usk/hqdefault.jpg",
-  1797050826,
+  1797054417,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6910,7 +6910,7 @@
   "https://www.youtube.com/watch?v=9ZgT207BGiU",
   "Entertainment",
   "https://i.ytimg.com/vi/9ZgT207BGiU/hqdefault.jpg",
-  1797050825,
+  1797054416,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6927,7 +6927,7 @@
   "https://www.youtube.com/watch?v=GfeNCye40SY",
   "Entertainment",
   "https://i.ytimg.com/vi/GfeNCye40SY/hqdefault.jpg",
-  1797050824,
+  1797054415,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6944,7 +6944,7 @@
   "https://www.youtube.com/watch?v=9MdE9ohPCig",
   "Entertainment",
   "https://i.ytimg.com/vi/9MdE9ohPCig/hqdefault.jpg",
-  1797050823,
+  1797054414,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6961,7 +6961,7 @@
   "https://www.youtube.com/watch?v=8RYAGvs1Q-0",
   "Entertainment",
   "https://i.ytimg.com/vi/8RYAGvs1Q-0/hqdefault.jpg",
-  1797050822,
+  1797054413,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6978,7 +6978,7 @@
   "https://www.youtube.com/watch?v=h0IzXeh0XjI",
   "Entertainment",
   "https://i.ytimg.com/vi/h0IzXeh0XjI/hqdefault.jpg",
-  1797050821,
+  1797054412,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6995,7 +6995,7 @@
   "https://www.youtube.com/watch?v=LtVhEwZgvTc",
   "Entertainment",
   "https://i.ytimg.com/vi/LtVhEwZgvTc/hqdefault.jpg",
-  1797050820,
+  1797054411,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -7012,7 +7012,7 @@
   "https://www.youtube.com/watch?v=ZzkOw54_VrU",
   "Entertainment",
   "https://i.ytimg.com/vi/ZzkOw54_VrU/hqdefault.jpg",
-  1797050819,
+  1797054410,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -7029,7 +7029,7 @@
   "https://www.youtube.com/watch?v=-Dt-YuiSgfI",
   "Entertainment",
   "https://i.ytimg.com/vi/-Dt-YuiSgfI/hqdefault.jpg",
-  1797050818,
+  1797054409,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -7046,7 +7046,7 @@
   "https://www.youtube.com/watch?v=i4lJTtldg4I",
   "Entertainment",
   "https://i.ytimg.com/vi/i4lJTtldg4I/hqdefault.jpg",
-  1797050817,
+  1797054408,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -7063,7 +7063,7 @@
   "https://www.youtube.com/watch?v=wvA28uYwVIY",
   "Entertainment",
   "https://i.ytimg.com/vi/wvA28uYwVIY/hqdefault.jpg",
-  1797050816,
+  1797054407,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -7080,7 +7080,7 @@
   "https://www.youtube.com/watch?v=HNqW1q3gNRw",
   "Entertainment",
   "https://i.ytimg.com/vi/HNqW1q3gNRw/hqdefault.jpg",
-  1797050815,
+  1797054406,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -7097,7 +7097,7 @@
   "https://www.youtube.com/watch?v=6uKDf4Ygx9o",
   "Entertainment",
   "https://i.ytimg.com/vi/6uKDf4Ygx9o/hqdefault.jpg",
-  1797050814,
+  1797054405,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -7106,6 +7106,15 @@
    "pt": "Travel Vlog",
    "by": "Mei Time"
   }
+ ],
+ [
+  "Paste",
+  "Minimalist composer La Monte Young dies at 91",
+  "Minimalist composer La Monte Young dies at 91 Paste Magazine",
+  "https://www.pastemagazine.com/music/la-monte-young/minimalist-composer-la-monte-young-dies-at-91",
+  "Entertainment",
+  "",
+  1797051072
  ],
  [
   "Post-Punk.com",
@@ -7228,6 +7237,15 @@
     "Are you looking forward to checking out the new book? Let us know in the comments below!"
    ]
   ]
+ ],
+ [
+  "Gizmodo",
+  "Sounds Like ‘Ahsoka’ Season 2 Starts With a Bang",
+  "Sounds Like ‘Ahsoka’ Season 2 Starts With a Bang Gizmodo",
+  "https://gizmodo.com/sounds-like-ahsoka-season-2-starts-with-a-bang-2000852022",
+  "Entertainment",
+  "",
+  1797033650
  ],
  [
   "Bloody Disgusting",
@@ -7590,15 +7608,6 @@
   "Entertainment",
   "",
   1797023409
- ],
- [
-  "KATU",
-  "A24 horror film 'Slayground,' set in Oregon, hits theaters Jan. 29, 2027",
-  "A24’s new horror thriller &ldquo;Slayground&rdquo; is set in Oregon, teasing The Oregonian and the St. John’s Bridge in its trailer. Jeremy Saulnier directs, with Trent Reznor and Atticus…",
-  "https://katu.com/news/local/a24s-oregon-set-horror-film-slayground-targets-jan-29-2027-theatrical-release-portland-films-canada-bc-local-entertainment",
-  "Entertainment",
-  "https://katu.com/resources/media/c7b3cb76-8c29-4e80-a041-c5aad9b804ae-jumbo16x9_MovieTheaterGenericFOX26.JPG?1601673621066",
-  1797023230
  ],
  [
   "AV Club",
@@ -8194,15 +8203,6 @@
   ]
  ],
  [
-  "Gizmodo",
-  "From Bill Gates to Sam Altman, World’s Elite Had Passports Exposed Via ‘God Mode’ Access in Immigration…",
-  "From Bill Gates to Sam Altman, World’s Elite Had Passports Exposed Via ‘God Mode’ Access in Immigration Systems Gizmodo",
-  "https://gizmodo.com/from-bill-gates-to-sam-altman-worlds-elite-had-passports-exposed-via-god-mode-access-in-immigration-systems-2000851869",
-  "Entertainment",
-  "",
-  1797012930
- ],
- [
   "Collider",
   "We Officially Ranked the 10 Best Movies of the 2020s",
   "We Officially Ranked the 10 Best Movies of the 2020s Collider",
@@ -8340,15 +8340,6 @@
   "Entertainment",
   "",
   1797007920
- ],
- [
-  "Paste",
-  "It’s the decade of the deluxe album",
-  "It’s the decade of the deluxe album Paste Magazine",
-  "https://www.pastemagazine.com/music/eternal-poptimist/its-the-decade-of-the-deluxe-album",
-  "Entertainment",
-  "",
-  1797004969
  ],
  [
   "Search: Sun Ra",
@@ -9403,6 +9394,15 @@
   ]
  ],
  [
+  "Roger Ebert",
+  "Zero AD: The Birth of Christ review: Angel Studios mucks up the Nativity",
+  "Tap the button below for the full story.",
+  "https://www.rogerebert.com/reviews/zero-a-d-the-birth-of-christ-film-review-2026",
+  "Entertainment",
+  "",
+  1796957509
+ ],
+ [
   "Bloody Disgusting",
   "[TGA 2026] ‘Lords of the Fallen II’ Rips Into April 29 Release Date; Pre-Orders Available Now [Trailer]",
   "CI Games has put a bloody stamp on the release date for the upcoming Lords of the Fallen II. .",
@@ -10090,7 +10090,7 @@
  [
   "XKCD",
   "Christmas Shipping",
-  "xkcd shop",
+  "Tap the button below for the full story.",
   "https://store.xkcd.com/",
   "Entertainment",
   "https://imgs.xkcd.com/store_news/news_christmas_2026_2x.png",
@@ -11322,7 +11322,7 @@
   "https://play.js13kgames.com/virtual-war/",
   "Oddities",
   "",
-  1797050910
+  1797054501
  ],
  [
   "futilitycloset.com",
@@ -11520,20 +11520,20 @@
  ],
  [
   "Atlas Obscura",
-  "Puppy Farm (Nông Trại Cún) in Lang Biang - Đà Lạt, Vietnam",
-  "Da Lat sits 1,500 meters up in Vietnam's Central Highlands, cool enough to be called the city of eternal spring, but it never snows here. That hasn't stopped one hillside farm in the Mang…",
-  "https://www.atlasobscura.com/places/puppy-farm-nong-tr-i-cun",
-  "Oddities",
-  "https://img.atlasobscura.com/rivvImRPLh-oGceLxattPZmSmoQDJmvpZ7jW0XlNcic/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy9iNjI4/ZDYxMS01YTBjLTRj/ODctYmM1OC04M2Zi/NTZkOWE2YmQ1NDIx/NjhkMmI0YTY0YTk3/ZjlfcGluay1jYW5k/eS1ob3VzZS5qcGc.jpg",
-  1797022800
- ],
- [
-  "Atlas Obscura",
   "Chu Dang Ya Volcano in Bien Ho, Vietnam",
   "Rising silently above the basalt plains of Gia Lai, Chu Dang Ya presents a mesmerizing geological juxtaposition of violent ancient origins and serene highland life. Millions of years ago…",
   "https://www.atlasobscura.com/places/chu-dang-ya-volcano",
   "Oddities",
   "https://img.atlasobscura.com/Jzj5ALJbxRCiHvcduRiPr5s54OaWsMPI5oAKPozO5l0/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy8wN2Vi/MjYyMS1mZGYyLTQ2/MzctODc3OS03MzI5/MGY3NzQ0MjhkZDdl/ZWE5MWIyYTdmMTQ4/MzZfMTAwMDAxMjM3/OS5wbmc.png",
+  1797022800
+ ],
+ [
+  "Atlas Obscura",
+  "Puppy Farm (Nông Trại Cún) in Lang Biang - Đà Lạt, Vietnam",
+  "Da Lat sits 1,500 meters up in Vietnam's Central Highlands, cool enough to be called the city of eternal spring, but it never snows here. That hasn't stopped one hillside farm in the Mang…",
+  "https://www.atlasobscura.com/places/puppy-farm-nong-tr-i-cun",
+  "Oddities",
+  "https://img.atlasobscura.com/rivvImRPLh-oGceLxattPZmSmoQDJmvpZ7jW0XlNcic/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy9iNjI4/ZDYxMS01YTBjLTRj/ODctYmM1OC04M2Zi/NTZkOWE2YmQ1NDIx/NjhkMmI0YTY0YTk3/ZjlfcGluay1jYW5k/eS1ob3VzZS5qcGc.jpg",
   1797022800
  ],
  [
@@ -12018,10 +12018,10 @@
  [
   "Bleap",
   "1 MOONDOG to EUR - MOONDOG to Euro Live Exchange Rate",
-  "Tap the button below for the full story.",
+  "Check the live rate for 1 MOONDOG to EUR. Convert MOONDOG to Euro with Bleap, see how much EUR you'll get, and trade with zero fees in the app.",
   "https://www.bleap.finance/converter/moondog-solana-c3cd47c0-to-euro",
   "Oddities",
-  "",
+  "https://cdn.bleap.finance/website-images/bleap-og-beyond-money.jpg",
   1796996045
  ],
  [
@@ -12050,10 +12050,10 @@
  [
   "Bleap",
   "MOONDOG Price Today, Historical Data & Market Cap",
-  "Tap the button below for the full story.",
+  "Live MOONDOG price, market cap, and trading data. Track MOONDOG performance and charts.",
   "https://www.bleap.finance/trading/currencies/moondog-solana-c3cd47c0",
   "Oddities",
-  "",
+  "https://assets.geckoterminal.com/qrb2zes2z96rxs37s3mor2rfmspi",
   1796991360
  ],
  [
@@ -15437,12 +15437,21 @@
  ],
  [
   "medievalists.net",
-  "New Medieval Books: Archbishop, Chancellor, Kingmaker - Medievalists.net",
-  "New Medieval Books: Archbishop, Chancellor, Kingmaker Medievalists.net",
+  "New Medieval Books: Archbishop, Chancellor, Kingmaker",
+  "This book re-examines the life of Thomas Arundel, one of medieval England’s most infamous ‘villains’. It focuses on the final 17 years of his life, beginning with his role in the overthrow…",
   "https://www.medievalists.net/2026/12/new-medieval-books-archbishop-chancellor-kingmaker/",
   "History",
   "https://www.medievalists.net/wp-content/uploads/2026/10/New_Medieval_Books_-Archbishop_Chancellor_-Kingmaker-600x324.png",
-  1797050722
+  1797050508
+ ],
+ [
+  "medievalists.net",
+  "The Medieval Chronicles That Shaped Our Understanding of Wales",
+  "The Annales Cambriae reveal medieval Wales through accounts of Arthur, Welsh princes and shifting political loyalties, drawing on Irish and English sources.",
+  "https://www.medievalists.net/2026/12/the-medieval-chronicles-that-shaped-our-understanding-of-wales/",
+  "History",
+  "https://www.medievalists.net/wp-content/uploads/2026/12/medieval_chronicles_wales.jpg",
+  1797020578
  ],
  [
   "lithub.com",
@@ -15674,12 +15683,12 @@
  ],
  [
   "medievalists.net",
-  "Ireland’s Oldest Medieval Manuscripts May Have Been Made from Deerskin - Medievalists.net",
-  "Ireland’s Oldest Medieval Manuscripts May Have Been Made from Deerskin Medievalists.net",
+  "Ireland’s Oldest Medieval Manuscripts May Have Been Made from Deerskin",
+  "New research into two seventh-century Irish manuscripts challenges long-held assumptions about parchment and reveals insights into medieval monastic bookmaking.",
   "https://www.medievalists.net/2026/12/irelands-oldest-medieval-manuscripts-may-have-been-made-from-deerskin/",
   "History",
   "https://www.medievalists.net/wp-content/uploads/2026/12/medieval26121101-scaled-e1796970114505.jpg",
-  1796998496
+  1796998342
  ],
  [
   "History Today",
@@ -16185,12 +16194,12 @@
  ],
  [
   "medievalists.net",
-  "New Medieval Books: A Crusader’s Death and Life in Acre - Medievalists.net",
-  "New Medieval Books: A Crusader’s Death and Life in Acre Medievalists.net",
+  "New Medieval Books: A Crusader’s Death and Life in Acre",
+  "This book brings together two remarkable sources from the thirteenth century: an inventory of a French crusader’s possessions and a collection of seven poems. Together, they offer…",
   "https://www.medievalists.net/2026/12/new-medieval-books-a-crusaders-death-and-life-in-acre/",
   "History",
   "https://www.medievalists.net/wp-content/uploads/2026/10/NewMedievalBooks_-A-CrusadersDeathandLifeniAcre-600x324.png",
-  1796962772
+  1796962641
  ],
  [
   "themarginalian.org",
@@ -16265,13 +16274,13 @@
   1796931180
  ],
  [
-  "Yabiladi.com",
-  "Two Moroccan researchers win 2026 Ibn Battuta Prize for Travel Literature",
-  "Moroccan researchers Saleh Ben Ibrahim Aït Baba Tamgrouti and Mounis Miftah are among the winners of the 2026–2027 Ibn Battuta Prize for Travel...",
-  "https://en.yabiladi.com/articles/details/210229/moroccan-researchers-2026-battuta-prize.html",
+  "medievalists.net",
+  "How to Become Invisible in the Middle Ages",
+  "Two medieval books of magic reveal how to become invisible using enchanted wax figures, summoned demons and a mysterious cloak.",
+  "https://www.medievalists.net/2026/12/invisible-middle-ages/",
   "History",
-  "https://static.yabiladi.com/files/articles/yabiladi.5062eb890173d8701c64ae4fa7bda3ab20261210142425.webp",
-  1796915580
+  "https://www.medievalists.net/wp-content/uploads/2026/12/medieval26121002.jpg",
+  1796925620
  ],
  [
   "daily.jstor.org",
@@ -16346,12 +16355,12 @@
  ],
  [
   "medievalists.net",
-  "Volodymyr and Basil II: The Alliance That Forged the Varangian Guard - Medievalists.net",
-  "Volodymyr and Basil II: The Alliance That Forged the Varangian Guard Medievalists.net",
+  "Volodymyr and Basil II: The Alliance That Forged the Varangian Guard",
+  "Facing rebellion, Basil II struck a bargain with Volodymyr of Kyiv: military aid in exchange for a royal marriage and conversion to Christianity.…",
   "https://www.medievalists.net/2026/12/volodymyr-and-basil-ii-the-alliance-that-forged-the-varangian-guard/",
   "History",
   "https://www.medievalists.net/wp-content/uploads/2026/12/medieval26121001.jpg",
-  1796911772
+  1796911697
  ],
  [
   "The Conversation",
@@ -16718,12 +16727,12 @@
  ],
  [
   "medievalists.net",
-  "What Did Medieval Soldiers Do When They Weren’t Fighting? - Medievalists.net",
-  "What Did Medieval Soldiers Do When They Weren’t Fighting? Medievalists.net",
+  "What Did Medieval Soldiers Do When They Weren’t Fighting?",
+  "What did medieval soldiers do when they weren’t fighting? Learn about the daily life of medieval armies, from military preparations and camp duties to games and leisure.",
   "https://www.medievalists.net/2026/12/what-did-medieval-soldiers-do-when-they-werent-fighting/",
   "History",
   "https://www.medievalists.net/wp-content/uploads/2026/12/Medieval_soldiers.jpg",
-  1796859247
+  1796859154
  ],
  [
   "History Today",
@@ -16902,12 +16911,12 @@
  ],
  [
   "medievalists.net",
-  "New Medieval Books: The Legend of Walther of Aquitaine - Medievalists.net",
-  "New Medieval Books: The Legend of Walther of Aquitaine Medievalists.net",
+  "New Medieval Books: The Legend of Walther of Aquitaine",
+  "Walther of Aquitaine is one of the most important heroic figures in medieval Germanic literature. This book brings together ten medieval texts featuring Walther and his legend, several of…",
   "https://www.medievalists.net/2026/12/new-medieval-books-the-legend-of-walther-of-aquitaine/",
   "History",
   "https://www.medievalists.net/wp-content/uploads/2026/10/NewMedievalBooks_TheLegendofWalther-ofAquitaine-600x324.png",
-  1796833145
+  1796833046
  ],
  [
   "The Public Domain Review",
@@ -17296,6 +17305,15 @@
   ]
  ],
  [
+  "Search: Japan",
+  "American Airlines and Japan Airlines partner on first-ever nonstop service between Phoenix and Tokyo -…",
+  "American Airlines and Japan Airlines partner on first-ever nonstop service between Phoenix and Tokyo American Airlines",
+  "https://news.aa.com/news/news-details/2026/American-Airlines-and-Japan-Airlines-partner-on-first-ever-nonstop-service-between-Phoenix-and-Tokyo-NET-RTS-12/default.aspx",
+  "History",
+  "https://s202.q4cdn.com/986123435/files/images/thumbs/261208-jal-release-hero.jpg",
+  1796772706
+ ],
+ [
   "The Conversation",
   "Before the big galleries, Sidney Nolan’s work found an unexpected home at David Jones",
   "The department store’s support came at a time when Nolan was pushing at the boundaries of artistic modernism.",
@@ -17400,12 +17418,12 @@
  ],
  [
   "medievalists.net",
-  "Chinggis Khan’s Teachings Found in Manuscript Unearthed in Mongolia - Medievalists.net",
-  "Chinggis Khan’s Teachings Found in Manuscript Unearthed in Mongolia Medievalists.net",
+  "Chinggis Khan’s Teachings Found in Manuscript Unearthed in Mongolia",
+  "A birch bark manuscript, Buddhist statues and colourful murals unearthed at the Olon Sum temple complex shed new light on Mongolia’s religious history.",
   "https://www.medievalists.net/2026/12/chinggis-khans-teachings-found-in-manuscript-unearthed-in-mongolia/",
   "History",
   "https://www.medievalists.net/wp-content/uploads/2026/12/medieval26120801.jpg",
-  1796750636
+  1796750402
  ],
  [
   "The Public Domain Review",
@@ -17679,15 +17697,6 @@
   ]
  ],
  [
-  "medievalists.net",
-  "Basileios_II,_BNM,_MS._gr._17_Fol._3r - Medievalists.net",
-  "Basileios_II,_BNM,_MS._gr._17_Fol._3r Medievalists.net",
-  "https://www.medievalists.net/2026/12/volodymyr-and-basil-ii-the-alliance-that-forged-the-varangian-guard/basileios_ii_bnm_ms-_gr-_17_fol-_3r/",
-  "History",
-  "https://www.medievalists.net/2026/12/volodymyr-and-basil-ii-the-alliance-that-forged-the-varangian-guard/basileios_ii_bnm_ms-_gr-_17_fol-_3r",
-  1796716800
- ],
- [
   "themarginalian.org",
   "The Bird That Is Your Life: The Song Sparrow’s Secret to Being Fully Alive",
   "The great danger is to stand motionless on the bank as the river of your life rushes by. It is not easy, learning how to stop waiting and start living; not easy not to waste your life; not…",
@@ -17942,21 +17951,12 @@
  ],
  [
   "medievalists.net",
-  "The Medieval Astrolabe Maker Whose Name History Forgot - Medievalists.net",
-  "The Medieval Astrolabe Maker Whose Name History Forgot Medievalists.net",
+  "The Medieval Astrolabe Maker Whose Name History Forgot",
+  "A woman who made astrolabes in tenth-century Aleppo has inspired books and television characters and even has an asteroid named after her. Yet her real name remains a mystery.",
   "https://www.medievalists.net/2026/12/medieval-astrolabe-maker-whose-name-history-forgot/",
   "History",
   "https://www.medievalists.net/wp-content/uploads/2026/12/medieval26120708.jpg",
-  1796681035
- ],
- [
-  "medievalists.net",
-  "New Interactive Map Traces 623 Years of Ottoman History - Medievalists.net",
-  "New Interactive Map Traces 623 Years of Ottoman History Medievalists.net",
-  "https://www.medievalists.net/2026/12/new-interactive-map-traces-623-years-of-ottoman-history/",
-  "History",
-  "https://www.medievalists.net/wp-content/uploads/2026/12/medieval26120701.jpg",
-  1796661235
+  1796680967
  ],
  [
   "The Public Domain Review",
@@ -18302,24 +18302,6 @@
   ]
  ],
  [
-  "medievalists.net",
-  "Old High German Archives - Medievalists.net",
-  "Old High German Archives Medievalists.net",
-  "https://www.medievalists.net/tag/old-high-german/",
-  "History",
-  "",
-  1796593676
- ],
- [
-  "medievalists.net",
-  "10 Great Works of Old High German Literature - Medievalists.net",
-  "10 Great Works of Old High German Literature Medievalists.net",
-  "https://www.medievalists.net/2026/12/10-great-works-of-old-high-german-literature/",
-  "History",
-  "https://www.medievalists.net/wp-content/uploads/2026/12/old_high_german.jpg",
-  1796593135
- ],
- [
   "themarginalian.org",
   "Consciousness Calling: How the Telephone Changed the Modern Mind and Rewired the Nervous System of the Social…",
   "Every great book is a kaleidoscope through which the author shines the spotlight of their subject to reveal the spectrum of what it means to be human. Every great writer, in telling the…",
@@ -18401,33 +18383,6 @@
     ""
    ]
   ]
- ],
- [
-  "medievalists.net",
-  "15 Betrayals, Plots and Rebellions Against William the Conqueror - Medievalists.net",
-  "15 Betrayals, Plots and Rebellions Against William the Conqueror Medievalists.net",
-  "https://www.medievalists.net/2026/12/15-betrayals-plots-and-rebellions-against-william-the-conqueror/",
-  "History",
-  "https://www.medievalists.net/wp-content/uploads/2026/12/medieval26120602.jpg",
-  1796579635
- ],
- [
-  "medievalists.net",
-  "25 Medieval Proverbs That Still Offer Wisdom Today - Medievalists.net",
-  "25 Medieval Proverbs That Still Offer Wisdom Today Medievalists.net",
-  "https://www.medievalists.net/2026/12/25-medieval-proverbs-that-still-offer-wisdom-today/",
-  "History",
-  "https://www.medievalists.net/wp-content/uploads/2026/12/medieval26120510.jpg",
-  1796520535
- ],
- [
-  "medievalists.net",
-  "How Ordinary Soldiers Were Recruited into Medieval Armies - Medievalists.net",
-  "How Ordinary Soldiers Were Recruited into Medieval Armies Medievalists.net",
-  "https://www.medievalists.net/2026/12/how-ordinary-soldiers-were-recruited-into-medieval-armies/",
-  "History",
-  "https://www.medievalists.net/wp-content/uploads/2026/12/medieval26120501.jpg",
-  1796490834
  ],
  [
   "themarginalian.org",
@@ -18659,15 +18614,6 @@
   ]
  ],
  [
-  "medievalists.net",
-  "Did the First Arab Siege of Constantinople Really Happen? - Medievalists.net",
-  "Did the First Arab Siege of Constantinople Really Happen? Medievalists.net",
-  "https://www.medievalists.net/2026/12/did-the-first-arab-siege-of-constantinople-really-happen/",
-  "History",
-  "https://www.medievalists.net/wp-content/uploads/2026/12/medieval26120310.jpg",
-  1796385830
- ],
- [
   "Aeon",
   "When I vanished",
   "A seizure dissolved my sense of self, yet awareness remained. Years later, a philosopher helped me understand what I had glimpsed - by Webb Wright Read on Aeon",
@@ -18742,15 +18688,6 @@
     "A Soviet Animation of Stephen King’s Short Story “Battleground” (1986)"
    ]
   ]
- ],
- [
-  "medievalists.net",
-  "How Were Peasant Children Educated in the Middle Ages? - Medievalists.net",
-  "How Were Peasant Children Educated in the Middle Ages? Medievalists.net",
-  "https://www.medievalists.net/2026/12/how-were-peasant-children-educated-in-the-middle-ages/",
-  "History",
-  "https://www.medievalists.net/wp-content/uploads/2026/12/medieval26120401.jpg",
-  1796371200
  ],
  [
   "The Conversation",
@@ -19901,6 +19838,15 @@
   ]
  ],
  [
+  "Aeon",
+  "Gold man",
+  "A few days in the life of the ‘Gold Man of Bihar’ make for a satirical look at our fascination with opulence and status - by Aeon Video Watch on Aeon",
+  "https://aeon.co/videos/staying-gold-is-a-blessing-and-a-burden-for-a-local-celebrity-in-india",
+  "History",
+  "https://images.aeonmedia.co/images/aea48030-ae01-49ab-a0a1-6852b2fe1911/gold-man-landscape-v1.jpg?width=1200&quality=75&format=auto",
+  1796209260
+ ],
+ [
   "Open Culture",
   "Can You See Everything?: A Video Essay on Nathan Fielder’s Elizabeth Holmes Documentary and the Limits of…",
   "In addition to making more than $100 million at the box office, You Can See Everything is the most talked-about documentary film in years, and maybe even decades. That surely owes something…",
@@ -19950,6 +19896,15 @@
     "Making Sense of Nathan Fielder’s The Rehearsal with Pretty Much Pop: A Culture Podcast #136"
    ]
   ]
+ ],
+ [
+  "History Today",
+  "Phylloxera and the Grapes of Wrath",
+  "Phylloxera and the Grapes of Wrath History Today",
+  "https://www.historytoday.com/archive/great-debates/phylloxera-and-grapes-wrath",
+  "History",
+  "",
+  1796203447
  ],
  [
   "Open Culture",
@@ -20299,6 +20254,15 @@
   ]
  ],
  [
+  "Aeon",
+  "What was coding?",
+  "AI now writes much of our software. Some developers mourn; others rejoice. But coding was just one season of programming - by Samuel Arbesman Read on Aeon",
+  "https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too",
+  "History",
+  "https://images.aeonmedia.co/images/fb62b09a-2550-435a-8aba-bdf8d3eba274/essay-2026-11-17-at-14_31_27.jpg?width=1200&quality=75&format=auto",
+  1796122800
+ ],
+ [
   "Open Culture",
   "Humans Have Existed for 300,000 Years. So Why Did Civilization Emerge Only 12,000 Years Ago?",
   "You may have heard of something called Dunbar’s number, which estimates how many relationships a human being can simultaneously maintain at 150. Its namesake, anthropologist Robin Dunbar…",
@@ -20348,6 +20312,15 @@
     "The Lifespan of Ancient Civilizations Detailed in a Handy Infographic: Are We Headed Towards Our Own Collapse?"
    ]
   ]
+ ],
+ [
+  "The Public Domain Review",
+  "The Launch of Our End-of-Year Fundraiser!",
+  "Our End-of-Year Fundraiser is launched, and the new postcards theme will be The Mind.",
+  "https://publicdomainreview.org/blog/2026/12/launch-of-end-of-year-fundraiser-2026",
+  "History",
+  "https://pdr-assets.b-cdn.net//blog/2019/fundraiser-launch/postcards.jpg",
+  1796105220
  ],
  [
   "themarginalian.org",
@@ -20742,6 +20715,187 @@
   ]
  ],
  [
+  "themarginalian.org",
+  "The Dark Wood of the Golden Birds: Margaret Wise Brown’s Lost Masterpiece about Mortality and the Meaning of…",
+  "In early September 1948, a year after she rewilded the landscape of literature with Goodnight Moon, Margaret Wise Brown watched the love of her life fade to black. Michael Strange, born…",
+  "https://www.themarginalian.org/2026/11/27/dark-wood-margaret-wise-brown-ofra-amit/",
+  "History",
+  "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/10/darkwood_ofraamit_cover.jpg?fit=320%2C516&ssl=1",
+  1795841232,
+  [
+   [
+    "p",
+    "In early September 1948, a year after she rewilded the landscape of literature with Goodnight Moon , Margaret Wise Brown watched the love of her life fade to black."
+   ],
+   [
+    "p",
+    "Michael Strange, born Blanche Oelrichs, had cast an instant spell on Margaret — outspoken, sophisticated, and self-possessed, so tall Margaret had to lift her grey-blue eyes to meet the black of Michael’s, her tall frame clad in masculine clothing she herself had designed to cling to her curves, with a musical voice unspooling from her haunting dark beauty, a deep velvet laugh, and a reputation for rarely keeping a promise. In her tight tweed pants and long-tailed blazers and oversized ties, she moved effortlessly through the sea of gloves and lace and whispering society ladies."
+   ],
+   [
+    "p",
+    "When her wealthy family of Austrian royal lineage had found her erotic poetry embarrassing, Blanche had emancipated herself under the male nom de plume, which soon became a stage name as she strode into the theater world as playwright and actress, and eventually swelled into a total persona — the name with which she signed her letters, the name by which her intimates addressed her, the name of her self-image."
+   ],
+   [
+    "i",
+    "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2022/08/michaelstrange_margaretwisebrown.jpg?resize=680%2C513&ssl=1"
+   ],
+   [
+    "p",
+    "In her youth, Blanche had been named the most beautiful woman in Paris. Now, about to turn fifty-eight, Michael Strange was a ghost on a New York stage, her skin sallow, her body emaciated to the size of a child’s after refusing to let her aggressive leukemia keep her from performing."
+   ],
+   [
+    "p",
+    "Margaret and Michael had met seven years earlier. One day on Vinalhaven — the Maine island where Margaret would spend much of her life and write most of her books — she had rowed to a lover’s cottage and found the luscious stranger sunbathing there with her lover. Soon, back in New York, she was surprised to receive a lunch invitation from Michael, who had shown up dressed in fur from head to toe, asking bold questions about her love life while sipping sherry. Margaret was thirty, Michael fifty and on her third unhappy marriage; her latest husband had never read her poetry. Both women were born in the wrong century, bent on bending it to their will; both were accidental radicals, just by living unselfconsciously; both had had affairs with Thomas Wolfe; both were at heart poets more than anything else."
+   ],
+   [
+    "p",
+    "By the middle of the World War, they were lovers; Michael had declared that she had never loved anyone the way she loved Margaret and never would; she had promised to love her until her dying day."
+   ],
+   [
+    "p",
+    "Late one night, Margaret’s phone rang. Michael’s voice poured in, sped up with alarm, imploring her to get into a taxi right away. Her husband had found out about their relationship and, in an era when the diagnostic manual of psychiatry classified same-sex love as a mental illness, was threatening to have her locked away in an asylum. A doctor was on his way to “diagnose” her. With her maid’s help, Michael managed to slip out through the back staircase and into the taxi as Margaret was pulling up."
+   ],
+   [
+    "p",
+    "On the disorienting ride through the New York nocturne, they weighed their options and decided to head to the high-society women’s club Michael frequented. There, she collected herself, phoned her husband to demand a formal apology, then set the wheels in motion for a legal separation."
+   ],
+   [
+    "p",
+    "From this point on, Michael became — to use the modern term, hard-won and ahistorical — Margaret’s partner. Soon, they were living across the hallway from each other, in a pair of twin apartments on the East End, with Margaret part nominal tenant and part unnamed wife as she was quickly becoming one of the country’s most original and beloved children’s book authors."
+   ],
+   [
+    "p",
+    "It was a stormy love that pushed and pulled, but grafted itself onto Margaret’s being. Michael wrote adoring letters and criticized Margaret’s diction at dinner parties. She gave her a golden wishbone necklace and a ring, made her feel like she was too needy, and derided her children’s books as unsophisticated, “silly furry stories,” not Real Literature: an actress and socialite who had not published a poem in a decade and was feeling abandoned by her own muse, deriding one of the most vibrantly creative people of the past century — poet, songwriter, progressive education reformer…"
+   ],
+   [
+    "m",
+    ""
+   ]
+  ]
+ ],
+ [
+  "themarginalian.org",
+  "The Pain in You and the God in You: Carl Jung on the Relationship Between Psychological Suffering and…",
+  "When AI first began colonizing language — which is still our best instrument for bridging the abyss between us, a container for thought and feeling that shapes the contents — I asked…",
+  "https://www.themarginalian.org/2026/11/27/carl-jung-neurosis-creativity/",
+  "History",
+  "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2021/12/carljung_letters.jpg?fit=320%2C508&ssl=1",
+  1795816267,
+  [
+   [
+    "p",
+    "When AI first began colonizing language — which is still our best instrument for bridging the abyss between us, a container for thought and feeling that shapes the contents — I asked chatGPT to compose a poem about a solar eclipse in the style of Walt Whitman. It returned a ledger of cliches in rhymed couplets. Getting the form wrong — Whitman did not rhyme — seemed like an easy correction by a line of code. Getting poetry itself wrong was the interesting question, the question that gets at the heart of why we make poems (or paintings or novels or songs) — a question fundamentally about what it means to be human."
+   ],
+   [
+    "p",
+    "I asked an elder poet friend why she thought chatGPT rang hollow where Whitman could compact infinities of feeling in a single image, could unseat the soul in a word."
+   ],
+   [
+    "p",
+    "She paused, then said: “Because AI hasn’t suffered.”"
+   ],
+   [
+    "p",
+    "On the one hand, this echoes a dangerous myth : the archetype of the tortured genius handed down to us by the Romantics, who, cornered in their time and place, in a century of bloody revolutions, deadly epidemics, and punitive Puritanical norms, must have needed to believe that their suffering — those lives of poverty and privation, those ill-fated exercises in projection mistaken for love, all those premature deaths — was a fair price to pay for such creative volcanicity."
+   ],
+   [
+    "p",
+    "On the other hand, this is reality: Art is the music we make from the bewildered cry of being alive — sometimes a cry of exultant astonishment, but often a cry of devastation at the collision between our wishes and the will of the world. Every artist’s art is their coping mechanism for what they are living through — the longings, the heartbreaks, the triumphs, the wars within and without. It is these painful convolutions of the psyche — which used to be termed neurosis at the dawn of modern psychotherapy, and which we may simply call suffering — that reveal us to ourselves, and it is out of these revelations that we create anything capable of touching other lives, that contact we call art."
+   ],
+   [
+    "p",
+    "Our power and our freedom lie in learning to neither negate our suffering nor romanticize it but to harness its catalytic power as a current passing through us to jolt us alive, then passing on and down into the ground of being."
+   ],
+   [
+    "i",
+    "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2012/03/carljung.jpg?w=680&ssl=1"
+   ],
+   [
+    "p",
+    "No one has refuted the myth of the tortured genius without negating the fact and fertility of suffering more pointedly than Carl Jung (July 26, 1875–June 6, 1961), who thought deeply about the nature of creativity ."
+   ],
+   [
+    "p",
+    "In 1943, a scholar of Kierkegaard asked Jung’s opinion of the relationship between “psychological problems” and creative genius. With an eye to Kierkegaard’s gift for letting his anxiety fuel rather than hinder his creativity , Jung declares him a “whole” person and not “a jangling hither and dither of displeasing fragmentary souls,” and writes:"
+   ],
+   [
+    "p",
+    "True creative genius does not let itself be spoilt by analysis, but is freed from the impediments and distortions of a neurosis. Neurosis does not produce art. It is uncreative and inimical to life. It is failure and bungling. But the moderns mistake morbidity for creative birth — part of the general lunacy of our time."
+   ],
+   [
+    "p",
+    "It is, of course, an unanswerable question what an artist would have created if he had not been neurotic. Nietzsche’s syphilitic infection undoubtedly exerted a strongly neuroticizing influence on his life. But one could imagine a sound Nietzsche possessed of creative power without hypertension — something like Goethe. He would have written much the same as he did, but less strident, less shrill — i.e., less German — more restrained, more responsible, more reasonable and reverent."
+   ],
+   [
+    "i",
+    "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2025/05/SummerRedBird_suffering1.jpg"
+   ],
+   [
+    "p",
+    "A century before Alain de Botton offered his assuring perspective on the importance of breakdowns , Jung weighs what makes suffering generative or degenerative:"
+   ],
+   [
+    "p",
+    "Neurosis is a justified doubt in oneself and continually poses the ultimate question of trust in man and in God. Doubt is creative if it is answered by deeds, and so is neurosis if it exonerates itself as having been a phase — a crisis which is pathological only when chronic. Neurosis is a protracted crisis degenerated into a habit, the daily catastrophe ready for use."
+   ],
+   [
+    "m",
+    ""
+   ]
+  ]
+ ],
+ [
+  "themarginalian.org",
+  "Nobel-Winning Biochemist Gerty Cori on the Single Most Important Element of a Meaningful Life",
+  "We call it “the long run,” life, and spend it trying to understand what keeps us running, trying to run toward, to see the true goal through all the false trophies promised us by the…",
+  "https://www.themarginalian.org/2026/11/27/gerty-cori-this-i-believe/",
+  "History",
+  "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/05/Red-HeadedWoodpecker_purpose.jpg?resize=680%2C1052&ssl=1",
+  1795804016,
+  [
+   [
+    "p",
+    "We call it “the long run,” life, and spend it trying to understand what keeps us running, trying to run toward, to see the true goal through all the false trophies promised us by the merchants of approval and acclaim."
+   ],
+   [
+    "p",
+    "What keeps the body running is glycogen — the essential fuel of muscles. What keeps the soul running is a substance we must each synthesize out of the mystery we are. There are two kinds of running the soul does: running away from — our fears, our past, our mistakes — and running toward. The first kind is easier, for it is reflexive. The second kind is life’s most difficult, most rewarding work — to discover the track on which to run and its most authentic destination, to synthesize out of our dreams and desires the glycogen of a strong animating spirit to fuel the long run of a purposeful, substantive, meaningful life."
+   ],
+   [
+    "i",
+    "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/05/Red-HeadedWoodpecker_purpose.jpg?resize=680%2C1052&ssl=1"
+   ],
+   [
+    "p",
+    "Czech biochemist Gerty Cori (August 15, 1896–October 26, 1957) — the third woman to win the Nobel Prize in science, for her discovery of how glycogen works in the body — articulated with poetic precision the animating spirit of a purposeful life when she appeared on Edward R. Murrow’s popular radio series This I Believe in the late summer of 1952:"
+   ],
+   [
+    "p",
+    "The love for and dedication to one’s work seems to me the basis for happiness… For a [scientist], the unforgotten moments of life are those rare ones, which come after years of plodding work, when the veil over nature’s secret seems suddenly to lift and when what was dark and chaotic appears in a clear and beautiful light and pattern."
+   ],
+   [
+    "p",
+    "This clarity of vision is not singular to science. Pulsating beneath Cori’s words is the insistence that a meaningful life — one that makes the long run worthy of running — springs from devotion to work, any work, that parts the veil of meaninglessness to reveal a glimpse of some greater truth. The most alive people I know, whether they make postulates or poems, furniture or film, are animated by such devotion. It is the best antidote to the existential catatonia of cynicism and despair that leaves people too petrified to live up to and into their gifts. Cori observes:"
+   ],
+   [
+    "p",
+    "I believe that art and science are the glories of the human mind… Contemplation of the great human achievements through the ages is helpful to me in moments of despair and doubt. Human folly then seems less important… I believe that cynicism and despair and the straitjacket into which totalitarian systems try to force the human mind are inimical to first rate achievements in art and science."
+   ],
+   [
+    "p",
+    "Complement with pioneering astrophysicist Maria Mitchell on the art of knowing what to do with your life , then revisit psychologist Carl R. Rogers on the three elements of the good life and Victor Frankl on the secret to success ."
+   ],
+   [
+    "h",
+    "donating = loving"
+   ],
+   [
+    "p",
+    "For seventeen years, I have been spending hundreds of hours and thousands of dollars each month composing The Marginalian (which bore the outgrown name Brain Pickings for its first fifteen years). It has remained free and ad-free and alive thanks to patronage from readers. I have no staff, no interns, no assistant — a thoroughly one-woman labor of love that is also my life and my livelihood. If this labor makes your own life more livable in any way, please consider lending a helping hand with a donation . Your support makes all the difference."
+   ]
+  ]
+ ],
+ [
   "Today I Found Out",
   "How Did Thanksgiving Become a National Holiday?",
   "If you happen to have ever wondered how Thanksgiving became a national holiday in the U.S., this was largely thanks to the author of Mary Had a Little Lamb, Sarah Hale. Hale was insanely…",
@@ -20820,6 +20974,15 @@
   "History",
   "https://th-thumbnailer.cdn-si-edu.com/DkyJGUt_wCVpu-4hJcf67WyU8e4=/420x240/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/3d/07/3d07bed6-f666-413f-a653-8a5281ac53ac/booklist-2026-history.jpg",
   1795524300
+ ],
+ [
+  "Scientific American",
+  "This snowflake hides a mathematical mystery. Can you solve it?",
+  "Explore computational origami with this math puzzle",
+  "https://www.scientificamerican.com/article/math-puzzle-cut-snowflakes/",
+  "Science",
+  "https://static.scientificamerican.com/dam/asset/1db174ff-a6b0-48ee-918d-7c98b2c5d0c2/paper-snowflake_graphic_leadImage.png?m=1796998789.513&w=1200",
+  1797051600
  ],
  [
   "Mongabay",
@@ -21904,15 +22067,6 @@
   "Science",
   "https://s.yimg.com/lo/mysterio/api/70e1c03ad3501d54f36a1c63e147d3231e18427778f2e7dd5e544aa35b16b8b0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsciencealert_160%2F8604179d6cc0c7110bc804f1c92b441e.png",
   1796990400
- ],
- [
-  "Scientific American",
-  "What sound does a meteor make?",
-  "Big meteors can make sonic booms as they plunge through Earth’s atmosphere. But those sound waves travel far slower than light across dozens of miles—so why do some eyewitnesses report…",
-  "https://www.scientificamerican.com/article/what-sound-does-a-meteor-make/",
-  "Science",
-  "https://static.scientificamerican.com/dam/asset/8d8ca940-1c36-4bae-91ce-e7ce9093b1da/Meteor-Shower.jpg?m=1796932793.162&w=1200",
-  1796989500
  ],
  [
   "Mongabay",
@@ -23095,15 +23249,6 @@
   ]
  ],
  [
-  "شبكة تواصل الإخبارية",
-  "Killing Eve: Fiona Shaw gets a Netflix Pride and Prejudice spotlight",
-  "Tap the button below for the full story.",
-  "https://twaslnews1.twaslnews.com/9183912/",
-  "Science",
-  "",
-  1796812662
- ],
- [
   "knowablemagazine.org",
   "The year’s top science stories: Physicists highlight strides and surprises in 2026",
   "New eyes are surveying the skies for exoplanets, black holes and more — plus a possible glimpse of dark matter and how AI is upending research",
@@ -23261,12 +23406,12 @@
   1796736792
  ],
  [
-  "BBC",
+  "Howl.Link",
   "Fossilised stomach contents among items saved for UK",
-  "National Heritage Memorial Fund steps in to save a private fossil collection from being sold abroad.",
-  "https://www.bbc.com/news/articles/crn4kpxz3l5xo",
+  "Tap the button below for the full story.",
+  "https://t.co/FdAUliymL3",
   "Science",
-  "https://ichef.bbci.co.uk/news/1024/branded_news/1a85/live/931daec0-f308-11f1-b77b-4144a083dc41.jpg",
+  "",
   1796736543
  ],
  [
@@ -23802,6 +23947,15 @@
   "Science",
   "https://images.hellomagazine.com/horizon/landscape/1200/3e79706d2ce1-gettyimages-131651347.jpg",
   1796367600
+ ],
+ [
+  "Legacy | Obituary",
+  "Jason Beebe Obituary (2026) - Bristol, CT - WFSB",
+  "Tap the button below for the full story.",
+  "https://www.legacy.com/us/obituaries/wfsb/name/jason-beebe-obituary?id=63127038",
+  "Science",
+  "",
+  1796356445
  ],
  [
   "thesciverse",
@@ -24600,52 +24754,7 @@
   "https://krillion.io/",
   "Games",
   "https://krillion.io/og.png",
-  1797050891
- ],
- [
-  "Track Racer",
-  "Track Racer",
-  "No download, no sign-up: race toy cars on hand-built block maps against the clock and your own ghost, drift and earn medals. Play free in your browser.",
-  "https://trackracer.io/",
-  "Games",
-  "https://trackracer.io/assets/brand/og-card.jpg",
-  1797050890
- ],
- [
-  "Slow Roads",
-  "Slow Roads",
-  "Endless driving zen",
-  "https://slowroads.io/",
-  "Games",
-  "https://slowroads.io/meta-winter-01.jpg",
-  1797050889
- ],
- [
-  "Polytrack",
-  "Polytrack",
-  "A low-poly racing game with loops, jumps and high speeds, where every millisecond counts.",
-  "https://www.kodub.com/apps/polytrack",
-  "Games",
-  "https://www.kodub.com/apps/polytrack/image",
-  1797050889
- ],
- [
-  "Terrain Rider",
-  "Terrain Rider",
-  "Play Terrain Rider, a free mountain biking game and physics-based MTB simulator in your browser. Customize bikes, ride real terrain, and race timed trails online.",
-  "https://terrainrider.com/",
-  "Games",
-  "https://terrainrider.com/products/terrain-rider/meta/og.png",
-  1797050889
- ],
- [
-  "Off Road Earth",
-  "Off Road Earth",
-  "Play Off Road Earth, a free open-world off-road game in your browser. Explore real terrain with customizable 4x4 trucks, mountain bikes, time trials, and multiplayer.",
-  "https://offroadearth.com/",
-  "Games",
-  "https://offroadearth.com/meta/og.png",
-  1797050889
+  1797054481
  ],
  [
   "Tiny Skies",
@@ -24654,34 +24763,52 @@
   "https://tinyskies.vercel.app/",
   "Games",
   "https://tinyskies.vercel.app/social-card.png?v=2",
-  1797050888
+  1797054479
  ],
  [
-  "Word Search Rush",
-  "Word Search Rush",
-  "Play Word Search Rush, a free daily word search: three new grids every day, the same for everyone. Find all 18 hidden words fast to score more. One try a day.",
-  "https://gamefinity.io/game/word-search-rush",
+  "Slow Roads",
+  "Slow Roads",
+  "Endless driving zen",
+  "https://slowroads.io/",
   "Games",
-  "https://cdn.gamefinity.org/word-search-rush/media/048a9a2b7805629f/og.jpg",
-  1797050887
+  "https://slowroads.io/meta-winter-01.jpg",
+  1797054479
  ],
  [
-  "Daily Trivia",
-  "Daily Trivia",
-  "Ten questions, one chance per day. Geography, science, pop culture, history and more. Build your daily streak, or play a themed pack: movies and TV, video games or music.",
-  "https://www.bored.com/arcade/daily-trivia/",
+  "Polytrack",
+  "Polytrack",
+  "A low-poly racing game with loops, jumps and high speeds, where every millisecond counts.",
+  "https://www.kodub.com/apps/polytrack",
   "Games",
-  "https://www.bored.com/arcade/daily-trivia/thumbnail.webp",
-  1797050886
+  "https://www.kodub.com/apps/polytrack/image",
+  1797054479
  ],
  [
-  "History",
-  "History",
-  "A daily puzzle game where you sort historical events into chronological order. How well do you know hisorty?",
-  "https://hisorty.app/",
+  "Terrain Rider",
+  "Terrain Rider",
+  "Play Terrain Rider, a free mountain biking game and physics-based MTB simulator in your browser. Customize bikes, ride real terrain, and race timed trails online.",
+  "https://terrainrider.com/",
   "Games",
-  "https://hisorty.app/og.jpg",
-  1797050886
+  "https://terrainrider.com/products/terrain-rider/meta/og.png",
+  1797054479
+ ],
+ [
+  "Off Road Earth",
+  "Off Road Earth",
+  "Play Off Road Earth, a free open-world off-road game in your browser. Explore real terrain with customizable 4x4 trucks, mountain bikes, time trials, and multiplayer.",
+  "https://offroadearth.com/",
+  "Games",
+  "https://offroadearth.com/meta/og.png",
+  1797054479
+ ],
+ [
+  "Track Racer",
+  "Track Racer",
+  "No download, no sign-up: race toy cars on hand-built block maps against the clock and your own ghost, drift and earn medals. Play free in your browser.",
+  "https://trackracer.io/",
+  "Games",
+  "https://trackracer.io/assets/brand/og-card.jpg",
+  1797054479
  ],
  [
   "Type Fighter II",
@@ -24690,7 +24817,16 @@
   "https://typefighter2.com/",
   "Games",
   "https://typefighter2.com/releases/20261208T211120Z-9f8ff4517658-f36eae7c/assets/extras/social-card.png",
-  1797050886
+  1797054477
+ ],
+ [
+  "Word Search Rush",
+  "Word Search Rush",
+  "Play Word Search Rush, a free daily word search: three new grids every day, the same for everyone. Find all 18 hidden words fast to score more. One try a day.",
+  "https://gamefinity.io/game/word-search-rush",
+  "Games",
+  "https://cdn.gamefinity.org/word-search-rush/media/048a9a2b7805629f/og.jpg",
+  1797054477
  ],
  [
   "Forest",
@@ -24699,7 +24835,7 @@
   "https://grassworks.techredux.co/forest-demo",
   "Games",
   "https://grassworks.techredux.co/forest-demo/og-image.jpg",
-  1797050885
+  1797054476
  ],
  [
   "Roadster Thrust",
@@ -24708,7 +24844,25 @@
   "https://bkhan23544.github.io/roadster-thrust-lab/",
   "Games",
   "",
-  1797050885
+  1797054476
+ ],
+ [
+  "Daily Trivia",
+  "Daily Trivia",
+  "Ten questions, one chance per day. Geography, science, pop culture, history and more. Build your daily streak, or play a themed pack: movies and TV, video games or music.",
+  "https://www.bored.com/arcade/daily-trivia/",
+  "Games",
+  "https://www.bored.com/arcade/daily-trivia/thumbnail.webp",
+  1797054476
+ ],
+ [
+  "History",
+  "History",
+  "A daily puzzle game where you sort historical events into chronological order. How well do you know hisorty?",
+  "https://hisorty.app/",
+  "Games",
+  "https://hisorty.app/og.jpg",
+  1797054476
  ],
  [
   "Firewood Chop",
@@ -24717,7 +24871,7 @@
   "https://screen.toys/firewood/",
   "Games",
   "",
-  1797050884
+  1797054475
  ],
  [
   "Elastic Man",
@@ -24726,7 +24880,7 @@
   "https://www.adultswim.com/etcetera/elastic-man",
   "Games",
   "https://i.cdn.turner.com/adultswim/big/img/2019/05/08/adult-swim.jpg",
-  1797050884
+  1797054475
  ],
  [
   "Nuke Simulation",
@@ -24735,7 +24889,7 @@
   "https://nukesimulation.com/",
   "Games",
   "https://nukesimulation.com/og-image.png",
-  1797050884
+  1797054475
  ],
  [
   "Glider",
@@ -24744,7 +24898,7 @@
   "https://glider.game/",
   "Games",
   "https://glider.game/social/glider-free-flight-v2.png",
-  1797050884
+  1797054475
  ],
  [
   "Quick Draw",
@@ -24753,7 +24907,7 @@
   "https://quickdraw.withgoogle.com/",
   "Games",
   "https://quickdraw.withgoogle.com/static/shareimg.png",
-  1797050884
+  1797054475
  ],
  [
   "Sty Scraper",
@@ -24762,7 +24916,7 @@
   "https://vole.wtf/styscraper/",
   "Games",
   "https://vole.wtf/styscraper/social.jpg",
-  1797050883
+  1797054474
  ],
  [
   "Stack Slice",
@@ -24771,7 +24925,7 @@
   "https://www.bored.com/arcade/stack-slice/",
   "Games",
   "https://www.bored.com/arcade/stack-slice/thumbnail.webp",
-  1797050883
+  1797054474
  ],
  [
   "Penga",
@@ -24780,7 +24934,7 @@
   "https://vole.wtf/penga/",
   "Games",
   "https://vole.wtf/penga/social.jpg?v=2",
-  1797050883
+  1797054474
  ],
  [
   "One Stroke",
@@ -24789,7 +24943,7 @@
   "https://gamefinity.io/game/one-stroke",
   "Games",
   "https://cdn.gamefinity.org/one-stroke/media/d9855361c3193e16/og.jpg",
-  1797050883
+  1797054474
  ],
  [
   "Cubicle Wreck",
@@ -24798,7 +24952,7 @@
   "https://www.bored.com/arcade/cubicle-wreck/",
   "Games",
   "https://www.bored.com/arcade/cubicle-wreck/thumbnail.webp?v=2",
-  1797050883
+  1797054474
  ],
  [
   "Rage Pit",
@@ -24807,7 +24961,7 @@
   "https://ragepitgame.com/",
   "Games",
   "https://ragepitgame.com/opengraph-image?ba2d18bcf540821c",
-  1797050883
+  1797054474
  ],
  [
   "Spend Elon’s Money",
@@ -24816,7 +24970,7 @@
   "https://neal.fun/spend-elon/",
   "Games",
   "",
-  1797050882
+  1797054473
  ],
  [
   "Battle Draw",
@@ -24825,7 +24979,7 @@
   "https://neal.fun/battle-draw/",
   "Games",
   "",
-  1797050882
+  1797054473
  ],
  [
   "Wobble Tower",
@@ -24834,7 +24988,7 @@
   "https://www.bored.com/arcade/wobble-tower/",
   "Games",
   "https://www.bored.com/arcade/wobble-tower/thumbnail.webp",
-  1797050882
+  1797054473
  ],
  [
   "Pour Point",
@@ -24843,7 +24997,7 @@
   "https://www.bored.com/arcade/pour-point/",
   "Games",
   "https://www.bored.com/arcade/pour-point/thumbnail.webp",
-  1797050882
+  1797054473
  ],
  [
   "Tennis",
@@ -24852,7 +25006,7 @@
   "https://www.bored.com/arcade/tennis/",
   "Games",
   "https://www.bored.com/arcade/tennis/thumbnail.webp",
-  1797050882
+  1797054473
  ],
  [
   "Bandcamp Daily",
