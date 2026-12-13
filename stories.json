@@ -68,7 +68,7 @@
    ],
    [
     "p",
-    "▰ There’s no album I listen to more often at home while working than Music for Animals by Nils Frahm. Lately I’ve been listening to it quieter and quieter, perhaps related to the time of year, and I’ve been doing so to the point at which I looked up, to remind myself, what keyboard command on the MacBook lets you set incremental volume changes. By default, macOS changes volumes at 16 different levels above zero. However, you can also hold down two buttons, shift and option, at the same time while adjusting the volume, and doing so breaks each of those 16 volume levels into four smaller subsets, which is to say: you get 64 levels. It doesn’t get louder; you just get much more steps as you raise and lower the volume. (One note: I play my music through external speakers at my desk much of the time while working, so the experienced volume is, of course, a function as well of how loud my speakers are.)"
+    "▰ There’s no album I listen to more often at home while working than Music for Animals by Nils Frahm. Lately I’ve been listening to it quieter and quieter, perhaps related to the time of year, and I’ve been doing so to the point at which I looked up, to remind myself, what keyboard command on the MacBook lets you set incremental volume changes. By default, macOS changes volumes at 16 different levels above zero. However, you can also hold down two buttons, shift and option, at the same time while adjusting the volume, and doing so breaks each of those 16 volume levels into four smaller subsets, which is to say: you get 64 levels. It doesn’t get louder; you just get additional steps as you raise and lower the volume. (One note: I play my music through external speakers at my desk much of the time while working, so the experienced volume is, of course, a function as well of how loud my speakers are.)"
    ],
    [
     "p",
@@ -287,20 +287,11 @@
  [
   "California Review of…",
   "Sleeping Beauties: Where Good Ideas Go Dormant and How They Wake Up by David Byrne",
-  "Tap the button below for the full story.",
+  "Penguin Review by Walter Cummins The term “sleeping beauties” was new to me as a designation for artists, technologies, and scientific theories rediscovered after they had become obscure or…",
   "https://calirb.com/sleeping-beauties-where-good-ideas-go-dormant-and-how-they-wake-up-by-david-byrne/",
   "Art",
-  "",
+  "https://calirb.com/wp-content/uploads/2026/10/Sleeping-Beauties.jpg",
   1797091748
- ],
- [
-  "IMDb",
-  "The Masterpieces of Saul Bass!",
-  "Tap the button below for the full story.",
-  "https://www.imdb.com/hi/list/ls063189634/mediaviewer/rm2522055168/",
-  "Art",
-  "",
-  1797090500
  ],
  [
   "mymodernmet.com",
@@ -420,6 +411,15 @@
     "READ: How Dib Bangkok Is Celebrating Its First Anniversary as a Contemporary Art Museum"
    ]
   ]
+ ],
+ [
+  "UA.NEWS",
+  "A work by Japanese artist Hokusai set a price record at auction",
+  "On Friday, December 11, at an auction in France, the print “The Great Wave off Kanagawa” by the famous Japanese artist Katsushika Hokusai sold for a record €2.74 million. This is the…",
+  "https://ua.news/en/culture/robota-iaponskogo-khudozhnika-khokusaia-vstanovila-tsinovii-rekord-na-auktsioni",
+  "Art",
+  "https://cdn-cabinet.ua.news/uploads/images/25/630_360_1797081510_119_1.webp",
+  1797085435
  ],
  [
   "muddycolors.com",
@@ -837,13 +837,13 @@
   ]
  ],
  [
-  "Mena FN",
-  "Hokusai’s Great Wave Sets Auction Record in France",
-  "Hokusai’s Great Wave Sets Auction Record in France. A celebrated woodblock print by Japanese artist Katsushika Hokusai sold for €2.74 million ($2.9 million) at",
-  "https://menafn.com/1112104436/Hokusais-Great-Wave-Sets-Auction-Record-in-France",
+  "US Muslims",
+  "Iconic Hokusai print fetches record $2.9M at French auction",
+  "'Under the Wave off Kanagawa,' better known as 'The Great Wave,' believed to be among earliest known impressions of Japanese artist's masterpiece",
+  "https://www.usmuslims.com/service/amp/iconic-hokusai-print-fetches-record-2-9m-at-french-auction-386844h.htm",
   "Art",
-  "https://menafn.com/updates/pr/Menafn_News_Images\\local_media_246.jpg",
-  1797066894
+  "https://www.usmuslims.com/d/news/0.jpg",
+  1797061517
  ],
  [
   "thequietus.com",
@@ -3515,15 +3515,6 @@
   ]
  ],
  [
-  "Hi-Fructose Magazine",
-  "costume - Hi-Fructose Magazine",
-  "costume Hi-Fructose Magazine",
-  "https://hifructose.com/tag/costume/",
-  "Art",
-  "",
-  1796858852
- ],
- [
   "Colossal",
   "Niche and Notable: Colossal’s Must-Read Books of 2026",
   "Nine titles that have captured and sustained our attention this year. They're new, notable, and undeniably niche.",
@@ -3624,12 +3615,12 @@
  ],
  [
   "Hi-Fructose Magazine",
-  "Winter Is Coming: Ashley Suszczynski Documents The Ancient Masked Traditions of Europe - Hi-Fructose Magazine",
-  "Winter Is Coming: Ashley Suszczynski Documents The Ancient Masked Traditions of Europe Hi-Fructose Magazine",
+  "Winter Is Coming: Ashley Suszczynski Documents The Ancient Masked Traditions of Europe",
+  "By Andy Smith with photo descriptions by Ashley Suszczynski ABOVE: SCHIACHPERCHT, Zell Am See, Salzburg Region, Austria These shaggy monsters actually aren’t Krampus at all. They’re…",
   "https://hifructose.com/2026/12/09/winter-is-coming-ashley-suszczynski-documents-the-ancient-masked-traditions-of-europe/",
   "Art",
-  "",
-  1796847594
+  "https://hifructose.com/wp-content/uploads/2023/10/hi-fructose-logo-fancy.png",
+  1796846507
  ],
  [
   "Colossal",
@@ -3986,15 +3977,6 @@
     "preview"
    ]
   ]
- ],
- [
-  "DeviantArt #surrealism",
-  "Amur leopard",
-  "Acrilic on canvas , size 70/95 cm Title \"Looking back\"",
-  "https://www.deviantart.com/esscu/art/Amur-leopard-1419494563",
-  "Art",
-  "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/b2813d31-6788-41c1-9162-ce765fce88e3/dnh4p0j-33db208e-9446-40e7-9228-84b32d050880.jpg/v1/fit/w_150,h_150,q_70,strp/amur_leopard_by_esscu_dnh4p0j-150.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTk0NyIsInBhdGgiOiIvZi9iMjgxM2QzMS02Nzg4LTQxYzEtOTE2Mi1jZTc2NWZjZTg4ZTMvZG5oNHAwai0zM2RiMjA4ZS05NDQ2LTQwZTctOTIyOC04NGIzMmQwNTA4ODAuanBnIiwid2lkdGgiOiI8PTEyODAifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.51DFp1ZTyVdfFAnnn0YMgF4Hn3JFY-JXp7lLIPEOjTo",
-  1796802491
  ],
  [
   "Creative Boom",
@@ -4983,20 +4965,88 @@
  [
   "StreetArtNews",
   "Kid Cudi Wants You to Scuff Up His $850 Off-White Sneakers",
-  "Kid Cudi Wants You to Scuff Up His $850 Off-White Sneakers StreetArtNews",
+  "The first scuff on a pair of $850 white sneakers is usually the one you dread. Kid Cudi is counting on it. For his take on Off-White’s Out of Office, the musician approached Virgil Abloh’s…",
   "https://streetartnews.net/2026/12/kid-cudi-wants-you-to-scuff-up-his-850-off-white-sneakers.html",
   "Art",
-  "",
-  1796563909
+  "https://streetartnews.net/wp-content/uploads/2026/12/kid-cudi-portrait.jpg",
+  1796563909,
+  [
+   [
+    "p",
+    "The first scuff on a pair of $850 white sneakers is usually the one you dread. Kid Cudi is counting on it. For his take on Off-White’s Out of Office, the musician approached Virgil Abloh’s low-top as a skate shoe. “The Out Of Office is built in layers, is shaped by experience, and is transformed through wear,” he said. On the all-white pair, the first afternoon on a board ought to show."
+   ],
+   [
+    "i",
+    "https://streetartnews.net/wp-content/uploads/2026/12/off-white-kid-cudi-ooo-off-patch-sneakers.jpg"
+   ],
+   [
+    "p",
+    "Abloh introduced the Out of Office in 2021, borrowing from basketball and tennis shoes. Five years later, Off-White invited Scott Mescudi, better known as Kid Cudi, to revisit it for 10×10, a project in which ten creatives reinterpret familiar Off-White designs. His version, the OOO Off Patch in Triple White, debuted on December 3 at the brand’s Miami Design District store, alongside two T-shirts."
+   ],
+   [
+    "p",
+    "Across town in Wynwood, Off-White gave visitors a quicker way to leave a mark. At its one-day Imaginary Gallery at MAPS Backlot, visitors could take markers and embellishments to sneakers themselves. A$AP Nast curated the music."
+   ],
+   [
+    "i",
+    "https://streetartnews.net/wp-content/uploads/2026/12/off-white-sneakers-co-scott-mescudi-tshirts.jpg"
+   ],
+   [
+    "p",
+    "The Miami release is the first of three planned sneaker drops. Wider availability for the $850 Triple White is expected later in December through Off-White and selected retailers. The next two releases are due in 2027."
+   ]
+  ]
  ],
  [
   "StreetArtNews",
   "Edoardo Ettorre Paints “Concrete Horizons” for World Culture Festival 2026 in Karachi",
-  "Edoardo Ettorre Paints “Concrete Horizons” for World Culture Festival 2026 in Karachi StreetArtNews",
+  "Edoardo Ettorre painted “Concrete Horizons” on an exterior wall of the Arts Council of Pakistan Karachi for the third World Culture Festival. A little girl and a paper flower stand against…",
   "https://streetartnews.net/2026/12/edoardo-ettorre-paints-concrete-horizons-for-world-culture-festival-2026-in-karachi.html",
   "Art",
-  "",
-  1796548141
+  "https://streetartnews.net/wp-content/uploads/2026/12/920576417_18400100482160919_137069015595413690_n-scaled.jpg",
+  1796548141,
+  [
+   [
+    "p",
+    "Edoardo Ettorre painted “Concrete Horizons” on an exterior wall of the Arts Council of Pakistan Karachi for the third World Culture Festival. A little girl and a paper flower stand against an image of urban sprawl. Ettorre uses that contrast to ask what a city makes room for as it grows."
+   ],
+   [
+    "i",
+    "https://streetartnews.net/wp-content/uploads/2026/12/920576417_18400100482160919_137069015595413690_n-scaled.jpg"
+   ],
+   [
+    "p",
+    "The flower is deliberately fragile: paper, not a plant rooted in the ground. For Ettorre, the girl’s gesture expresses a desire “to build, not to destroy; to bring life into the world, not to consume.” The artist describes her as a figure for a future still being made, with care and creativity offering an alternative to the gradual loss of living space beneath concrete."
+   ],
+   [
+    "p",
+    "The wall matters to the image as much as the girl does. Ettorre writes that its concrete surface, ordinarily a boundary, becomes a place where she seems to open a window onto another possibility. The flower’s smallness is central to his account of the work: he connects it with peace beginning through modest acts rather than grand declarations."
+   ],
+   [
+    "p",
+    "The mural was made for the festival’s 2026 edition, which ran from October 29 to November 22. The Arts Council lists Ettorre among its participating visual artists and describes pictorial realism as part of his practice. Here, he brings a recognizable child and an everyday handmade object into a setting defined by the material on which he paints."
+   ],
+   [
+    "i",
+    "https://streetartnews.net/wp-content/uploads/2026/12/928358591_18400100527160919_6038621799708538520_n-scaled.jpg"
+   ],
+   [
+    "p",
+    "“Concrete Horizons” can be found on M. R. Kiyani Road in Saddar, where Ettorre has marked its location on Street Art Cities. The festival has ended, but the mural remains on the Arts Council’s exterior wall: a paper flower pictured against the concrete of its own setting."
+   ],
+   [
+    "i",
+    "https://streetartnews.net/wp-content/uploads/2026/12/920576417_18400100431160919_3508261416298848191_n.jpg"
+   ],
+   [
+    "i",
+    "https://streetartnews.net/wp-content/uploads/2026/12/920192723_18400100440160919_8964171977326270647_n.jpg"
+   ],
+   [
+    "p",
+    "Images via @edoardo.ettorre on Instagram ."
+   ]
+  ]
  ],
  [
   "Disquiet",
@@ -5040,29 +5090,75 @@
  [
   "StreetArtNews",
   "Lonac Paints Miroslav Kraljević and His Gospić Youth on a 150-Square-Metre Mural",
-  "Lonac Paints Miroslav Kraljević and His Gospić Youth on a 150-Square-Metre Mural StreetArtNews",
+  "Lonac has completed a mural of Croatian painter Miroslav Kraljević in Gospić, the city where Kraljević was born. Painted in summer 2026 on a residential building in the street bearing the…",
   "https://streetartnews.net/2026/12/lonac-paints-miroslav-kraljevic-and-his-gospic-youth-on-a-150-square-metre-mural.html",
   "Art",
-  "",
-  1796537210
+  "https://streetartnews.net/wp-content/uploads/2026/12/945581592_18658045246033335_6767311968584413653_n-scaled.jpg",
+  1796537210,
+  [
+   [
+    "p",
+    "Lonac has completed a mural of Croatian painter Miroslav Kraljević in Gospić, the city where Kraljević was born. Painted in summer 2026 on a residential building in the street bearing the painter’s name, the work places his portrait alongside figures from a less familiar part of his life: the school friends with whom he played tennis in nearby Jasikovac park."
+   ],
+   [
+    "i",
+    "https://streetartnews.net/wp-content/uploads/2026/12/945581592_18658045246033335_6767311968584413653_n-scaled.jpg"
+   ],
+   [
+    "p",
+    "The portrait anchors a composition that looks back to Kraljević’s youth rather than depicting only the established artist. Lonac has said he wanted those smaller details of his life to have a place on the wall. The tennis players give the mural a particular connection to Gospić, where the sport was organised at the turn of the twentieth century; the city’s tourism authority describes its Gospić 1900 club as Croatia’s oldest."
+   ],
+   [
+    "p",
+    "For Lonac, the subject is personal as well as local. He has described Kraljević as one of his favourite Croatian painters and said he studied his work closely during his first years at the Academy of Fine Arts. Kraljević spent part of his youth in Gospić and developed early artistic interests there. Painting him on Miroslava Kraljevića Street brings that history back to a place associated with his life."
+   ],
+   [
+    "p",
+    "The mural measures approximately 10 by 15 metres, according to local reporting. While it was in progress, Lonac told Lika Club that a painting with numerous details and figures called for a layered approach: preparation, an underpainting and a gradual build-up of detail. Residents helped prepare the wall surface during the building’s energy renovation, Radio Gospić reported."
+   ],
+   [
+    "i",
+    "https://streetartnews.net/wp-content/uploads/2026/12/944547161_18658045396033335_4073397150682488246_n.jpg"
+   ],
+   [
+    "p",
+    "Rotary Club Gospić initiated the project and raised funds for it; Wallz Collective provided production assistance. Lonac credited Bačelić Pro Shop and Caparol Croatia with supplying materials. Completed by August 2026, the mural can be seen on the residential building in Miroslava Kraljevića Street, where its account of the painter’s early years faces the city that shaped them."
+   ],
+   [
+    "i",
+    "https://streetartnews.net/wp-content/uploads/2026/12/945415091_18658045204033335_1835285396130519660_n.jpg"
+   ],
+   [
+    "i",
+    "https://streetartnews.net/wp-content/uploads/2026/12/944426696_18658045213033335_2388851748574562772_n-scaled.jpg"
+   ],
+   [
+    "i",
+    "https://streetartnews.net/wp-content/uploads/2026/12/945415158_18658045288033335_5911729224070717439_n-scaled.jpg"
+   ],
+   [
+    "p",
+    "Images via @lonacpot on Instagram ."
+   ]
+  ]
  ],
  [
-  "DeviantArt #surrealism",
-  "Copper and Blue – A Handmade Filigree Christmas Sphere",
-  "A handmade decorative sphere created using copper and copper-toned wire, shaped through an intricate filigree wirework technique. I formed and wrapped the wire into numerous decorative…",
-  "https://www.deviantart.com/marziaal/art/Copper-and-Blue-%E2%80%93-A-Handmade-Filigree-Christmas-Sphere-1418180407",
+  "booooooom.com",
+  "“Memories under the sun” by Artist Andrea Evangelou",
+  "Andrea Evangelou Andrea Evangelou on Instagram",
+  "https://www.booooooom.com/2026/12/04/memories-under-the-sun-by-artist-andrea-evangelou/",
   "Art",
-  "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/6b60810d-4db9-4188-a100-f3f822bb5c3d/dngcj07-ac1b8e7a-585d-4671-98d5-f04a0ad62175.jpg/v1/fit/w_150,h_150,q_70,strp/copper_and_blue_a_handmade_filigree_christmas_sphere_by_marziaal_dngcj07-150.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTI4MCIsInBhdGgiOiIvZi82YjYwODEwZC00ZGI5LTQxODgtYTEwMC1mM2Y4MjJiYjVjM2QvZG5nY2owNy1hYzFiOGU3YS01ODVkLTQ2NzEtOThkNS1mMDRhMGFkNjIxNzUuanBnIiwid2lkdGgiOiI8PTEyODAifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.ChICYpYotL83rNaKKPWXRGFFlETQi2aRWLlC8zp1LaA",
-  1796509807
+  "https://cdn.booooooom.com/wp-content/uploads/2026/11/Evangelou1.jpg",
+  1796389203
  ],
  [
-  "DeviantArt #surrealism",
-  "Fluffy Clouds - Acrylics on Canvas",
-  "As a plan to offer more than just decals on my future Etsy shop, I've gotten back into traditional painting! Acrylics on Canvas 1/4\" white border 5\"x5\"",
-  "https://www.deviantart.com/zacharyhunt90/art/Fluffy-Clouds---Acrylics-on-Canvas-1417751060",
+  "Hi-Fructose Magazine",
+  "Outsider Artist Stephane Blanquet Gets Under Our Skin",
+  "Through bursting spines, electric nerves, and scrotums shaped like seed pods, it seems French outsider artist Stéphane Blanquet enjoys getting under our skins. His work is hyper-focused on…",
+  "https://hifructose.com/2026/12/03/outsider-artist-stephane-blanquet-gets-under-our-skin/",
   "Art",
-  "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/33e6ba6a-4513-4514-97a7-0c2bee30fe75/dng3bpw-3d746b00-4355-4b09-a19d-bc7ae0b51d23.png/v1/fit/w_150,h_150,q_70,strp/fluffy_clouds_acrylics_on_canvas_by_zacharyhunt90_dng3bpw-150.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTI3MSIsInBhdGgiOiIvZi8zM2U2YmE2YS00NTEzLTQ1MTQtOTdhNy0wYzJiZWUzMGZlNzUvZG5nM2Jwdy0zZDc0NmIwMC00MzU1LTRiMDktYTE5ZC1iYzdhZTBiNTFkMjMucG5nIiwid2lkdGgiOiI8PTEyODAifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.P7t6QdO-wcl-TYuLBDgBvC5pJ1bUwE8JhtmwVh1njmw",
-  1796414066
+  "https://hifructose.com/wp-content/uploads/2023/10/hi-fructose-logo-fancy.png",
+  1796338341
  ],
  [
   "Disquiet",
@@ -5146,6 +5242,15 @@
     "More on the 779th weekly Disquiet Junto project, Back to Nature — The Assignment: Write a piece as if nature has absorbed your music — at disquiet.com/0779 ."
    ]
   ]
+ ],
+ [
+  "Hi-Fructose Magazine",
+  "A Most Horrible Smile: The Painted Comics of Joan Cornella",
+  "Four-and-a-half-million people follow Joan Cornellà on Facebook. Nearly two-million on Instagram. These social platforms are optimal vessels for the artist’s absurd, bleak, and hilarious…",
+  "https://hifructose.com/2026/12/02/a-most-horrible-smile-the-painted-comics-of-joan-cornella/",
+  "Art",
+  "https://hifructose.com/wp-content/uploads/2023/10/hi-fructose-logo-fancy.png",
+  1796231869
  ],
  [
   "NPR Art & Design",
@@ -5590,13 +5695,120 @@
   ]
  ],
  [
+  "GraffitiStreet",
+  "Banksy Enters London Museum: From Piranhas to the Occupy London Protest",
+  "From a graffiti-covered police box on Ludgate Hill to the new London Museum at Smithfield, Banksy's Piranhas joins a remarkable collection celebrating London's art, protest and cultural…",
+  "https://graffitistreet.com/banksy-enters-london-museum-from-piranhas-to-the-occupy-london-protest/",
+  "Art",
+  "https://media.graffitistreet.com/2024/08/banksy-london-zoo-piranhas-city-of-london-police-box-image-copyright-graffitistreet-arr-23-597x1024.jpg",
+  1795867740,
+  [
+   [
+    "p",
+    "Two years ago, Banksy transformed an ordinary City of London Police sentry box into an aquarium filled with piranhas, creating one of the most memorable interventions of his nine-day animal series. Now, the artwork has found an extraordinary new home within the £437 million London Museum , which opened at Smithfield on 28 November 2026."
+   ],
+   [
+    "i",
+    "https://media.graffitistreet.com/2024/08/banksy-london-zoo-piranhas-city-of-london-police-box-image-copyright-graffitistreet-arr-23-597x1024.jpg"
+   ],
+   [
+    "p",
+    "Housed within the magnificent Victorian General Market, the museum brings together London’s remarkable and sometimes rebellious past, from Roman artefacts and suffragette protests to punk music and contemporary street culture. Among its seven-million-strong collection, Banksy’s Piranhas offers a particularly compelling example of how an unauthorised artwork can become part of the city’s permanent history."
+   ],
+   [
+    "i",
+    "https://media.graffitistreet.com/2026/12/London-Museum_Smithfield_©HuftonCrow-32-1024x693.jpg"
+   ],
+   [
+    "i",
+    "https://media.graffitistreet.com/2026/12/London-Museum_Smithfield_©HuftonCrow-4-1024x991.jpg"
+   ],
+   [
+    "i",
+    "https://media.graffitistreet.com/2026/12/London-Museum_Smithfield_©HuftonCrow-15-1024x560.jpg"
+   ],
+   [
+    "h",
+    "Banksy’s Piranhas: From a Police Box to the London Museum"
+   ],
+   [
+    "p",
+    "On Sunday 11 August 2024, the seventh day of Banksy’s unexpected animal takeover, a shoal of piranhas appeared inside a City of London Police sentry box on Ludgate Hill, close to the Old Bailey."
+   ],
+   [
+    "p",
+    "Unlike the black silhouettes of elephants, monkeys and other animals that had emerged across London during the preceding days, Piranhas introduced a striking change of technique. Banksy used translucent blue paint and the sentry box’s existing glazing to create the illusion of an aquarium, turning a structure associated with policing and surveillance into an unexpected underwater spectacle."
+   ],
+   [
+    "p",
+    "The transformation was both playful and provocative. A familiar piece of London’s security infrastructure had become a public artwork, without the need for a conventional canvas, gallery or exhibition."
+   ],
+   [
+    "p",
+    "Following confirmation from Banksy, the City of London Corporation removed the sentry box for protection and displayed it at Guildhall Yard, where visitors gathered to see the intervention. It was subsequently moved inside Guildhall before the Corporation announced in February 2025 that the artwork would be gifted to London Museum, with the artist’s endorsement of the proposed location."
+   ],
+   [
+    "p",
+    "On 27 August 2025, Piranhas was transferred into the museum’s care for conservation and safekeeping ahead of its return to public view at Smithfield."
+   ],
+   [
+    "p",
+    "Today, it occupies a place within Real Time , the museum’s entrance space on the former West Poultry Avenue, bringing Banksy’s intervention back into a streetscape, albeit one now protected within the museum."
+   ],
+   [
+    "i",
+    "https://media.graffitistreet.com/2024/08/banksy-london-zoo-piranhas-city-of-london-police-box-image-copyright-graffitistreet-arr-11-1024x576.jpg"
+   ],
+   [
+    "h",
+    "The Game Is Over: Banksy, Monopoly and Occupy London"
+   ],
+   [
+    "p",
+    "Another object in London Museum’s permanent collection recalls Banksy’s association with political protest in 2011."
+   ],
+   [
+    "p",
+    "The Game Is Over (2011) is a poster documenting a large-scale Monopoly-inspired installation that appeared at the Occupy London camp outside St Paul’s Cathedral in October 2011. Inspired by Occupy Wall Street, the movement challenged economic inequality and corporate influence following the global financial crisis."
+   ],
+   [
+    "p",
+    "Featuring a dejected Rich Uncle Pennybags begging with his top hat, the installation transformed the familiar board game into a satire of financial capitalism. Although widely attributed to Banksy, London Museum describes the work as thought to have been created by the artist ."
+   ],
+   [
+    "p",
+    "The poster (49 × 34.5 cm), catalogued as 2012.21/4 , is preserved in the museum’s permanent collection. View the artwork ."
+   ],
+   [
+    "h",
+    "Inside London Museum: A City of Art, Protest and Unexpected Treasures"
+   ],
+   [
+    "p",
+    "London Museum’s new home is itself a remarkable piece of the capital’s history. Designed by Sir Horace Jones, the architect behind Tower Bridge and Leadenhall Market, Smithfield’s General Market opened in 1883 and remained closed to the public for more than three decades before its transformation."
+   ],
+   [
+    "p",
+    "The restoration, led by Stanton Williams and Asif Khan Studio alongside conservation architects Julian Harrap Architects, preserves the building’s monumental Victorian ironwork while introducing contemporary galleries, public spaces and a dramatic connection between the historic structure and the city around it."
+   ],
+   [
+    "p",
+    "Visitors enter through Real Time , a former covered street brought to life with information reflecting London in the present, before reaching Our Time , the magnificent former market trading floor, and Past Time , where the capital’s history unfolds within subterranean galleries."
+   ],
+   [
+    "m",
+    ""
+   ]
+  ]
+ ],
+ [
   "Mei Time’s Japanese Travel Vlog",
   "3 slow days in rural Japan (Uchiko, Ehime) 🍃 Old houses, traditional crafts & local food",
   "Video 1 of 74 in Mei Time’s Japanese Travel Vlog.",
   "https://www.youtube.com/watch?v=XnvrJJPEmbo",
   "Entertainment",
   "https://i.ytimg.com/vi/XnvrJJPEmbo/hqdefault.jpg",
-  1797148083,
+  1797151672,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5613,7 +5825,7 @@
   "https://www.youtube.com/watch?v=YyPJDVQ4Cu8",
   "Entertainment",
   "https://i.ytimg.com/vi/YyPJDVQ4Cu8/hqdefault.jpg",
-  1797148082,
+  1797151671,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5630,7 +5842,7 @@
   "https://www.youtube.com/watch?v=3JoKXPO2-L8",
   "Entertainment",
   "https://i.ytimg.com/vi/3JoKXPO2-L8/hqdefault.jpg",
-  1797148081,
+  1797151670,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5647,7 +5859,7 @@
   "https://www.youtube.com/watch?v=X74TQ1UMLxo",
   "Entertainment",
   "https://i.ytimg.com/vi/X74TQ1UMLxo/hqdefault.jpg",
-  1797148080,
+  1797151669,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5664,7 +5876,7 @@
   "https://www.youtube.com/watch?v=PyFx4kS7xJM",
   "Entertainment",
   "https://i.ytimg.com/vi/PyFx4kS7xJM/hqdefault.jpg",
-  1797148079,
+  1797151668,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5681,7 +5893,7 @@
   "https://www.youtube.com/watch?v=phsorPotl5Q",
   "Entertainment",
   "https://i.ytimg.com/vi/phsorPotl5Q/hqdefault.jpg",
-  1797148078,
+  1797151667,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5698,7 +5910,7 @@
   "https://www.youtube.com/watch?v=Q5itZPTiZ9g",
   "Entertainment",
   "https://i.ytimg.com/vi/Q5itZPTiZ9g/hqdefault.jpg",
-  1797148077,
+  1797151666,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5715,7 +5927,7 @@
   "https://www.youtube.com/watch?v=HWhRBA-BKFA",
   "Entertainment",
   "https://i.ytimg.com/vi/HWhRBA-BKFA/hqdefault.jpg",
-  1797148076,
+  1797151665,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5732,7 +5944,7 @@
   "https://www.youtube.com/watch?v=U_17EqTHUIo",
   "Entertainment",
   "https://i.ytimg.com/vi/U_17EqTHUIo/hqdefault.jpg",
-  1797148075,
+  1797151664,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5749,7 +5961,7 @@
   "https://www.youtube.com/watch?v=a8Tb2k8AuDQ",
   "Entertainment",
   "https://i.ytimg.com/vi/a8Tb2k8AuDQ/hqdefault.jpg",
-  1797148074,
+  1797151663,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5766,7 +5978,7 @@
   "https://www.youtube.com/watch?v=UJiI0eHQRnk",
   "Entertainment",
   "https://i.ytimg.com/vi/UJiI0eHQRnk/hqdefault.jpg",
-  1797148073,
+  1797151662,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5783,7 +5995,7 @@
   "https://www.youtube.com/watch?v=Jov6TZ7U-Pw",
   "Entertainment",
   "https://i.ytimg.com/vi/Jov6TZ7U-Pw/hqdefault.jpg",
-  1797148072,
+  1797151661,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5800,7 +6012,7 @@
   "https://www.youtube.com/watch?v=ZdLlMyEO-Sw",
   "Entertainment",
   "https://i.ytimg.com/vi/ZdLlMyEO-Sw/hqdefault.jpg",
-  1797148071,
+  1797151660,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5817,7 +6029,7 @@
   "https://www.youtube.com/watch?v=6BlDivAdYio",
   "Entertainment",
   "https://i.ytimg.com/vi/6BlDivAdYio/hqdefault.jpg",
-  1797148070,
+  1797151659,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5834,7 +6046,7 @@
   "https://www.youtube.com/watch?v=LIrT4MTo7Nc",
   "Entertainment",
   "https://i.ytimg.com/vi/LIrT4MTo7Nc/hqdefault.jpg",
-  1797148069,
+  1797151658,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5851,7 +6063,7 @@
   "https://www.youtube.com/watch?v=JMIa7AyBKX4",
   "Entertainment",
   "https://i.ytimg.com/vi/JMIa7AyBKX4/hqdefault.jpg",
-  1797148068,
+  1797151657,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5868,7 +6080,7 @@
   "https://www.youtube.com/watch?v=kW7nT6nctVo",
   "Entertainment",
   "https://i.ytimg.com/vi/kW7nT6nctVo/hqdefault.jpg",
-  1797148067,
+  1797151656,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5885,7 +6097,7 @@
   "https://www.youtube.com/watch?v=dd-Fy3LHJF8",
   "Entertainment",
   "https://i.ytimg.com/vi/dd-Fy3LHJF8/hqdefault.jpg",
-  1797148066,
+  1797151655,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5902,7 +6114,7 @@
   "https://www.youtube.com/watch?v=vMhZnI1N7OA",
   "Entertainment",
   "https://i.ytimg.com/vi/vMhZnI1N7OA/hqdefault.jpg",
-  1797148065,
+  1797151654,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5919,7 +6131,7 @@
   "https://www.youtube.com/watch?v=wLn1jEQqEMc",
   "Entertainment",
   "https://i.ytimg.com/vi/wLn1jEQqEMc/hqdefault.jpg",
-  1797148064,
+  1797151653,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5936,7 +6148,7 @@
   "https://www.youtube.com/watch?v=Xqwu0Wx4fIQ",
   "Entertainment",
   "https://i.ytimg.com/vi/Xqwu0Wx4fIQ/hqdefault.jpg",
-  1797148063,
+  1797151652,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5953,7 +6165,7 @@
   "https://www.youtube.com/watch?v=59F4FJU6gBE",
   "Entertainment",
   "https://i.ytimg.com/vi/59F4FJU6gBE/hqdefault.jpg",
-  1797148062,
+  1797151651,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5970,7 +6182,7 @@
   "https://www.youtube.com/watch?v=O4j-ZA9kYFI",
   "Entertainment",
   "https://i.ytimg.com/vi/O4j-ZA9kYFI/hqdefault.jpg",
-  1797148061,
+  1797151650,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5987,7 +6199,7 @@
   "https://www.youtube.com/watch?v=usbzVo8lxB0",
   "Entertainment",
   "https://i.ytimg.com/vi/usbzVo8lxB0/hqdefault.jpg",
-  1797148060,
+  1797151649,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6004,7 +6216,7 @@
   "https://www.youtube.com/watch?v=HRs0vrCm84M",
   "Entertainment",
   "https://i.ytimg.com/vi/HRs0vrCm84M/hqdefault.jpg",
-  1797148059,
+  1797151648,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6021,7 +6233,7 @@
   "https://www.youtube.com/watch?v=hCXm09-UCbU",
   "Entertainment",
   "https://i.ytimg.com/vi/hCXm09-UCbU/hqdefault.jpg",
-  1797148058,
+  1797151647,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6038,7 +6250,7 @@
   "https://www.youtube.com/watch?v=qeWiAHSG5E4",
   "Entertainment",
   "https://i.ytimg.com/vi/qeWiAHSG5E4/hqdefault.jpg",
-  1797148057,
+  1797151646,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6055,7 +6267,7 @@
   "https://www.youtube.com/watch?v=cJsKLFrBug4",
   "Entertainment",
   "https://i.ytimg.com/vi/cJsKLFrBug4/hqdefault.jpg",
-  1797148056,
+  1797151645,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6072,7 +6284,7 @@
   "https://www.youtube.com/watch?v=F8qnptkH2Ao",
   "Entertainment",
   "https://i.ytimg.com/vi/F8qnptkH2Ao/hqdefault.jpg",
-  1797148055,
+  1797151644,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6089,7 +6301,7 @@
   "https://www.youtube.com/watch?v=PM3joQKKxvU",
   "Entertainment",
   "https://i.ytimg.com/vi/PM3joQKKxvU/hqdefault.jpg",
-  1797148054,
+  1797151643,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6106,7 +6318,7 @@
   "https://www.youtube.com/watch?v=WisjwmQHPRQ",
   "Entertainment",
   "https://i.ytimg.com/vi/WisjwmQHPRQ/hqdefault.jpg",
-  1797148053,
+  1797151642,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6123,7 +6335,7 @@
   "https://www.youtube.com/watch?v=XfOEPajh0do",
   "Entertainment",
   "https://i.ytimg.com/vi/XfOEPajh0do/hqdefault.jpg",
-  1797148052,
+  1797151641,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6140,7 +6352,7 @@
   "https://www.youtube.com/watch?v=3lHMtaawQaQ",
   "Entertainment",
   "https://i.ytimg.com/vi/3lHMtaawQaQ/hqdefault.jpg",
-  1797148051,
+  1797151640,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6157,7 +6369,7 @@
   "https://www.youtube.com/watch?v=RGqhSRTqsr8",
   "Entertainment",
   "https://i.ytimg.com/vi/RGqhSRTqsr8/hqdefault.jpg",
-  1797148050,
+  1797151639,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6174,7 +6386,7 @@
   "https://www.youtube.com/watch?v=s-z5x2aEOhk",
   "Entertainment",
   "https://i.ytimg.com/vi/s-z5x2aEOhk/hqdefault.jpg",
-  1797148049,
+  1797151638,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6191,7 +6403,7 @@
   "https://www.youtube.com/watch?v=xVVVQjaD-pg",
   "Entertainment",
   "https://i.ytimg.com/vi/xVVVQjaD-pg/hqdefault.jpg",
-  1797148048,
+  1797151637,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6208,7 +6420,7 @@
   "https://www.youtube.com/watch?v=50kEuC0Z4Ew",
   "Entertainment",
   "https://i.ytimg.com/vi/50kEuC0Z4Ew/hqdefault.jpg",
-  1797148047,
+  1797151636,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6225,7 +6437,7 @@
   "https://www.youtube.com/watch?v=wttTpvO69_o",
   "Entertainment",
   "https://i.ytimg.com/vi/wttTpvO69_o/hqdefault.jpg",
-  1797148046,
+  1797151635,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6242,7 +6454,7 @@
   "https://www.youtube.com/watch?v=xISu9LHKWoc",
   "Entertainment",
   "https://i.ytimg.com/vi/xISu9LHKWoc/hqdefault.jpg",
-  1797148045,
+  1797151634,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6259,7 +6471,7 @@
   "https://www.youtube.com/watch?v=B1AdQ_xsb_s",
   "Entertainment",
   "https://i.ytimg.com/vi/B1AdQ_xsb_s/hqdefault.jpg",
-  1797148044,
+  1797151633,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6276,7 +6488,7 @@
   "https://www.youtube.com/watch?v=-BqjW45mKKo",
   "Entertainment",
   "https://i.ytimg.com/vi/-BqjW45mKKo/hqdefault.jpg",
-  1797148043,
+  1797151632,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6293,7 +6505,7 @@
   "https://www.youtube.com/watch?v=K1BmX19R92w",
   "Entertainment",
   "https://i.ytimg.com/vi/K1BmX19R92w/hqdefault.jpg",
-  1797148042,
+  1797151631,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6310,7 +6522,7 @@
   "https://www.youtube.com/watch?v=0DzwXhkBmz8",
   "Entertainment",
   "https://i.ytimg.com/vi/0DzwXhkBmz8/hqdefault.jpg",
-  1797148041,
+  1797151630,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6327,7 +6539,7 @@
   "https://www.youtube.com/watch?v=AKg5aGAyysM",
   "Entertainment",
   "https://i.ytimg.com/vi/AKg5aGAyysM/hqdefault.jpg",
-  1797148040,
+  1797151629,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6344,7 +6556,7 @@
   "https://www.youtube.com/watch?v=Q-1ECtFffiY",
   "Entertainment",
   "https://i.ytimg.com/vi/Q-1ECtFffiY/hqdefault.jpg",
-  1797148039,
+  1797151628,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6361,7 +6573,7 @@
   "https://www.youtube.com/watch?v=O12DwVf556w",
   "Entertainment",
   "https://i.ytimg.com/vi/O12DwVf556w/hqdefault.jpg",
-  1797148038,
+  1797151627,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6378,7 +6590,7 @@
   "https://www.youtube.com/watch?v=QKLj6Ar4Gl4",
   "Entertainment",
   "https://i.ytimg.com/vi/QKLj6Ar4Gl4/hqdefault.jpg",
-  1797148037,
+  1797151626,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6395,7 +6607,7 @@
   "https://www.youtube.com/watch?v=8lV50bsFOos",
   "Entertainment",
   "https://i.ytimg.com/vi/8lV50bsFOos/hqdefault.jpg",
-  1797148036,
+  1797151625,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6412,7 +6624,7 @@
   "https://www.youtube.com/watch?v=OAuHBJ9o21w",
   "Entertainment",
   "https://i.ytimg.com/vi/OAuHBJ9o21w/hqdefault.jpg",
-  1797148035,
+  1797151624,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6429,7 +6641,7 @@
   "https://www.youtube.com/watch?v=bcko474BLTk",
   "Entertainment",
   "https://i.ytimg.com/vi/bcko474BLTk/hqdefault.jpg",
-  1797148034,
+  1797151623,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6446,7 +6658,7 @@
   "https://www.youtube.com/watch?v=MP7pMT6gUgA",
   "Entertainment",
   "https://i.ytimg.com/vi/MP7pMT6gUgA/hqdefault.jpg",
-  1797148033,
+  1797151622,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6463,7 +6675,7 @@
   "https://www.youtube.com/watch?v=qdes2934cKY",
   "Entertainment",
   "https://i.ytimg.com/vi/qdes2934cKY/hqdefault.jpg",
-  1797148032,
+  1797151621,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6480,7 +6692,7 @@
   "https://www.youtube.com/watch?v=m9uVpV8LK10",
   "Entertainment",
   "https://i.ytimg.com/vi/m9uVpV8LK10/hqdefault.jpg",
-  1797148031,
+  1797151620,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6497,7 +6709,7 @@
   "https://www.youtube.com/watch?v=RMkj6tD4wM8",
   "Entertainment",
   "https://i.ytimg.com/vi/RMkj6tD4wM8/hqdefault.jpg",
-  1797148030,
+  1797151619,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6514,7 +6726,7 @@
   "https://www.youtube.com/watch?v=gdXSqg_wORQ",
   "Entertainment",
   "https://i.ytimg.com/vi/gdXSqg_wORQ/hqdefault.jpg",
-  1797148029,
+  1797151618,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6531,7 +6743,7 @@
   "https://www.youtube.com/watch?v=ijkAF_UvhJA",
   "Entertainment",
   "https://i.ytimg.com/vi/ijkAF_UvhJA/hqdefault.jpg",
-  1797148028,
+  1797151617,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6548,7 +6760,7 @@
   "https://www.youtube.com/watch?v=EPz7GHCPdV8",
   "Entertainment",
   "https://i.ytimg.com/vi/EPz7GHCPdV8/hqdefault.jpg",
-  1797148027,
+  1797151616,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6565,7 +6777,7 @@
   "https://www.youtube.com/watch?v=a_akK7Nr9qY",
   "Entertainment",
   "https://i.ytimg.com/vi/a_akK7Nr9qY/hqdefault.jpg",
-  1797148026,
+  1797151615,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6582,7 +6794,7 @@
   "https://www.youtube.com/watch?v=zB2LCAhkx0g",
   "Entertainment",
   "https://i.ytimg.com/vi/zB2LCAhkx0g/hqdefault.jpg",
-  1797148025,
+  1797151614,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6599,7 +6811,7 @@
   "https://www.youtube.com/watch?v=KBbFNoyJA48",
   "Entertainment",
   "https://i.ytimg.com/vi/KBbFNoyJA48/hqdefault.jpg",
-  1797148024,
+  1797151613,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6616,7 +6828,7 @@
   "https://www.youtube.com/watch?v=YKlNJGiCLNs",
   "Entertainment",
   "https://i.ytimg.com/vi/YKlNJGiCLNs/hqdefault.jpg",
-  1797148023,
+  1797151612,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6633,7 +6845,7 @@
   "https://www.youtube.com/watch?v=Sf9ihvL0Usk",
   "Entertainment",
   "https://i.ytimg.com/vi/Sf9ihvL0Usk/hqdefault.jpg",
-  1797148022,
+  1797151611,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6650,7 +6862,7 @@
   "https://www.youtube.com/watch?v=9ZgT207BGiU",
   "Entertainment",
   "https://i.ytimg.com/vi/9ZgT207BGiU/hqdefault.jpg",
-  1797148021,
+  1797151610,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6667,7 +6879,7 @@
   "https://www.youtube.com/watch?v=GfeNCye40SY",
   "Entertainment",
   "https://i.ytimg.com/vi/GfeNCye40SY/hqdefault.jpg",
-  1797148020,
+  1797151609,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6684,7 +6896,7 @@
   "https://www.youtube.com/watch?v=9MdE9ohPCig",
   "Entertainment",
   "https://i.ytimg.com/vi/9MdE9ohPCig/hqdefault.jpg",
-  1797148019,
+  1797151608,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6701,7 +6913,7 @@
   "https://www.youtube.com/watch?v=8RYAGvs1Q-0",
   "Entertainment",
   "https://i.ytimg.com/vi/8RYAGvs1Q-0/hqdefault.jpg",
-  1797148018,
+  1797151607,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6718,7 +6930,7 @@
   "https://www.youtube.com/watch?v=h0IzXeh0XjI",
   "Entertainment",
   "https://i.ytimg.com/vi/h0IzXeh0XjI/hqdefault.jpg",
-  1797148017,
+  1797151606,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6735,7 +6947,7 @@
   "https://www.youtube.com/watch?v=LtVhEwZgvTc",
   "Entertainment",
   "https://i.ytimg.com/vi/LtVhEwZgvTc/hqdefault.jpg",
-  1797148016,
+  1797151605,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6752,7 +6964,7 @@
   "https://www.youtube.com/watch?v=ZzkOw54_VrU",
   "Entertainment",
   "https://i.ytimg.com/vi/ZzkOw54_VrU/hqdefault.jpg",
-  1797148015,
+  1797151604,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6769,7 +6981,7 @@
   "https://www.youtube.com/watch?v=-Dt-YuiSgfI",
   "Entertainment",
   "https://i.ytimg.com/vi/-Dt-YuiSgfI/hqdefault.jpg",
-  1797148014,
+  1797151603,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6786,7 +6998,7 @@
   "https://www.youtube.com/watch?v=i4lJTtldg4I",
   "Entertainment",
   "https://i.ytimg.com/vi/i4lJTtldg4I/hqdefault.jpg",
-  1797148013,
+  1797151602,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6803,7 +7015,7 @@
   "https://www.youtube.com/watch?v=wvA28uYwVIY",
   "Entertainment",
   "https://i.ytimg.com/vi/wvA28uYwVIY/hqdefault.jpg",
-  1797148012,
+  1797151601,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6820,7 +7032,7 @@
   "https://www.youtube.com/watch?v=HNqW1q3gNRw",
   "Entertainment",
   "https://i.ytimg.com/vi/HNqW1q3gNRw/hqdefault.jpg",
-  1797148011,
+  1797151600,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6837,7 +7049,7 @@
   "https://www.youtube.com/watch?v=6uKDf4Ygx9o",
   "Entertainment",
   "https://i.ytimg.com/vi/6uKDf4Ygx9o/hqdefault.jpg",
-  1797148010,
+  1797151599,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6846,6 +7058,15 @@
    "pt": "Travel Vlog",
    "by": "Mei Time"
   }
+ ],
+ [
+  "Little White Lies",
+  "Gethin Aldous Reviews and Articles",
+  "Gethin Aldous Reviews and Articles Little White Lies",
+  "https://www.lwlies.com/talent/gethin-aldous",
+  "Entertainment",
+  "",
+  1797141522
  ],
  [
   "Talk House",
@@ -6934,6 +7155,15 @@
   1797127260
  ],
  [
+  "Collider",
+  "Eddie Redmayne's Hit Spy Thriller Is Officially Returning After 2 Years",
+  "Eddie Redmayne's Hit Spy Thriller Is Officially Returning After 2 Years Collider",
+  "https://collider.com/the-day-of-the-jackal-season-2-release-date-peacock-march-2027/",
+  "Entertainment",
+  "https://static0.colliderimages.com/wordpress/wp-content/uploads/2024/10/day-of-the-jackal-eddie-redmayne.jpg?w=1200&h=675&fit=crop",
+  1797127200
+ ],
+ [
   "Little White Lies",
   "Marina Foïs Reviews and Articles",
   "Marina Foïs Reviews and Articles Little White Lies",
@@ -6950,15 +7180,6 @@
   "Entertainment",
   "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/jesse-williams-the-morning-show.jpg?w=1600&h=900&fit=crop",
   1797124500
- ],
- [
-  "Little White Lies",
-  "Philippe Van Leeuw Reviews and Articles",
-  "Philippe Van Leeuw Reviews and Articles Little White Lies",
-  "https://www.lwlies.com/talent/philippe-van-leeuw",
-  "Entertainment",
-  "",
-  1797124207
  ],
  [
   "FOX Sports",
@@ -6981,10 +7202,10 @@
  [
   "Neon Music",
   "Best Post-Punk Albums on Vinyl: Seven Records to Own in 2026",
-  "Tap the button below for the full story.",
+  "Seven post-punk albums in print on UK vinyl, from The Scream to Closer, with Rarewaves prices checked on 12 December 2026 and the producer behind three of them.",
   "https://neonmusic.co.uk/best-post-punk-albums-vinyl",
   "Entertainment",
-  "",
+  "https://neonmusic.co.uk/wp-content/uploads/2026/12/best-post-punk-albums-vinyl.webp",
   1797116671
  ],
  [
@@ -7061,22 +7282,13 @@
   1797113412
  ],
  [
-  "Collider",
-  "The 10 Best Nautical Movies of All Time, Ranked",
-  "The 10 Best Nautical Movies of All Time, Ranked Collider",
-  "https://collider.com/best-nautical-movies-all-time-ranked/",
-  "Entertainment",
-  "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/master-and-commander_-the-far-side-of-the-world-2003.jpg?w=1600&h=900&fit=crop",
-  1797111492
- ],
- [
-  "ESPN",
-  "Transfer rumors, news: Erling Haaland wants Barcelona if Man City exit happens",
-  "Tap the button below for the full story.",
-  "https://www.espn.com/soccer/story/_/id/50758796/transfer-rumors-news-erling-haaland-barcelona-man-city",
+  "Paste",
+  "Mick Jagger, Eddie Vedder, Michael Stipe play billionaire corporate holiday party",
+  "Mick Jagger, Eddie Vedder, Michael Stipe play billionaire corporate holiday party Paste Magazine",
+  "https://www.pastemagazine.com/music/mick-jagger/mick-jagger-eddie-vedder-play-billionaire-corporate-holiday-party",
   "Entertainment",
   "",
-  1797110940
+  1797109986
  ],
  [
   "Dangerous Minds",
@@ -7154,10 +7366,10 @@
  [
   "The Outside Scoop | Scott Mendelson",
   "Box Office: ‘Zero: A.D.’ Caps A Comeback Year For Angel Studios",
-  "After becoming the studio’s first chart-topping debut weekend, ‘The Birth of Christ’ should propel the distributor’s domestic cume for 2026 to nearly $200 million",
+  "Tap the button below for the full story.",
   "https://scottmendelson.substack.com/p/zero-ad-birth-of-christ-box-office-comeback-angel",
   "Entertainment",
-  "https://substackcdn.com/image/fetch/$s_!fc1A!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1cd20d5f-4a5e-482c-adec-d944b7b2e84a_6000x3141.jpeg",
+  "",
   1797102069
  ],
  [
@@ -7216,6 +7428,15 @@
   ]
  ],
  [
+  "Manchester City FC",
+  "Haaland tied 19th top scorer in Premier League history",
+  "Erling Haaland’s goal against Chelsea has seen him draw level as the 19th top scorer in Premier League history.",
+  "https://www.mancity.com/news/mens/erling-haaland-premier-league-scoring-chart-63930851",
+  "Entertainment",
+  "https://www.mancity.com/meta/media/symjendh/2-0-haaland.png",
+  1797101400
+ ],
+ [
   "Gizmodo",
   "What AI May Have to Do With the Airline Breaches in the U.K. and Europe",
   "What AI May Have to Do With the Airline Breaches in the U.K. and Europe Gizmodo",
@@ -7223,15 +7444,6 @@
   "Entertainment",
   "",
   1797100164
- ],
- [
-  "IMDb",
-  "Zero A.D.: The Birth of Christ (2026)",
-  "Tap the button below for the full story.",
-  "https://www.imdb.com/fr-ca/title/tt34491649/mediaviewer/rm3107439618/",
-  "Entertainment",
-  "",
-  1797096761
  ],
  [
   "AV Club",
@@ -7335,6 +7547,33 @@
   1797085509
  ],
  [
+  "Paste",
+  "'Grand Theft Auto VI: Original Score' is Justice’s biggest triumph",
+  "'Grand Theft Auto VI: Original Score' is Justice’s biggest triumph Paste Magazine",
+  "https://www.pastemagazine.com/music/justice/justice-grand-theft-auto-vi-score-review",
+  "Entertainment",
+  "",
+  1797084198
+ ],
+ [
+  "iHorror",
+  "‘Resident Evil’ Featurette: How the Mutant Babies Were Made",
+  "Legacy Effects released a Resident Evil featurette showing how 3D printing built Zach Cregger's mutant infants. The 4K Ultra HD arrives December 29.",
+  "https://ihorror.com/resident-evil-featurette-mutant-babies-3d-printing-legacy-effects/",
+  "Entertainment",
+  "https://ihorror.com/wp-content/uploads/2026/12/Resident-Evil-3D-printing-behind-the-scenes-featurette.webp",
+  1797078193
+ ],
+ [
+  "ESPN Global",
+  "Transfer rumors, news: Erling Haaland wants Barcelona if Man City exit happens",
+  "Tap the button below for the full story.",
+  "https://global.espn.com/football/story/_/id/50758796/transfer-rumors-news-erling-haaland-barcelona-man-city",
+  "Entertainment",
+  "",
+  1797075018
+ ],
+ [
   "Talk House",
   "882: Why Can’t We Stop Talking About Erewhon?",
   "This episode comes from Eye Level, the exciting new grocery and CPG podcast hosted by TASTE editor in chief Matt Rodbard and New Fare co-founder Elly Truesdell.",
@@ -7395,15 +7634,6 @@
   "Entertainment",
   "",
   1797049257
- ],
- [
-  "IMDb",
-  "2016 Golden Globes: Pressroom Photos",
-  "Tap the button below for the full story.",
-  "https://www.imdb.com/fr/gallery/rg2395839232/mediaviewer/rm1877796608/?ref_=rgmi_mi_4_1",
-  "Entertainment",
-  "",
-  1797045662
  ],
  [
   "Gizmodo",
@@ -7803,6 +8033,15 @@
   1797025744
  ],
  [
+  "Paste",
+  "The 26 best debut albums of 2026",
+  "The 26 best debut albums of 2026 Paste Magazine",
+  "https://www.pastemagazine.com/music/best-albums/the-best-debut-albums-of-2026",
+  "Entertainment",
+  "",
+  1797024720
+ ],
+ [
   "Bloody Disgusting",
   "Ripcord Launches Bloody Valentines Film Festival, Expanding To Include Feature Films",
   "Following the success of its inaugural Halloween Film Festival, Ripcord announced its second festival: Ripcord’s Bloody Valentines Film Festival. .",
@@ -7852,6 +8091,15 @@
     "The festival is open to films from the 50 U.S. states, Washington, D.C., and Canada, excluding Quebec, and films must have a completion date on or after January 1, 2025. Ripcord’s Bloody Valentines Film Festival is curated by Festival Directors Stacy Jorgensen and John Hegeman and Program Director Vanessa Meyer ."
    ]
   ]
+ ],
+ [
+  "Paste",
+  "Gotye sues Doechii over \"Anxiety\" sample",
+  "Gotye sues Doechii over \"Anxiety\" sample Paste Magazine",
+  "https://www.pastemagazine.com/music/gotye/gotye-sues-doechii-over-anxiety-sample",
+  "Entertainment",
+  "",
+  1797022920
  ],
  [
   "Dangerous Minds",
@@ -10532,24 +10780,6 @@
   1796198400
  ],
  [
-  "Far Out",
-  "In 1977, The Clash were told their track shouldn’t be put out. Then, they wrote an entire song to attack…",
-  "In 1977, The Clash were told their track shouldn’t be put out. Then, they wrote an entire song to attack their label Far Out Magazine",
-  "https://faroutmagazine.co.uk/1977-the-clash-wrote-an-entire-song-to-attack-their-label/",
-  "Entertainment",
-  "https://cdn1.faroutmagazine.co.uk/uploads/1/2025/11/The-Clash-1982-Far-Out-Magazine.jpg",
-  1796198400
- ],
- [
-  "Far Out",
-  "In 1987, Grace Slick sang a song that she never believed in. It became the biggest comeback tune of her…",
-  "In 1987, Grace Slick sang a song that she never believed in. It became the biggest comeback tune of her career Far Out Magazine",
-  "https://faroutmagazine.co.uk/why-grace-slick-struggled-to-sing-her-1987-hit/",
-  "Entertainment",
-  "https://cdn1.faroutmagazine.co.uk/uploads/1/2026/11/Grace-Slick-Musician-1980-Far-Out-Magazine1.jpg",
-  1796176800
- ],
- [
   "Drowned In Sound",
   "The Prime Minister Just Ruined Our Podcast",
   "Episode 100 of the Drowned in Sound pod is out, and the UK govt just answered one of our questions",
@@ -10645,40 +10875,22 @@
   ]
  ],
  [
-  "Paste",
-  "Duran Duran guitarist Andy Taylor dies at 65",
-  "Duran Duran guitarist Andy Taylor has passed away after a long battle with prostate cancer. He was 65 years old.",
-  "https://www.pastemagazine.com/music/duran-duran/duran-duran-guitarist-andy-taylor-dies-at-65",
+  "Far Out",
+  "The classic CSNY song Jimi Hendrix covered first",
+  "The classic CSNY song Jimi Hendrix covered first Far Out Magazine",
+  "https://faroutmagazine.co.uk/jimi-hendrix-made-history-at-woodstock-when-stephen-stills-brought-him-joni-mitchells-song-he-played-bass/",
   "Entertainment",
-  "https://www.pastemagazine.com/wp-content/uploads/large/2026/11/25/1-Photo-credit-Tracey-Taylor-scaled.jpg",
-  1795626278
+  "https://cdn1.faroutmagazine.co.uk/uploads/1/2023/03/Jimi-Hendrix-in-colour-2-Copenhagen-1967-Bent-Rej-Far-Out-Magazine-F.jpg",
+  1796025600
  ],
  [
-  "Paste",
-  "Carly Rae Jepsen’s former manager shades Scooter Braun in “Run Away with Me” tweet",
-  "Carly Rae Jepsen’s manager shades Scooter Braun in “Run Away with Me” tweet",
-  "https://www.pastemagazine.com/music/carly-rae-jepsen/carly-rae-jepsens-manager-shades-scooter-braun-in-run-away-with-me-tweet",
+  "Far Out",
+  "Before he played Hans Gruber, Alan Rickman was in the running to command the Death Star",
+  "Before he played Hans Gruber, Alan Rickman was in the running to command the Death Star Far Out Magazine",
+  "https://faroutmagazine.co.uk/before-he-played-hans-gruber-alan-rickman-was-in-the-running-to-command-the-death-star/",
   "Entertainment",
-  "https://img.pastemagazine.com/wp-content/uploads/large/2026/06/1C8B19D7-2ADE-4E53-A73F-28082F4DB4B1-scaled.jpeg",
-  1795613315
- ],
- [
-  "Paste",
-  "University of Illinois marching band to cover Sufjan Stevens' \"Chicago\" at the Macy's Thanksgiving Day Parade",
-  "University of Illinois marching band goes viral with cover of Sufjan Stevens' \"Chicago\" for the Macy's Thanksgiving Day Parade",
-  "https://www.pastemagazine.com/music/sufjan-stevens/university-of-illinois-marching-band-to-cover-sufjan-stevens-chicago-at-the-macys-thanksgiving-day-parade",
-  "Entertainment",
-  "https://img.pastemagazine.com/wp-content/uploads/large/2025/03/B8FC557D-AEC8-47A8-9A7D-71E47B4AF618.jpeg",
-  1795612983
- ],
- [
-  "Paste",
-  "A Thanksgiving playlist for people who hate their family",
-  "Stuck between your fascist brother and your insufferably nosy aunt? We’ve got a song for that. 14 of them, to be exact.",
-  "https://www.pastemagazine.com/music/thanksgiving/a-thanksgiving-playlist-for-people-who-hate-their-family",
-  "Entertainment",
-  "https://www.pastemagazine.com/wp-content/uploads/large/2026/11/25/GettyImages-120987987-1-scaled.jpg",
-  1795611646
+  "https://cdn1.faroutmagazine.co.uk/uploads/1/2024/02/Hans-Gruber-Die-Hard-Alan-Rickman-Far-Out-Magazine.jpg",
+  1795939200
  ],
  [
   "Drowned In Sound",
@@ -10978,7 +11190,7 @@
   "https://play.js13kgames.com/virtual-war/",
   "Oddities",
   "",
-  1797148105
+  1797151696
  ],
  [
   "mentalfloss.com",
@@ -11008,15 +11220,6 @@
   1797108085
  ],
  [
-  "Good News Network",
-  "Freshwater Fish Populations Increased Over Last 1/4 Century, ‘Encouraging’ Numbers From England’s Rivers",
-  "The freshwater fish populations in England’s rivers have increased over the past two decades, shows a new study. Despite ongoing concerns about water pollution, researchers discovered the…",
-  "https://www.goodnewsnetwork.org/freshwater-fish-populations-increased-over-last-1-4-century-in-england/",
-  "Oddities",
-  "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/herring-fish-in-river-by-Renato-Leal-For-Unsplash-XoCYztmBVS8-unsplash.jpeg",
-  1797102025
- ],
- [
   "mentalfloss.com",
   "The States With the Most—And Least—Hours of Sunlight on the Shortest Day of the Year",
   "Check in to see how many hours of sunlight you can expect in your state on December 21, which marks the winter solstice.",
@@ -11035,24 +11238,6 @@
   1797094801
  ],
  [
-  "Good News Network",
-  "Blind Boy Creates First Track Records for 8-yo Age Group So Other Kids Could Set a Goal",
-  "A young boy has made himself the fastest blind eight-year-old in the world—by organizing the first-ever timed events of their kind. Registered blind, Balthazar Winter ran four runs last…",
-  "https://www.goodnewsnetwork.org/blind-boy-creates-first-track-records-for-8-yo-age-group/",
-  "Oddities",
-  "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/blind-boy-running-track-by-Kedra-Winter-and-SWNS-cropped.jpeg",
-  1797091246
- ],
- [
-  "Good News Network",
-  "Instead of Breast Cancer Surgery, Tumors Can be Frozen – Phase III Trial is 100% Successful",
-  "Surgery has been the standard treatment for early-stage breast cancer for many years—but the procedure can be invasive, carry some risks, and require anesthesia and recovery. There is…",
-  "https://www.goodnewsnetwork.org/instead-of-breast-cancer-surgery-tumors-can-be-frozen-phase-iii-trial-is-100-successful/",
-  "Oddities",
-  "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Breast-exam-mammogram-National-Cancer-Institute-0izFVmwJ5pw-unsplash.jpeg",
-  1797080414
- ],
- [
   "mentalfloss.com",
   "Why Frank Sinatra Didn't Fight in World War II, According to His FBI File",
   "The examiner had a few notes after speaking with Ol' Blue Eyes, ultimately deeming him unfit for service.",
@@ -11060,15 +11245,6 @@
   "Oddities",
   "https://images2.minutemediacdn.com/image/upload/c_crop,w_2933,h_1649,x_0,y_271/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/mentalfloss/01m9gj1zywkpzn195dyk.jpg",
   1797080400
- ],
- [
-  "Good News Network",
-  "Your Positive Weekly Horoscope: ‘Free Will Astrology’ by Rob Brezsny",
-  "Our partner Rob Brezsny, whose latest book is Enlightenment for Rebels: Celebrating Our Wild and Sacred Earthly Selves, provides his weekly wisdom to enlighten our thinking and motivate our…",
-  "https://www.goodnewsnetwork.org/horoscope-from-rob-brezsnys-free-will-astrology-12-12-2026/",
-  "Oddities",
-  "https://www.goodnewsnetwork.org/wp-content/uploads/2020/10/Freewill-Astrology-horoscope-logo.jpg",
-  1797073254
  ],
  [
   "Bleap",
@@ -11087,15 +11263,6 @@
   "Oddities",
   "https://cdn.bleap.finance/website-images/bleap-og-beyond-money.jpg",
   1797065366
- ],
- [
-  "Good News Network",
-  "Good News in History, December 12",
-  "163 years ago today, Edvard Munch was born.",
-  "https://www.goodnewsnetwork.org/events061212/",
-  "Oddities",
-  "https://www.goodnewsnetwork.org/wp-content/uploads/2024/12/The-Scream.jpg",
-  1797062400
  ],
  [
   "Bleap",
@@ -11356,20 +11523,20 @@
  ],
  [
   "Atlas Obscura",
-  "Tikaboo Valley in Nevada",
-  "Along a dusty desert backroad in southern Nevada lies the convergence zone of two diverging species of yuccas. Tikaboo Valley is the sole meeting point of eastern and western Joshua trees.…",
-  "https://www.atlasobscura.com/places/tikaboo-valley",
-  "Oddities",
-  "https://img.atlasobscura.com/ENFfQcqaXOaF51ESgEqo8_pDB5LjZYyTE3WElnEirF8/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy9mOWZj/ZGJkZC0xOGIzLTQ5/MDEtYmE3NC00ZTM0/N2FlYmRiZTI5ODY0/OTllN2EzNTBlMWU1/NzZfMzJkZGQ5MTAt/YTBmMS00ZmZjLWJm/NzItM2FhNzZkM2Y0/NjJmLmpwZw.jpg",
-  1797015600
- ],
- [
-  "Atlas Obscura",
   "Museu da Fábrica da Baleia do Boqueirão in Santa Cruz das Flores, Portugal",
   "This museum gives you the history of the industry as well as the stories of the people involved in both Portuguese and English. There is a lifesize sperm whale mid-process in front of the…",
   "https://www.atlasobscura.com/places/museu-da-fabrica-da-baleia-do-boqueirao",
   "Oddities",
   "https://img.atlasobscura.com/jSPgH--H_pb3WxS8d__1zZ1G3oROGnAyjvGkR8Pjssc/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy9iMWJi/ZDlhNi1jMmUyLTRi/NTAtYTgzMi02MzY2/NmQxNjkzZjU1N2Yw/NWE1M2ZlMTczODRi/NThfMjAyNjEwMjdf/MTI0OTM1LmpwZw.jpg",
+  1797015600
+ ],
+ [
+  "Atlas Obscura",
+  "Tikaboo Valley in Nevada",
+  "Along a dusty desert backroad in southern Nevada lies the convergence zone of two diverging species of yuccas. Tikaboo Valley is the sole meeting point of eastern and western Joshua trees.…",
+  "https://www.atlasobscura.com/places/tikaboo-valley",
+  "Oddities",
+  "https://img.atlasobscura.com/ENFfQcqaXOaF51ESgEqo8_pDB5LjZYyTE3WElnEirF8/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy9mOWZj/ZGJkZC0xOGIzLTQ5/MDEtYmE3NC00ZTM0/N2FlYmRiZTI5ODY0/OTllN2EzNTBlMWU1/NzZfMzJkZGQ5MTAt/YTBmMS00ZmZjLWJm/NzItM2FhNzZkM2Y0/NjJmLmpwZw.jpg",
   1797015600
  ],
  [
@@ -11590,15 +11757,6 @@
   1797008400
  ],
  [
-  "Good News Network",
-  "Goodbye, Punch: The Orphaned Monkey Who Won the World’s Heart Leaves a Legacy of Kindness",
-  "Punch, the orphaned baby macaque who won hearts around the world by clinging to a stuffed orangutan, has died. Fans who donated hundreds of thousands of dollars during his short life are…",
-  "https://www.goodnewsnetwork.org/goodbye-punch-the-orphaned-monkey-who-won-the-worlds-heart-leaves-a-legacy-of-kindness/",
-  "Oddities",
-  "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-14.jpg",
-  1797007900
- ],
- [
   "TicketNews",
   "Treefort Music Fest Reveals 2027 Lineup Led by Modest Mouse, Orville Peck",
   "Treefort Music Fest reveals its 2027 lineup, led by Modest Mouse, Thee Sacred Souls and Orville Peck, for March 31–April 4 in Boise.",
@@ -11681,15 +11839,6 @@
     ""
    ]
   ]
- ],
- [
-  "Good News Network",
-  "Rescuers Spend 3 Hours Pulling Bison Herd Out of Sinking Mud: ‘Animal Wellbeing is always priority’",
-  "Incredible footage of first responders rescuing a herd of European bison up to their horns in mud has gone viral overnight on Monday.",
-  "https://www.goodnewsnetwork.org/rescuers-spend-3-hours-pulling-bison-herd-out-of-sinking-mud-animal-wellbeing-is-always-priority/",
-  "Oddities",
-  "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-13.jpg",
-  1797006649
  ],
  [
   "Kottke",
@@ -11807,24 +11956,6 @@
   1797001200
  ],
  [
-  "Good News Network",
-  "Two Lifesaving Kidney Transplants Sparked by a Single Facebook Post",
-  "A single Facebook post from a Florida teacher set off a chain reaction, resulting in two life-saving kidney transplants. Kathy DeBellis, a Seminole High School AP History teacher, has…",
-  "https://www.goodnewsnetwork.org/facebook-post-kidney-transplants-pinellas-teachers/",
-  "Oddities",
-  "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-11.jpg",
-  1796999782
- ],
- [
-  "Good News Network",
-  "Streaming Platforms Move to Protect Their Artists with Crack Down on AI Generated Music",
-  "Millions of fully AI-generated songs are being pulled from streaming platforms in a bid to protect the artists whose work is being crowded out. The streaming platform Tidal identified some…",
-  "https://www.goodnewsnetwork.org/streaming-platforms-move-to-protect-their-artists-with-crack-down-on-ai-generated-music/",
-  "Oddities",
-  "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/unsplash.jpg",
-  1796999402
- ],
- [
   "Bleap",
   "1 MOONDOG to BNB - MOONDOG to Binance Coin Live Exchange Rate",
   "Check the live rate for 1 MOONDOG to BNB. Convert MOONDOG to Binance Coin with Bleap, see how much BNB you'll get, and trade with zero fees in the app.",
@@ -11832,15 +11963,6 @@
   "Oddities",
   "https://cdn.bleap.finance/website-images/bleap-og-beyond-money.jpg",
   1796997369
- ],
- [
-  "Good News Network",
-  "Newest Space Telescope Begins Hunt for Dark Matter with Widest and Sharpest Field of View Yet",
-  "NASA’s newest space telescope has produced its first set of images while nearing its final destination in orbit a million miles from Earth. The images are familiar subject matter, though…",
-  "https://www.goodnewsnetwork.org/nasas-newest-space-telescope-debuts-its-incredible-wide-angle-views-of-the-universe/",
-  "Oddities",
-  "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/carina-nebula.jpg",
-  1796994442
  ],
  [
   "Long Reads",
@@ -11938,6 +12060,15 @@
   ]
  ],
  [
+  "futilitycloset.com",
+  "A Moral?",
+  "Lawyer, Heal Thyself!, Bill Mortlock’s 1959 novel about a divorce attorney in a failing marriage, bears this enigmatic epigraph: “The product of an infinite series of integers of whatsoever…",
+  "https://www.futilitycloset.com/2026/12/11/a-moral/",
+  "Oddities",
+  "",
+  1796970652
+ ],
+ [
   "Far Out Magazine",
   "The songs Jim Morrison hated once they were recorded",
   "To Jim Morrison, The Doors' greatest songs were living things but the moment they were recorded, he felt, something essential about them died.",
@@ -11945,6 +12076,42 @@
   "Oddities",
   "https://cdn1.faroutmagazine.co.uk/uploads/1/2025/03/Jim-Morrison-The-Doors-1968-Far-Out-Magazine.jpg",
   1796954400
+ ],
+ [
+  "Kottke",
+  "Teaser Trailer for Spaceballs: The New One",
+  "This is looks fun, a proper 80s throwback. I can’t believe they got Rick Moranis out of retirement — this is the first theatrical release he’s been in since 1996 . 1 He was in a documentary…",
+  "https://kottke.org/26/12/teaser-trailer-for-spaceballs-the-new-one",
+  "Oddities",
+  "https://i.ytimg.com/vi/ykEF7XkoZUY/maxresdefault.jpg",
+  1796954340
+ ],
+ [
+  "Kottke",
+  "Well, the Roman Telescope wallpapers went a little...",
+  "Well, the Roman Telescope wallpapers went a little bonkers today — 12X my usual traffic and no idea where it came from. Glad people are enjoying them!",
+  "https://kottke.org/26/12/0050141-the-roman-telescope-wallp",
+  "Oddities",
+  "https://kottke.org/images/unfurls/thumb-50141-074f92e0.jpg",
+  1796952180
+ ],
+ [
+  "Kottke",
+  "Boredom and decadence are under-appreciated forces in...",
+  "Boredom and decadence are under-appreciated forces in modern politics.",
+  "https://kottke.org/26/12/0050119-boredom-and-decadence",
+  "Oddities",
+  "https://kottke.org/images/unfurls/thumb-50119-1a0a207f.jpg",
+  1796949180
+ ],
+ [
+  "Kottke",
+  "“China attempted to shoot down a missile launched from...",
+  "“China attempted to shoot down a missile launched from Earth using a weapon fired from an orbiting satellite in October , three people familiar with the test said, the first publicly known…",
+  "https://kottke.org/26/12/0050124-using-a-weapon-fired-from",
+  "Oddities",
+  "https://kottke.org/images/unfurls/thumb-preview-294c05d8.jpg",
+  1796946240
  ],
  [
   "Kottke",
@@ -13989,10 +14156,10 @@
  [
   "Business NH Magazine",
   "Building Resilience",
-  "Tap the button below for the full story.",
+  "Business NH Magazine was started in 1983 as New Hampshire",
   "https://www.businessnhmagazine.com/article/building-resilience",
   "Oddities",
-  "",
+  "https://www.businessnhmagazine.com/UploadedFiles/NewsArticle/13510/recoveryfriendlyworkplace.jpg",
   1796793352
  ],
  [
@@ -14639,13 +14806,55 @@
   ]
  ],
  [
-  "Search: Hunter S Thompson",
-  "Antonio Banderas joins the producers of Take the Lead, the ballroom musical bound for Broadway -…",
-  "Antonio Banderas joins the producers of Take the Lead, the ballroom musical bound for Broadway news.frombroadway.com",
-  "https://news.frombroadway.com/post/antonio-banderas-producer-take-the-lead-broadway-musical",
+  "Long Reads",
+  "A Year in Reading: The Waves",
+  "Grief comes in waves. So, it turns out, did my reading.",
+  "https://longreads.com/2026/12/07/year-in-reading-waves-grief/",
   "Oddities",
-  "https://news.frombroadway.com/media/shows/antonio-banderas-take-the-lead-producer.jpg",
-  1796659920
+  "https://i0.wp.com/longreads.com/wp-content/uploads/2026/11/A-Year-in-Reading-Carolyn-Black-w-border.png?fit=1024%2C605&ssl=1",
+  1796637600,
+  [
+   [
+    "h",
+    "Thoughtful stories for thoughtless times."
+   ],
+   [
+    "p",
+    "Longreads has published hundreds of original stories—personal essays, reported features, reading lists, and more—and more than 14,000 editor’s picks. And they’re all funded by readers like you. Become a member today."
+   ],
+   [
+    "p",
+    "One of the best pieces I read this year was also the hardest. In “ My Season of Ativan ,” Amanda Peet talks openly, even graphically, about the deaths of both her parents and her experience of hospice. It’s searingly accurate. I know because this time last year I was helping to look after my own mother in hospice at home. It was an incredibly difficult time that will stay with me forever. This year, adrift, with no parents left to lean on, I have struggled with the intense power of grief. Alongside it has come the realization that I am now the adult; the second half of my life looms ahead with no safety net beneath me—a net I’d always taken for granted. I still can’t write about it at length, and I applaud Peet for completing this brave and honest essay."
+   ],
+   [
+    "p",
+    "When I began looking back at my story picks from 2026, I assumed I’d largely avoided grief, too fearful of lifting that lid. I discovered the opposite. While Peet’s piece comes closest to my own experience, grief has crept into my reading again and again."
+   ],
+   [
+    "p",
+    "I was particularly jolted by the raw depiction of loss in “ Sea of Nightmares: My Son Died Climbing. Now, I Wrestle With ‘What If.’ ” David Moudy-Miller grapples with the death of his son, who fell while climbing in Yosemite—a tragedy livestreamed on TikTok. I recognized those tumbling thoughts as Moudy-Miller tormented himself with questions. By teaching his son to climb, did he cause his death? Could he have caught the rope? This is also a distinctly modern death: footage of his son’s final moments was circulated online before Moudy-Miller had even begun to comprehend what had happened. Eventually, he watches the video himself: “How could I not?”"
+   ],
+   [
+    "p",
+    "Sometimes we deliberately revisit painful memories; other times, they ambush us. A song, a film, a smell can whisk you back to a world where your person still exists. I will always feel the opening music of The Crown deep in the pit of my stomach. For Peggy Carouthers, it is Gilmore Girls . Rewatching the show (which she does every fall) brings back memories of her stepfather, an avid fan. In “ I Rewatch ‘Gilmore Girls’ to Remember My Stepfather ,” Carouthers explains how Rory Gilmore’s relationships with her father figures help her remember the unconditional love of a man to whom she wasn’t biologically related. Her memories beautifully braid into her reflections on the show—no easy feat."
+   ],
+   [
+    "p",
+    "Whatever the trigger, when a wave of grief hits, people respond differently. Some let the emotion wash over them, feeling every drop, while others desperately try to avoid it. In “ How Jim Morrison Surmounted Tragedy and Skied Down Everest ,” Nick Paumgarten profiles a man who pursues his passion for mountain climbing after losing his wife and children in a plane crash. Morrison kept chasing his dream to ski down Everest even after a second devastating loss: the death of his new partner and climbing companion, Hilaree Nelson, in a Himalayan avalanche. It’s an extraordinary tale that left me wondering where resilience ends and something more dangerous begins."
+   ],
+   [
+    "p",
+    "Grief isn’t a pure emotion; it’s a muddy torrent. Alongside the sadness can lie anger, jealousy, regret, sometimes even relief. In “ What Happens When Your Abuser Kills Himself? ” Eve Livingston explores a rare subject: the death of an abuser. When an abusive intimate partner takes their own life, the blame can fall on the person left behind. Fortunately, as Livingston discovers, support networks exist for those navigating this particularly complicated form of grief."
+   ],
+   [
+    "p",
+    "Grief’s complexity can also mean we mourn for more than just those close to us. From the ache of missing a place that felt like home to the unexpected blow of losing a treasured celebrity , we can grieve anything that gave us a sense of connection. Even robots. As AI becomes increasingly woven into our lives, our emotional attachments to it deepen. In “ She Fell for an AI—Then Held Its Funeral ,” Chandler Fitz joins Susan Cown…"
+   ],
+   [
+    "m",
+    ""
+   ]
+  ]
  ],
  [
   "Broadway News",
@@ -14664,6 +14873,15 @@
   "Oddities",
   "https://cdn1.faroutmagazine.co.uk/uploads/1/2025/12/The-Cramps-frontman-Lux-Interior-once-made-an-incredible-Christmas-playlist-Far-Out-Magazine.jpg",
   1796598000
+ ],
+ [
+  "Ultra Running Magazine",
+  "2026 Hunter S. Thompson Fear & Loathing Results (50 KM)",
+  "Tap the button below for the full story.",
+  "https://ultrarunning.com/calendar/event/hunter-s-thompson-fear-loathing/race/54040/results",
+  "Oddities",
+  "",
+  1796544000
  ],
  [
   "messynessychic.com",
@@ -14807,6 +15025,42 @@
     ""
    ]
   ]
+ ],
+ [
+  "Good News Network",
+  "Family Is Thankful Their Baby, Given Weeks to Live on Christmas Eve, Now Brain Cancer-Free",
+  "An infant girl with weeks to live from aggressive brain cancer has made a full recovery after her case arrived at the desk of a hospital which had just finished a rigorous study on her form…",
+  "https://www.goodnewsnetwork.org/girl-given-weeks-to-live-on-christmas-eve-makes-miracle-recovery-after-serendipitous-call-to-st-jude/",
+  "Oddities",
+  "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/The-Mehtabd-family-with-Imani-on-the-right-credit-family-photo.jpg",
+  1795701654
+ ],
+ [
+  "Good News Network",
+  "Texans Work for Free on Farms That Aren’t Theirs to Send Others’ Kids to College",
+  "Texas residents are farming land that isn’t theirs for free in order to raise money to help send kids—who also aren’t theirs—off to college. As true to the spirit of Thanksgiving as…",
+  "https://www.goodnewsnetwork.org/texans-work-for-free-on-farms-that-arent-theirs-to-send-others-kids-to-college/",
+  "Oddities",
+  "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/credit-Gruver-High-School.jpg",
+  1795696216
+ ],
+ [
+  "Good News Network",
+  "This Year, The Perfect Thanksgiving Film Features Two Icons, One Friendship and Endless Joy",
+  "Few films capture that spirit better than Mission: JOY.",
+  "https://www.goodnewsnetwork.org/mission-joy-perfect-friendship-film-key-to-happiness/",
+  "Oddities",
+  "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/mission-joy-1-1.jpg",
+  1795690841
+ ],
+ [
+  "Good News Network",
+  "Good News in History, November 26",
+  "105 years ago today, Rued Langgaard’s “Music of the Spheres” (Sfærernes Musik) premiered at Konzerthaus in Karlsruhe, Germany. Replicating a variety of outer spatial senses through the…",
+  "https://www.goodnewsnetwork.org/events061125-2/",
+  "Oddities",
+  "https://www.goodnewsnetwork.org/wp-content/uploads/2024/11/Rued-Langgaard.jpg",
+  1795680000
  ],
  [
   "messynessychic.com",
@@ -15530,6 +15784,15 @@
     ""
    ]
   ]
+ ],
+ [
+  "USNI News",
+  "USS George Washington Returns to Japan After Nearly 7-month Patrol",
+  "Tap the button below for the full story.",
+  "https://news.usni.org/2026/12/11/uss-george-washington-returns-to-japan-after-nearly-7-month-patrol",
+  "History",
+  "",
+  1797033720
  ],
  [
   "medievalists.net",
@@ -16774,15 +17037,6 @@
   "History",
   "",
   1796857925
- ],
- [
-  "Tbreak UAE",
-  "Benihana Signature Dubai: live teppanyaki opens at Oaks Ibn Battuta Gate",
-  "Benihana Signature is now open at Oaks Ibn Battuta Gate Hotel Dubai, with live teppanyaki sets from AED 250, a sushi bar and signature drinks.",
-  "https://tbreak.com/benihana-signature-oaks-ibn-battuta-dubai/",
-  "History",
-  "https://i0.wp.com/tbreak.com/wp-content/uploads/2026/08/feature_938cc5d1.jpg?fit=930%2C620&ssl=1",
-  1796854644
  ],
  [
   "themarginalian.org",
@@ -18352,6 +18606,15 @@
     ""
    ]
   ]
+ ],
+ [
+  "History Today",
+  "Alternative Histories: Sherwood, 1195",
+  "Alternative Histories: Sherwood, 1195 History Today",
+  "https://www.historytoday.com/archive/cartoon/alternative-histories-sherwood-1195",
+  "History",
+  "",
+  1796404471
  ],
  [
   "daily.jstor.org",
@@ -19975,15 +20238,6 @@
   ]
  ],
  [
-  "Aeon",
-  "What was coding?",
-  "AI now writes much of our software. Some developers mourn; others rejoice. But coding was just one season of programming - by Samuel Arbesman Read on Aeon",
-  "https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too",
-  "History",
-  "https://images.aeonmedia.co/images/fb62b09a-2550-435a-8aba-bdf8d3eba274/essay-2026-11-17-at-14_31_27.jpg?width=1200&quality=75&format=auto",
-  1796122800
- ],
- [
   "Open Culture",
   "Humans Have Existed for 300,000 Years. So Why Did Civilization Emerge Only 12,000 Years Ago?",
   "You may have heard of something called Dunbar’s number, which estimates how many relationships a human being can simultaneously maintain at 150. Its namesake, anthropologist Robin Dunbar…",
@@ -21075,7 +21329,7 @@
   "Researchers tracked 31,000 adults who don’t exercise for seven years. The ones with lower dementia risk shared a habit that took about two minutes a day. thesciverse.org",
   "https://thesciverse.org/vilpa-short-bursts-vigorous-activity-dementia-risk-non-exercisers-study/",
   "Science",
-  "",
+  "https://thesciverse.org/wp-content/uploads/2026/12/person-climbing-stairs-quickly.webp",
   1797080030
  ],
  [
@@ -21371,6 +21625,15 @@
   "Science",
   "",
   1797026708
+ ],
+ [
+  "The Kid Should See This",
+  "First-ever footage of an anglerfish sucking in its prey",
+  "Off the coast of Namibia, deep-sea wildlife photographer Solvin Zankl and a team of researchers captured the first-ever footage of a living humpback anglerfish (Melanocetus johnsonii)…",
+  "https://thekidshouldseethis.com/post/first-footage-anglerfish-gape-and-suck-feeding-video",
+  "Science",
+  "https://thekidshouldseethis.com/wp-content/uploads/2026/12/anglerfish-gape-suck-feeding-00.png",
+  1797026564
  ],
  [
   "Mongabay",
@@ -22411,6 +22674,15 @@
   1796959333
  ],
  [
+  "The Kid Should See This",
+  "Plating a raspberry custard dessert: Mister Rogers visits restaurateur B. Smith",
+  "In this July 1996 clip from Mister Rogers’ Neighborhood, Fred Rogers visits trailblazing restaurateur B. Smith at her New York City restaurant. After she introduces a few basics of a…",
+  "https://thekidshouldseethis.com/post/plating-a-raspberry-custard-dessert-mister-rogers-visits-restaurateur-b-smith",
+  "Science",
+  "https://thekidshouldseethis.com/wp-content/uploads/2026/12/b-smith-dessert-mister-rogers-00.png",
+  1796956404
+ ],
+ [
   "Mongabay",
   "Indonesia’s burned-out landscapes now face flood risks as wildfires make way for monsoon",
   "JAKARTA — After months of devastating fires fueled by El Niño across much of Indonesia, officials are now bracing for flooding disasters as seasonal rains begin to inundate areas parched by…",
@@ -22439,6 +22711,15 @@
     "More than three decades after the 1991 eruption of Mount Pinatubo displaced Ayta communities in northern Philippines, resettled families say a solar project is cutting them off from the mountains where they rebuilt their lives, according to a grassroots environment and community assessment. “Our culture is in the trees and the forest,” Ayta leader Trolie Romualdo said. “That is where we practice the activities that form part of our culture.” The assessment, published on Dec. 2, 2026, was conducted by Indigenous rights group KATRIBU and science advocacy group AGHAM, which took on a three-day mission to examine the project — which so far covers about 200 hectares (494 acres), across four barangays (villages) — and to speak with about 70 residents. According to AboitizPower, the company which develops the Olongapo Solar Power Plant, the project supports the Philippines’ target of increasing renewable energy to 35% of the power-generation mix by 2030 and 50% by 2040. In an emailed response to Mongabay, AboitizPower (which owns the project company AP Renewable Energy Corporation (APREC) through its renewable energy arm, Aboitiz Renewables) said Phase 1 of the project, rated at 221 megawatts, began supplying power in December 2025. The Department of Energy included it among 22 renewable-energy projects being fast-tracked. Now living in the upland villages of Olongapo City in Central Luzon region, Ayta families depend on the nearby forests and farms for food, income, medicine and cultural practices. But fencing and access restrictions around the solar power project have made traditional areas…This article was originally published on Mongabay"
    ]
   ]
+ ],
+ [
+  "The Kid Should See This",
+  "Mosi the baby okapi, a rare “forest giraffe” born at the San Diego Zoo",
+  "Little okapi calf Mosi was born in 2017 to mom Mbaya after a 15-month gestation at the San Diego Zoo. The Southern California zoo is one of the only zoos based in the United States to house…",
+  "https://thekidshouldseethis.com/post/okapi-calf-mosi-san-diego-zoo-video",
+  "Science",
+  "https://thekidshouldseethis.com/wp-content/uploads/2026/12/okapi-calf-san-diego-01.png",
+  1796948228
  ],
  [
   "Mongabay",
@@ -22735,6 +23016,15 @@
   ]
  ],
  [
+  "The Kid Should See This",
+  "Antarctica’s December summer sun: A 24-hour time-lapse",
+  "From late October to late February, Antarctica’s summertime, the sun at Scott Base in Antarctica stays above the horizon. This video, an extra from the 2014 film Antarctica: A Year On Ice…",
+  "https://thekidshouldseethis.com/post/antarctica-scott-base-24-hour-summer-sun-december-time-lapse",
+  "Science",
+  "https://thekidshouldseethis.com/wp-content/uploads/2026/12/frozen-south-extra-00.png",
+  1796937556
+ ],
+ [
   "Live Science",
   "Special DNA test could help find cause of epilepsy in many babies with the disorder, study finds",
   "In a new study, whole-genome testing identified a genetic cause of epilepsy in nearly half of babies with the disorder.",
@@ -22987,359 +23277,12 @@
   ]
  ],
  [
-  "Live Science",
-  "November's 2 C of global warming is a 'stark preview of where our climate is heading'",
-  "November was a historic month for global warming as El Niño continues to inject extra heat into our already baking world.",
-  "https://www.livescience.com/planet-earth/climate-change/novembers-2-c-of-global-warming-is-a-stark-preview-of-where-our-climate-is-heading",
-  "Science",
-  "https://cdn.mos.cms.futurecdn.net/XVjAmpRkDYm56LHWjMT7Vg-1920-80.jpg",
-  1796929620,
-  [
-   [
-    "p",
-    "Earth has breached 2 degrees Celsius (3.6 degrees Fahrenheit) of global warming across an entire month for the first time in history, shattering previous monthly records and further highlighting humanity's failure to combat climate change."
-   ],
-   [
-    "p",
-    "The record comes as an unprecedented El Niño injects extra heat into our already warming world. El Niño is a temporary, natural event, but it is intensified by human-driven climate change , and with humanity failing to address the underlying cause of long-term global warming, experts warn that November's record-shattering temperatures are a sign of things to come."
-   ],
-   [
-    "p",
-    "In November, temperatures sailed to an average of 2.05 C (3.69 F) above pre-industrial levels, the estimated average temperature between 1850 and 1900, according to a new update from the European Union's Copernicus Climate Change Service . This kind of unprecedented warming puts already stressed natural systems under extra strain , threatens disruptive weather and risks a humanitarian crisis in some regions."
-   ],
-   [
-    "p",
-    "The Copernicus update, published Thursday (Dec. 10), officially confirms a 2 C breach. On Dec. 1, New Scientist had reported that November breached 2 C based on Copernicus data , following reports of consecutive daily breaches ."
-   ],
-   [
-    "p",
-    "Global warming of 2 C was established as an upper limit that must be avoided in the 2015 Paris Agreement . When world leaders signed that legally binding international treaty, they agreed to limit global warming to preferably below 1.5 C (2.7 F) and well below 2 C (3.6 F)."
-   ],
-   [
-    "p",
-    "The agreement covers warming averaged over at least 20 years , so November's monthly high doesn't represent a formal breach of the pledge. However, the United Nations Environment Programme (UNEP) expects warming to speed past the 1.5 C climate threshold in the coming years, with a peak of 1.8 C (3.24 F) considered the best-case scenario ."
-   ],
-   [
-    "p",
-    "Record-breaking warmth has become a fixture of climate updates in recent months and years. Prior to the latest update, Copernicus declared the warmest October and the second-warmest September on record. However, even in a record-breaking year, the November data still stands out. A 2.05 C temperature rise shattered the previous monthly warming anomaly of 1.78 C (3.2 F), recorded in December 2023 , and was the largest monthly temperature increase ever recorded by scientists."
-   ],
-   [
-    "p",
-    "\"Last month offers a stark preview of where our climate is heading,\" Carlo Buontempo , director of the Copernicus Climate Change Service, said in the update. \"While average global temperatures reaching 2°C above pre-industrial levels is exceptional, it is not unexpected given the current warming trend, nor does it mean that the Paris Agreement’s long-term threshold has been crossed. That said, it marks a significant milestone in our changing climate.\""
-   ],
-   [
-    "i",
-    "https://cdn.mos.cms.futurecdn.net/3QkXiSohBNN4NitjfaCFdd-1920-80.png"
-   ],
-   [
-    "p",
-    "Humans are primarily driving global warming by burning fossil fuels, which emit carbon dioxide (CO 2 ) and other greenhouse gases into the atmosphere. These gases trap heat by absorbing radiation, causing the planet to slowly warm. The ongoing El Niño, which is part of a multiyear natural climate pattern marked by unusually warm waters in the Pacific Ocean, has piled on additional, temporary warming with unprecedented vigor."
-   ],
-   [
-    "p",
-    "\"This exceptionally strong El Niño contributing to this warmth will come and go, but the underlying, human-induced warming trend will persist, and these exceedances will become more frequent,\" Buontempo said."
-   ],
-   [
-    "p",
-    "Copernicus provides monthly updates on global surface air temperature , which is the average temperature 6.6 feet (2 meters) above Earth's surface, based on measurements from a variety of instruments, including weather stations and satellites."
-   ],
-   [
-    "p",
-    "November wasn't the hottest month ever recorded. Earth is generally hotter during the Northern Hemisphere summer, Yale Climate Connections reported earlier this month. August 2026 and July 2023 retain that particular record, with average surface air temperatures of 16.96 C (62.53 F) and 16.95 C (62.51 F), respectively, compared to November's 14.53 C (58.15 F)."
-   ],
-   [
-    "h",
-    "El Niño"
-   ],
-   [
-    "p",
-    "El Niño events have a reputation for boosting global temperatures and fueling disruptive weather events. The pattern doesn't have the same impacts on all regions…"
-   ],
-   [
-    "m",
-    ""
-   ]
-  ]
- ],
- [
-  "Mongabay",
-  "Maldives president declares state of disaster as Cyclone Kaani approaches",
-  "MALE, Maldives (AP) — The president of the Maldives declared a state of disaster Thursday as Cyclone Kaani approached the Indian Ocean archipelago and authorities urged people to stock up…",
-  "https://news.mongabay.com/short-article/2026/12/maldives-president-declares-state-of-disaster-as-cyclone-kaani-approaches/",
-  "Science",
-  "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/10185558/AP26344474434515-768x512.jpg",
-  1796929146,
-  [
-   [
-    "p",
-    "MALE, Maldives (AP) — The president of the Maldives declared a state of disaster Thursday as Cyclone Kaani approached the Indian Ocean archipelago and authorities urged people to stock up on food, water and medicines. Residents and holidaymakers have been asked to stay indoors and avoid nonessential sea travel. On some islands, residents were moved to safe locations. Forecasters said that Kaani, packing winds of 110 kph (70 mph) and stronger gusts, could bring heavy rain and push seawater ashore, especially in the central and southern atolls, in the next 24 hours. Seaplane operations were suspended and the Maldivian Red Crescent issued emergency guidelines in nine languages to help tourists, migrant workers and others prepare. The city council of the capital, Male, provided sandbags to protect against flooding, while authorities on other islands other set up drainage systems and secured loose structures. Medical supplies were delivered to atolls directly in the storm’s path, while telecommunications service providers offered free calls and mobile data, officials said. Kaani formed in the Indian Ocean during the strongest El Niño since records began in 1950. El Niño is a periodic warming of the tropical Pacific that shifts rainfall patterns around the world. This year it added to the heat from burning fossil fuels, helping make November the hottest on record globally. Warm seas can help cyclones strengthen quickly, as they did when Cyclone Arnab hit India in October. Warmer air can also hold more moisture, allowing storms to produce heavier rainfall. The Maldives accounts…This article was originally published on Mongabay"
-   ]
-  ]
- ],
- [
-  "Mongabay",
-  "Kichwa farmers fight against agrochemicals in the Ecuadorian Amazon",
-  "The sky looks slightly overcast, but there are no signs of rain. Efraín Alvarado walks through his chakra — a traditional agroforestry system — in the Kichwa community of Santa Rita, in…",
-  "https://news.mongabay.com/2026/12/kichwa-farmers-agrochemicals-ecuadorian-amazon/",
-  "Science",
-  "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/10135412/01-La-chakra-kichwa-Casimiro-Shiguango-foto-Alexis-Serrano-Carmona-768x512.jpg",
-  1796928340,
-  [
-   [
-    "p",
-    "The sky looks slightly overcast, but there are no signs of rain. Efraín Alvarado walks through his chakra — a traditional agroforestry system — in the Kichwa community of Santa Rita, in Napo province. A breeze carries the scent of fruit trees, while bird songs echo across this part of the Ecuadorian Amazon forest. Here everything is planted organically: No one from his community uses agrochemicals or toxic products, Alvarado says proudly. Keeping the chakra alive is his commitment to protect this land and fight monoculture and deforestation. “To make biofertilizers, we use sugarcane molasses, milk, crushed eggshells, giant bamboo ashes and decomposed corn cobs. We need leaf litter with white marks, because that is where the microorganisms are. And we also add cinnamon,” Alvarado explains. Everything goes into a 200-liter (53-gallon) tank that stays covered for 20 days. They spray the mixture across all their crops. “It is wonderful for cassava, which yields well, but also for cacao, coffee, guayusa and plantain,” he adds. Efraín Alvarado prepares biofertilizers using organic compounds in three different tanks. Image by Alexis Serrano Carmona. Alvarado wears a blue shirt with gold embroidery characteristic of the Kichwa nation of the Ecuadorian Amazon, along with jeans and bright red shoes that stand out among his crops. Everywhere you look, dozens of plant species grow side by side. Cacao and guayusa are his flagship products, while plantain and cassava are grown primarily for his family’s consumption. At least 95 species of fruit trees, timber species, medicinal…This article was originally published on Mongabay"
-   ]
-  ]
- ],
- [
-  "Mongabay",
-  "Indonesian company cleared to breed rare golden cats for pet trade after lone objection dropped",
-  "An Indonesian company is set to be the world’s first to commercially breed the rare Asian golden cat for the exotic pet market, after objections filed with CITES, the global wildlife trade…",
-  "https://news.mongabay.com/2026/12/indonesian-company-cleared-to-breed-rare-golden-cats-for-pet-trade-after-lone-objection-dropped/",
-  "Science",
-  "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/10165830/banner-asian-golden-cats-768x512-1.png",
-  1796927769,
-  [
-   [
-    "p",
-    "An Indonesian company is set to be the world’s first to commercially breed the rare Asian golden cat for the exotic pet market, after objections filed with CITES, the global wildlife trade treaty, were withdrawn. The CITES Secretariat confirmed the withdrawal in an email to Mongabay on Dec. 9. The company, PT Alam Nusantara Jayatama, is now added to the list of captive-breeding operations for Asian golden cats (Catopuma temminckii) and small-clawed otters (Aonyx cinereus). CITES received Alam Nusantara Jayatama’s application in August 2026, Mongabay reported in November. CITES signatories, which include 184 countries and the European Union, had a Nov. 10 deadline to object to the application. Mongabay learned that at least one CITES signatory submitted an objection. In an email on Nov. 25, a spokesperson from the CITES Secretariat wrote that it had “received some comments and questions from a Party about the application to register a captive-breeding facility for Catopuma temminckii and Aonyx cinereus. These questions and comments have been forwarded to Indonesia.” It’s not known at this time which country objected to Alam Nusantara Jayatama’s application, on what grounds, or why the objection was withdrawn. Asian golden cats and Asian small-clawed otters are classified as vulnerable to extinction on the IUCN Red List, and are protected from all commercial international trade under CITES Appendix I. An exemption is made for captive-bred individuals from CITES-registered facilities, which can be sold internationally with permits. Asian golden cats live singular and secretive lives in the wild, coming together only…This article was originally published on Mongabay"
-   ]
-  ]
- ],
- [
-  "Pop Sci",
-  "Antarctica’s tallest mountains once connected to Texas",
-  "The two regions were joined on a short-lived supercontinent 500 million years ago.",
-  "https://www.popsci.com/environment/antarctica-tallest-mountains-connected-to-texas/",
-  "Science",
-  "https://www.popsci.com/wp-content/uploads/2026/12/texas-antarctica-lead.png?quality=85",
-  1796926380,
-  [
-   [
-    "p",
-    "Everything is bigger in Texas —including mountains nearly 7,000 miles away from the Lone Star State. About 500 million years ago, Texas connected to Antarctica’s highest mountains. A team of geologists from The University of Texas at Austin uncovered matching rocks, fossils, and crystals showing the Ellsworth Mountains in western Antarctica and parts of central and western Texas were once joined. A study recently published in the journal Geosphere details these new clues about a short-lived, ancient supercontinent ."
-   ],
-   [
-    "p",
-    "The team traced this geologic link to three areas of present-day Texas: the Van Horn area, theFranklin Mountains in West Texas, and the Llano Uplift in Central Texas. These regions and Antarctica’s Ellsworth Mountains were all part of an ancient continent called Laurentia . This landmass formed the core of North America before being incorporated into another supercontinent called Rodinia around 430 to 420 million years ago. Both Laurentia and Rodina existed millions of years before Pangea , the most recent supercontinent that began to break apart approximately 200 million years ago , forming the continents we know today."
-   ],
-   [
-    "p",
-    "Earlier research found that Coats Land, a neighboring region of East Antarctica, also originated as part of Laurentia. Together, both eastern and western blocks of Antarctica may have formed a landmass off the coast of ancient Texas."
-   ],
-   [
-    "p",
-    "“No one thought of the possibility of the West Antarctic mountains having also originated as part of Laurentia until the data from Coats Land became available,” Ian Dalziel , a study co-author and geoscientist, said in a statement . “Even then, the hypothesis took a decade to take root.”"
-   ],
-   [
-    "p",
-    "The research on Coats Land prompted Dalziel and his collaborators to dig deeper into the nearby Antarctic geology. They evaluated rocks from an Antarctic rock outcrop called the Haag Nunataks. Although this area is 100 miles away from the Ellsworths, the Haag Nunataks are made up of the same rock. Scientists believe that they form the base of the mountains, which is buried beneath the Antarctic ice sheet. That deep basement rock is like a time capsule full of geological information about the region’s origins."
-   ],
-   [
-    "i",
-    "https://www.popsci.com/wp-content/uploads/2026/12/el-paso-rocks.jpeg?strip=all&quality=85"
-   ],
-   [
-    "p",
-    "The team then compared the age and chemical makeup of the roughly 1-billion-year-old Haag Nunataks rocks with Texas rocks from the same period. They discovered that the Haag Nunataks rocks are virtually indistinguishable from the Texas rocks collected in the Llano Uplift, the Van Horn area, and the Franklin Mountains."
-   ],
-   [
-    "p",
-    "Additional geological data also strengthens the case that Antarctic and Texas rocks were once one and the same. According to several decades worth of data, the layers of sedimentary rock in Texas and the Ellsworth Mountains that formed roughly 750 million to 480 million years ago are stacked together in a similar order."
-   ],
-   [
-    "p",
-    "The fossil record also agrees here. Rocks in the Ellsworth Mountains and Central Texas both have fossils of the same groups of trilobites , brachiopods, and mollusks. All of these are ancient sea creatures, and the fossils of the same species were found on both continents. The team believes that these lifeforms lived in the same place and at the same time. They also saw the same sequence of trilobite evolution on both continents."
-   ],
-   [
-    "p",
-    "Ever-reliable zircon crystals also tell a similar story. Zircon crystals can help geologists date rocks, and have been used to date samples uncovered from the moon and even asteroids . The zircons in 500 million-year-old sediments from the southern Ellsworth Mountains most closely match those found in sandstone from Central Texas’ Llano Uplift. These also suggest that both came from the interior of Laurentia."
-   ],
-   [
-    "p",
-    "“As we kept finding these pieces of evidence, we kept thinking to ourselves, ‘People are going to think we cooked the data,’” added Staci L. Loewy , a study co-author and radiogenic isotope geochemist. “Everything we looked at just kept lining up.”"
-   ],
-   [
-    "p",
-    "The team also uncovered evidence of when Antarctica started to drift away from North America. Starting at about 495 million years ago, the zircon grains and fossils in the sedimentary layers of the Ellsworth Mountains start to differ from their counterparts found in Texas."
-   ],
-   [
-    "m",
-    ""
-   ]
-  ]
- ],
- [
-  "Mongabay",
-  "Armenia’s drive to replant its forests faces hurdles from weak institutions, clashing land interests",
-  "After decades of degradation and destruction, Armenia is trying to rebuild its natural capital, with ambitious national targets to reestablish forests across the country. From the country’s…",
-  "https://news.mongabay.com/2026/12/armenias-drive-to-replant-its-forests-faces-hurdles-from-weak-institutions-clashing-land-uses/",
-  "Science",
-  "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/10170714/3840px-Syrischer-Braunbaer-Zoo-Muenster-768x512.jpg",
-  1796925141,
-  [
-   [
-    "p",
-    "After decades of degradation and destruction, Armenia is trying to rebuild its natural capital, with ambitious national targets to reestablish forests across the country. From the country’s greener northern reaches through its drier, more arid center, efforts are underway to regreen the landscape, with a mixture of expansive new forests, to smaller community woodlands. But NGOs looking to support the reforestation efforts in Armenia say that government targets are overly ambitious and risk being derailed by a lack of capacity and other pressures on land use. Following the breakup of the Soviet Union and Armenian independence in 1991, the country was plunged into an economic crisis. A powerful earthquake in 1988 had already seen the country’s only nuclear power plant shut down on safety grounds, and as the ’90s progressed industries closed, and a war with neighboring Azerbaijan led to an economic blockade. Left with no choice, Armenians turned to their forests for fuel. Combined with other factors such illegal logging and overgrazing by livestock, this led to the loss of nearly 25% of Armenia’s forest cover between 1990 and 2010, according to data from the Food and Agriculture Organization of the United Nations. The Urts Ridge mountains of the Caucasus Wildlife Refuge. The refuge was once heavily forested and efforts are underway to bring its forests back. Image by Mark Hillsdon for Mongabay. Armenia’s reforestation targets are complicated. In the short term, the country has pledged to restore at least 15,000 hectares (about 37,000 acres) of degraded forest ecosystems…This article was originally published on Mongabay"
-   ]
-  ]
- ],
- [
-  "Mongabay",
-  "In Brazil’s burning Amazon, residents take a growing role in fighting fires",
-  "When governments fail to stop the flames, Amazon locals take the front lines.",
-  "https://news.mongabay.com/2026/12/in-brazils-burning-amazon-residents-take-a-growing-role-in-fighting-fires/",
-  "Science",
-  "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/10104647/IMG_6657-scaled-768x512.jpg",
-  1796923879,
-  [
-   [
-    "p",
-    "ALTER DO CHÃO, Brazil — On Oct. 30, Egry Maia received a text message alerting her to smoke coming from a preserved area in Alter do Chão, a small riverine village located in the Brazilian Amazon state of Pará. She quickly made her way to a riverbank, from where she launched a drone over the area. The imagery confirmed that a wildfire was burning and spreading quickly. In less than 15 minutes, Maia sent the drone footage and coordinates to the local fire brigade. The flames went on to burn 143 acres (58.01 hectares). But she believes her swift actions helped to limit the damage. “A few years ago the same area burned about 20 times as much,” she told Mongabay at the site. The text message came through a brand new community fire alert system. The initiative, run by the Association of Residents and Friends of Lago Verde (AMA Lago Verde), is encouraging residents to report fire sightings through a dedicated phone and WhatsApp number. This type of grassroots organizing is becoming increasingly common in the Amazon, as communities feel the need to supplement government wildfire response. Maia, a 40-year-old Pilates and wakeboard instructor who runs the association, came up with the idea in her spare time. “We are all volunteers,” she said. “We first came together to put up signs asking people not to leave trash on the beach. But with a super El Niño, we knew we had to pivot to tackling wildfires.” Egry Maia, a 40-year-old…This article was originally published on Mongabay"
-   ]
-  ]
- ],
- [
-  "Pop Sci",
-  "There is still no evidence 3I/ATLAS was an alien visitor",
-  "The interstellar comet does resemble local space rocks, though.",
-  "https://www.popsci.com/science/comet-3i-atlas-local-space-rocks-not-aliens/",
-  "Science",
-  "https://www.popsci.com/wp-content/uploads/2026/12/3I-ATLAS-BW.jpeg?quality=85",
-  1796922000,
-  [
-   [
-    "p",
-    "After a brief detour across our cosmic neighborhood, interstellar comet 3I/ATLAS is well on its way back into deep space . Astronomers first spotted the space rock in July 2025, and soon confirmed it as the third known interstellar object to pass through the solar system. Their chance to study 3I/ATLAS was short-lived, since the suspected comet only remained visible from Earth for about four months. Despite the short window of opportunity, astronomers are still learning invaluable information about one of the Milky Way galaxy’s most ancient remnants."
-   ],
-   [
-    "p",
-    "Researchers from Spain’s Institute of Space Sciences (ICE) and Instituto de Astrofísica de Andalucía (IAA) have detailed their latest lessons from the comet in a study recently published in the journal Frontiers in Astronomy and Space Sciences . Using photometric monitoring to measure variations in its brightness, they were able to further confirm 3I/ATLAS is indeed a comet composed of several types of icy material. Its primary ingredient, carbon dioxide, is seven times more prevalent than water. Like dry ice on Earth, the solid carbon dioxide also skips its liquid phase to transition directly into gas."
-   ],
-   [
-    "p",
-    "Astronomers also compared 3I/ATLAS to rocky meteorite samples collected on Earth, and discovered it features some striking similarities to cosmic objects flying around our solar system. It reflects light similarly to carbonaceous chondrites —ancient, rocky space chunks full of water, carbon, and organic compounds. It also appears to include grains of iron-nickel alloys like those found in some meteorites."
-   ],
-   [
-    "p",
-    "“The available evidence suggests that 3I/ATLAS is a relatively dark object, reflecting only a small fraction of the sunlight it receives,” Maria Gritsevich, an IAA astronomer and study co-author, said in a statement . “This has important implications: objects with low reflectivity are more difficult to detect as they pass through our solar system.”"
-   ],
-   [
-    "p",
-    "The team’s findings underscore that even though 3I/ATLAS formed in a distant region of the galaxy some 3 to 11 billion years ago, it still shares many characteristics of our local comets and meteorites. Sadly, the data also continues to debunk prior “alien” theories ."
-   ],
-   [
-    "p",
-    "“We only know a small fraction of the objects that travel between stars,” added Gritsevich. “Studying each visitor will help us better understand their diversity.”"
-   ]
-  ]
- ],
- [
-  "Live Science",
-  "The Colorado River is vanishing. Can experts save the West's water?",
-  "As the Colorado River's supply shrinks, states will need to make painful tradeoffs to avert catastrophe.",
-  "https://www.livescience.com/planet-earth/rivers-oceans/the-colorado-river-is-vanishing-can-experts-save-the-wests-water",
-  "Science",
-  "https://cdn.mos.cms.futurecdn.net/74d6XiA4RkQk2k8EP9XjwK-1920-80.jpg",
-  1796922000,
-  [
-   [
-    "p",
-    "The Colorado River is the lifeblood of the American Southwest, depended upon by tens of millions of people . Its water grows the region's food and sustains its landscapes, while the hydropower it generates helps keep the lights on in major cities like Los Angeles, Phoenix and Denver."
-   ],
-   [
-    "p",
-    "Yet the river and its key reservoirs are shrinking."
-   ],
-   [
-    "p",
-    "The problem is simple: For decades, the seven states in the Colorado River Basin have drawn more water from reservoirs than snowfall and rainfall could replace, based on a century-old legal agreement. That agreement expired this year, and negotiations for a new one have reached a stalemate."
-   ],
-   [
-    "p",
-    "\"We figured the basins would draft a new set of rules that were reflective of our new reality,\" Douglas Kenney , chairman of the Colorado River Research Group at the University of Colorado Boulder, told Live Science. \"Now 2026 has come and almost gone, and we're still finding ways to kick the can down the road.\""
-   ],
-   [
-    "p",
-    "With no active agreement in place, time is running out to solve the region's water problems. If the region doesn't take decisive action soon, it risks environmental collapse, utility price increases, and severe water rationing in the coming decades."
-   ],
-   [
-    "p",
-    "But all is not lost. Experts say they know what to do, but the devil is in the details."
-   ],
-   [
-    "p",
-    "\"We all know we're not getting out of this alone,\" Sarah Porter , director of the Kyl Center for Water Policy at Arizona State University, told Live Science. \"It's just a matter of reconciling some very different views about where and how these cuts need to be made.\""
-   ],
-   [
-    "i",
-    "https://cdn.mos.cms.futurecdn.net/Eu83mSrvWQ9sYsxLJcNjVb-1920-80.jpg"
-   ],
-   [
-    "h",
-    "A river changed"
-   ],
-   [
-    "p",
-    "The Colorado River spans nearly 1,450 miles (2,400 kilometers) — beginning in the mountains of Colorado and discharging into the Pacific Ocean in Mexico — but it's part of a much larger hydrological footprint. All along its length, other rivers pour into the Colorado, collectively creating a watershed that covers roughly 250,000 square miles (650,000 square kilometers)."
-   ],
-   [
-    "p",
-    "The vast majority of this water is stored in two major reservoirs: Lake Powell, in Utah and Arizona, and Lake Mead, which straddles the border between Nevada and Arizona. From these reservoirs, water is pumped, sometimes up and over mountain ranges, to reach locations many hundreds of miles away in cities and farmlands using a network of canals, pipelines, tunnels and high-powered stations."
-   ],
-   [
-    "p",
-    "But the Southwest is now nearly three decades into a severe and lengthy megadrought not seen since A.D. 800, the year Charlemagne was crowned Holy Roman Emperor. Snow and rainfall have declined precipitously, even as new high-temperature records are set nearly every year, increasing the evaporation of the water that does fall."
-   ],
-   [
-    "i",
-    "https://cdn.mos.cms.futurecdn.net/FudUztViieVAvvfCr6p9HC-1920-80.jpg"
-   ],
-   [
-    "p",
-    "And more drought and heat are coming. Climate change models for the Southwest suggest temperatures will increase by at least 4 degrees Fahrenheit (2.2 degrees Celsius) by 2100, while rainfall and snowpack will shift in ways that decrease the river's flows . One estimate suggests that a 1.8 F (1 C) rise in surface air temperature reduces the river's base flow by around 9% ."
-   ],
-   [
-    "p",
-    "\"I've said for decades that climate change is water change, and this is especially true in the American West, where we have snowmelt-dominated systems,\" Brad Udall , a water and climate research scientist at Colorado State University, told Live Science."
-   ],
-   [
-    "p",
-    "Now the region is at a crisis point. Lake Mead and Lake Powell once collectively held as much as 48 million acre-feet of water — enough to fill about 24 million Olympic-size swimming pools. Today, they are less than one-third full."
-   ],
-   [
-    "i",
-    "https://cdn.mos.cms.futurecdn.net/dZXGDRkSAhLGmQ36w3Pv3e-1920-80.png"
-   ],
-   [
-    "p",
-    "If these lakes fall below a certain level, they can no longer generate power or supply water to the 25 million people in downstream communities — thresholds known as minimum power pool and dead pool, respectively. Earlier this year, Lake Powell came within just 27 feet (8.2 m) of minimum power pool."
-   ],
-   [
-    "p",
-    "\"It's really grim, and it's going to get worse,\" Udall said."
-   ],
-   [
-    "h",
-    "Law of the River"
-   ],
-   [
-    "p",
-    "At the heart of the problem is a century-old agreement that has supported years of overconsumption. A 1922 document called the Colorado River Compact , otherwise known as the Law of the River, dictates how much water each state can use."
-   ],
-   [
-    "m",
-    ""
-   ]
-  ]
- ],
- [
   "thesciverse",
   "Researchers tested the feet of 2,197 older adults and tracked them for 10 years. A sign usually blamed on…",
   "Researchers tested the feet of 2,197 older adults and tracked them for 10 years. A sign usually blamed on diabetes predicted earlier death in people without it. thesciverse.org",
   "https://thesciverse.org/poor-foot-sensation-peripheral-nerve-mortality-older-adults-neurology-study/",
   "Science",
-  "",
+  "https://thesciverse.org/wp-content/uploads/2026/12/foot-sensation-test-older-adult.webp",
   1796915927
  ],
  [
@@ -23462,6 +23405,77 @@
   "Science",
   "",
   1796832431
+ ],
+ [
+  "Psy Secrets",
+  "47 people with “complete” spinal cord injuries, one paralyzed for 38 years, were asked to move their legs on…",
+  "Researchers worked with 47 people whose spinal cord injuries were classed as motor-complete, meaning they could not voluntarily move their legs at all. Some had been injured only… The post…",
+  "https://psysecrets.info/spinal-cord-stimulation-complete-paralysis-47-people-move-legs-pnas/",
+  "Science",
+  "https://psysecrets.info/wp-content/uploads/2026/12/spinal-cord-stimulation-rehab.webp",
+  1796821349,
+  [
+   [
+    "p",
+    "Researchers worked with 47 people whose spinal cord injuries were classed as motor-complete, meaning they could not voluntarily move their legs at all. Some had been injured only months earlier. One had lived with the injury for 38 years. When the team asked them to move their legs on command, every one of them could, as long as one thing was switched on."
+   ],
+   [
+    "p",
+    "The study, published on 7 December in the Proceedings of the National Academy of Sciences, was led by Claudia Angeli, assistant director of the Tim and Caroline Reynolds Center for Spinal Stimulation at Kessler Foundation in New Jersey. It is the largest study of its kind."
+   ],
+   [
+    "p",
+    "The thing that had to be switched on was continuous epidural spinal cord stimulation: a steady electrical current delivered through electrodes surgically implanted over the spinal cord."
+   ],
+   [
+    "p",
+    "A motor-complete spinal cord injury is one in which no voluntary movement is detectable below the injury on a standard clinical exam. For decades, that label has been treated as close to final. The assumption was that if the brain’s signals could not get past the damaged section of the cord, the circuits below it would stay silent no matter how long a person waited or how hard they tried."
+   ],
+   [
+    "p",
+    "The participants covered a wide range. They were 20 to 61 years old, their injuries were at levels from C3 in the neck down to T5 in the upper chest, and the time since injury ranged from six months to 38 years."
+   ],
+   [
+    "p",
+    "With the stimulation running, all 47 were able to move their legs voluntarily, on command. Importantly, the stimulation by itself was set at a level that did not cause any movement. It did not move the legs for them. Instead, it appears to raise the excitability of the spinal circuits below the injury enough that the faint signals still getting through from the brain could take over and produce movement when the person intended it."
+   ],
+   [
+    "p",
+    "Earlier work from this and other groups had already shown that spinal stimulation could help some people with severe injuries move. What this paper adds is scale and consistency: the same response showed up regardless of age, injury level, or how many years had passed. As Angeli put it, “The novelty of the PNAS paper is not voluntary movement itself.” The point is that it appeared across such a broad group, including people decades past their injury."
+   ],
+   [
+    "p",
+    "That finding challenges the idea that there is a window after which nothing below a complete injury can be reached. It suggests that, at least in many people, some connections across the injury survive, even when standard exams cannot detect them."
+   ],
+   [
+    "p",
+    "A companion paper from the same centre, led by Gail Forrest and published in Neurotrauma Reports, tested a noninvasive approach, transcutaneous stimulation delivered through the skin, in a single case: a 35-year-old man who was able to move his legs on command 13 years after his injury. Forrest, director of the Reynolds Center, described that “controlled, repeated voluntary movement 13 years after injury” as a reason to keep studying both implanted and noninvasive methods."
+   ],
+   [
+    "p",
+    "It is important to be clear about what the study did not show. Moving the legs on command is not the same as standing or walking, and the findings reported so far do not include standing, walking, or recovery of sensation. The movement depended on the stimulation, and implanted stimulators require surgery. The authors say more research is needed to find out whether stimulation-enabled movement can turn into lasting functional gains, greater independence, or broader clinical use."
+   ],
+   [
+    "p",
+    "Still, for a group of people whose injuries were classed as complete, finding that every one of them could move on command is a striking result."
+   ],
+   [
+    "p",
+    "For more on how the brain and nervous system adapt, see our reports on brain blood flow years after long COVID and how the brain’s fluid drainage changes after pregnancy ."
+   ],
+   [
+    "p",
+    "Angeli CA, et al. “Reactivating spinal circuits to enable voluntary movement after clinically complete paralysis.” Proceedings of the National Academy of Sciences, 2026."
+   ],
+   [
+    "p",
+    "Forrest G, et al. Neurotrauma Reports, 2026."
+   ],
+   [
+    "p",
+    "DOI: 10.1177/2689288X261473773"
+   ]
+  ]
  ],
  [
   "knowablemagazine.org",
@@ -24124,7 +24138,7 @@
   "Engineers kept a soap-free bubble from popping for at least 72 hours. What they did to it is the opposite of what you’d do to protect something fragile. thesciverse.org",
   "https://thesciverse.org/unpoppable-bubble-vibration-72-hours-pnas-study/",
   "Science",
-  "",
+  "https://thesciverse.org/wp-content/uploads/2026/12/bubble-on-vibrating-plate.webp",
   1796476773
  ],
  [
@@ -24164,12 +24178,63 @@
   1796371200
  ],
  [
+  "Psy Secrets",
+  "Scientists used AI on the brains of 664 people who died before 30, many of them former athletes. The damage…",
+  "Chronic traumatic encephalopathy, or CTE, the brain disease linked to repeated head impacts in contact sports, can only be diagnosed after death, and much of the research focuses… The post…",
+  "https://psysecrets.info/young-athletes-brain-iron-impulsivity-without-cte-ai-study/",
+  "Science",
+  "https://psysecrets.info/wp-content/uploads/2026/12/young-football-player-helmet-bench.webp",
+  1796297078,
+  [
+   [
+    "p",
+    "Chronic traumatic encephalopathy, or CTE, the brain disease linked to repeated head impacts in contact sports, can only be diagnosed after death, and much of the research focuses on older former professionals. Researchers at Boston University and Mount Sinai used artificial intelligence to analyse brain tissue from 664 donors who died before the age of 30, including former athletes, military veterans and people with no known history of head impacts."
+   ],
+   [
+    "p",
+    "The AI found a type of damage that pathologists had not been measuring. In the part of the brain where CTE first appears, it flagged small blood vessels that appeared to have been injured, surrounded by immune cells loaded with iron. Iron collects this way when blood leaks out of damaged vessels, and the researchers interpret it as a sign of a possibly leaky blood-brain barrier, most likely caused by earlier head impacts."
+   ],
+   [
+    "p",
+    "The amount of iron mattered for behaviour. Across the brains, more iron was significantly linked to worse behavioural regulation and greater impulsivity, after accounting for age, years of playing contact sport and CTE stage. Most importantly, the link held even in people who had no CTE at all."
+   ],
+   [
+    "p",
+    "Ann McKee, director of the Boston University CTE Center and a co-corresponding author, said that “the severity of those injuries was associated with the presence and severity of symptoms.” Her co-lead, John Crary of the Icahn School of Medicine at Mount Sinai, said the approach goes beyond assigning diagnoses. “We are developing an entirely new way to discover the biology underlying brain disease,” he said."
+   ],
+   [
+    "p",
+    "The method worked in three steps. Digital images of each tissue slide were cut into millions of small squares. A first AI program learned which tissue patterns predicted dementia, CTE and other outcomes, and pathologists then examined the squares it weighted most heavily, which is how the damaged vessels and iron were spotted. A second AI program was trained to recognise iron deposits and vessel walls, and labelled about 32 million squares across all the slides."
+   ],
+   [
+    "p",
+    "The finding fits other recent research suggesting that the effects of contact sport on the brain do not depend on a diagnosed concussion or on CTE. MRI scans of 235 teenage contact-sport athletes, presented this week at a radiology meeting, showed reduced blood-vessel responsiveness in the brain that persisted across two seasons even without concussion, as we reported on thesciverse ."
+   ],
+   [
+    "p",
+    "For athletes and parents, the practical point is that the absence of a CTE diagnosis, or of a concussion, does not mean the brain was untouched. The researchers suggest that iron deposits might one day be detectable on MRI in living athletes, which could allow earlier monitoring, but that is a possibility, not a result. Reducing unnecessary head contact in training remains the most direct step. For another surprising brain finding from a large dataset, see the cannabis and brain ageing study ."
+   ],
+   [
+    "p",
+    "The study has important limits. Brain donors are not a random sample: families often donate because they noticed symptoms, which can make links look stronger than they are in the wider population. In brain-bank studies like this, symptoms are usually reconstructed from interviews with relatives after death rather than measured during life. The analysis used one tissue slide per brain from a single region, and the published summaries do not give effect sizes or a breakdown of sports and CTE cases, so the size of the link is unclear. The findings also need to be confirmed in other brain banks."
+   ],
+   [
+    "p",
+    "Koenigsberg DG, et al. “Young athletes with repetitive head injury show neuropathological predictors of neuropsychiatric and cognitive symptoms using deep learning.” Acta Neuropathologica, 2026."
+   ],
+   [
+    "p",
+    "DOI: 10.1007/s00401-026-03109-z"
+   ]
+  ]
+ ],
+ [
   "thesciverse",
   "Physicists filmed human breath with lasers and simulated an indoor queue. Standing still wasn’t the riskiest…",
   "Physicists filmed human breath with lasers and simulated an indoor queue. Standing still wasn’t the riskiest part thesciverse.org",
   "https://thesciverse.org/queue-airborne-virus-breath-cloud-physics-study/",
   "Science",
-  "",
+  "https://thesciverse.org/wp-content/uploads/2026/12/people-waiting-in-supermarket-queue.webp",
   1796284800
  ],
  [
@@ -24255,6 +24320,65 @@
   1796139301
  ],
  [
+  "Psy Secrets",
+  "Scientists compared brain scans of 23,970 adults aged 44 to 81 who had or hadn’t ever used cannabis. The…",
+  "Cannabis use is rising fastest among middle-aged and older adults, and the common assumption is that it does the ageing brain no favours. A team led by computational… The post Scientists…",
+  "https://psysecrets.info/cannabis-use-brain-aging-connectivity-uk-biobank-study/",
+  "Science",
+  "https://psysecrets.info/wp-content/uploads/2026/12/older-adult-brain-scan-cannabis-leaf.webp",
+  1796128947,
+  [
+   [
+    "p",
+    "Cannabis use is rising fastest among middle-aged and older adults, and the common assumption is that it does the ageing brain no favours. A team led by computational neuroscientist Zening Fu used brain scans and cognitive tests from 23,970 UK Biobank participants aged 44 to 81, compared people who had ever used cannabis with those who never had, and mapped how both cannabis and age related to the way brain networks communicate."
+   ],
+   [
+    "p",
+    "The brain wiring linked to cannabis ran in the opposite direction to the wiring linked to ageing. The researchers measured functional network connectivity, essentially how strongly different brain networks signal to each other at rest. As people got older, connectivity shifted in a typical pattern. The pattern associated with lifetime cannabis use was, in many respects, the inverse of it. “Collectively, cannabis-related FNC patterns showed inverse spatial correspondence with age-related patterns,” the authors wrote."
+   ],
+   [
+    "p",
+    "The strongest overlaps involved connections between deep subcortical structures and two other systems: the sensorimotor network, which handles movement and touch, and the cerebellum, which helps coordinate movement and some aspects of thinking. These are networks the researchers note partly overlap with the body’s own endocannabinoid system, the signalling system that cannabis acts on."
+   ],
+   [
+    "p",
+    "The cognitive results pointed the same way. People who had ever used cannabis scored slightly higher on cognitive assessments across several areas, and the cannabis-related connectivity pattern lined up with the pattern linked to better cognitive performance. The analysis adjusted for sex, alcohol use, smoking and socioeconomic factors."
+   ],
+   [
+    "p",
+    "That does not fit neatly with earlier research. A 2025 study in JAMA Network Open of 1,003 young adults aged 22 to 36 found that heavy lifetime cannabis use was linked to lower brain activation during a working memory task, an association that remained after people who had used recently were removed from the analysis. Other imaging studies have reported stronger connectivity in users, weaker connectivity, or no meaningful difference. The two new pieces of evidence differ in important ways: the earlier study looked at heavy use in young adults, while the new one looked at any lifetime use in people in midlife and beyond."
+   ],
+   [
+    "p",
+    "The authors are explicit that their study does not show cannabis keeps the brain young. They describe the findings as “population-level associations rather than evidence of causal or dose-dependent effects of cannabis use,” and say the variability in results across studies “underscores the need for well-powered, prospective investigations.”"
+   ],
+   [
+    "p",
+    "For readers, that caution matters. People who have used cannabis at some point in life may differ from those who never have in education, social life, openness to experience or health in ways that the adjustments could not fully capture. Many lifetime users in a sample like this may have used only occasionally or long ago, and the study says nothing about the effects of heavy daily use, high-potency products or use in adolescence, where other research has raised concerns. For more on what brain scans reveal about midlife habits, see how belly fat and muscle relate to Alzheimer’s proteins and the MRI study of long COVID and brain blood flow ."
+   ],
+   [
+    "p",
+    "The study has clear limits beyond causation. It captured one moment in time rather than following people as they aged. Cannabis use was recorded as whether participants had ever used it, not how much, how often or how recently. UK Biobank volunteers tend to be healthier and wealthier than the general population, and the participants were all middle-aged or older, so the results may not apply to younger users."
+   ],
+   [
+    "p",
+    "Fu Z, Hutchison KE, Iraji A, Sui J, et al. “Neural signatures of cannabis use: associations with brain aging and cognitive function via functional connectivity.” Communications Biology, 2026."
+   ],
+   [
+    "p",
+    "DOI: 10.1038/s42003-026-11191-y"
+   ],
+   [
+    "p",
+    "Gowin JL, Ellingson JM, Karoly HC, et al. “Brain Function Outcomes of Recent and Lifetime Cannabis Use.” JAMA Network Open, 2025; 8(1): e2457069."
+   ],
+   [
+    "p",
+    "DOI: 10.1001/jamanetworkopen.2024.57069"
+   ]
+  ]
+ ],
+ [
   "Biographic",
   "The Veterinary Hospital That Fights Wildlife Crime",
   "Recognizing that most of their patients were victims of wildlife trafficking, the staff of a veterinary hospital in South Africa decided that caring for animals “nobody gives a shit about”…",
@@ -24302,6 +24426,108 @@
    [
     "m",
     ""
+   ]
+  ]
+ ],
+ [
+  "Psy Secrets",
+  "Scientists scanned 27 women’s brains before, during and after pregnancy. Two years after birth, the brain’s…",
+  "Pregnancy reshapes almost every system in the body, from blood volume to the heart, and many new parents describe a foggy, forgetful “pregnancy brain” that is still poorly… The post…",
+  "https://psysecrets.info/pregnancy-brain-fluid-drainage-two-years-after-birth-mri/",
+  "Science",
+  "https://psysecrets.info/wp-content/uploads/2026/11/new-mother-holding-baby-tired.webp",
+  1796041258,
+  [
+   [
+    "p",
+    "Pregnancy reshapes almost every system in the body, from blood volume to the heart, and many new parents describe a foggy, forgetful “pregnancy brain” that is still poorly understood. Researchers at the University of Illinois Chicago used MRI to follow 27 women before pregnancy, through each trimester and for up to two years after giving birth, focusing on the system that moves fluid through the brain and clears its waste."
+   ],
+   [
+    "p",
+    "The brain’s drainage channels did not simply return to normal after delivery. The perivascular spaces, fluid-filled channels that run alongside small blood vessels and help flush waste out of brain tissue, enlarged during the second trimester, shrank again in the third, and then enlarged once more after birth. They stayed larger than they had been before pregnancy for up to two years postpartum. A measure of how freely fluid moves along these channels rose early in pregnancy and remained above its starting level well into the postpartum period."
+   ],
+   [
+    "p",
+    "The researchers had not expected that pattern. “When PVS are enlarged, it’s considered an indicator of impairment in the brain’s waste clearance system,” said lead author Bavrina Bigjahan, a medical student at the University of Illinois-Chicago School of Medicine. The up-then-down-then-up shape suggests the brain’s plumbing is responding to the large shifts in blood volume, heart output and fluid balance that pregnancy brings."
+   ],
+   [
+    "p",
+    "A second structure behaved differently. The choroid plexus, the tissue deep in the brain that produces cerebrospinal fluid, shrank gradually during pregnancy and then returned to its pre-pregnancy size after delivery. So while fluid production recovered, the drainage channels did not, at least not within two years."
+   ],
+   [
+    "p",
+    "The team calls these the first MRI maps of how the brain’s fluid system changes across pregnancy. “Once you know the normal pattern, you have a reference point for recognizing when something is off,” Bigjahan said. The researchers suggest that this baseline could eventually help doctors study pregnancy complications such as preeclampsia and severe headaches after delivery. They also raise the possibility that the lasting changes after birth might be linked to the broken sleep of early parenthood, since the brain clears much of its waste during sleep, although the study did not test this."
+   ],
+   [
+    "p",
+    "The project was supervised by Giuseppe Barisano of Stanford University, and the results were presented on November 30 at the annual meeting of the Radiological Society of North America in Chicago."
+   ],
+   [
+    "p",
+    "For new and expecting parents, the findings are not a cause for alarm. Enlarged perivascular spaces have been linked to problems with waste clearance in other contexts, but this study did not measure memory, attention or any other thinking skill, so it cannot say whether these changes explain “pregnancy brain” or affect daily life. They may be a normal adaptation that eventually resolves. What the study does suggest is that the brain’s recovery from pregnancy takes longer than the weeks usually associated with physical recovery, and that protecting sleep where possible may matter. For related research, see how irregular sleep schedules relate to depression and anxiety and the MRI study of long COVID and brain blood flow ."
+   ],
+   [
+    "p",
+    "The study has clear limits. With only 27 women, the results need confirmation in larger groups. The press materials give no figures for how much the channels changed, and the study did not include a comparison group of women who were not pregnant over the same period. Women’s sleep, hormones and other factors after birth were not reported, so the cause of the lasting changes is unknown. The findings are a conference presentation and have not yet been published in a peer-reviewed journal."
+   ],
+   [
+    "p",
+    "Bigjahan B, Barisano G, et al. Presented at RSNA 2026, the annual meeting of the Radiological Society of North America, Chicago, November 30, 2026."
+   ],
+   [
+    "p",
+    "Press release: ‘Pregnancy Brain’ Effects May Continue Two Years After Delivery"
+   ]
+  ]
+ ],
+ [
+  "Psy Secrets",
+  "Scientists scanned the brains of 60 people still living with long COVID 2.7 years on. The networks hit…",
+  "Brain fog, trouble concentrating and memory lapses are among the most common complaints of people with long COVID, sometimes years after the infection itself. Researchers at the Medical……",
+  "https://psysecrets.info/long-covid-brain-blood-flow-mri-years-after-infection/",
+  "Science",
+  "https://psysecrets.info/wp-content/uploads/2026/11/long-covid-brain-fog-woman.webp",
+  1795969723,
+  [
+   [
+    "p",
+    "Brain fog, trouble concentrating and memory lapses are among the most common complaints of people with long COVID, sometimes years after the infection itself. Researchers at the Medical College of Wisconsin used MRI to measure blood flow and blood vessel function in the brains of 60 people with long COVID, on average 60 years old and 2.7 years past their infection, and compared them with 61 matched healthy adults."
+   ],
+   [
+    "p",
+    "The long COVID group showed marked reductions in two things: cerebral blood flow, the amount of blood reaching brain tissue, and cerebrovascular reactivity, the ability of the brain’s blood vessels to widen when a region needs more oxygen. The deficits were concentrated in two networks: the default mode network, which is active during memory, reflection and mind-wandering, and the dorsal attention network, which directs focus toward what we are doing."
+   ],
+   [
+    "p",
+    "Those are not random targets. Both networks are tied to thinking skills, and both are among the systems that normally decline with age. The researchers say this raises the question of how COVID-19 interacts with the ordinary vascular ageing of the brain, and whether the infection may push vulnerable systems further along a path they were already on."
+   ],
+   [
+    "p",
+    "The scans matched what the participants experienced. People with long COVID scored significantly worse on standardised tests of attention and working memory, the short-term mental workspace used to hold and juggle information. The gap remained after accounting for age, sex and education."
+   ],
+   [
+    "p",
+    "One finding pointed in the opposite direction. In parts of the temporal lobes, the long COVID group showed increased vascular reactivity. The researchers interpret this as “regional compensatory vascular recruitment within affected networks,” which suggests the brain may be working harder in some areas to make up for reduced function elsewhere."
+   ],
+   [
+    "p",
+    "The study is led by Bria Fiebiger, a medical student at the Medical College of Wisconsin in Milwaukee, and was presented on November 29 at the Radiological Society of North America’s annual meeting in Chicago. The team says measuring blood flow and vascular reactivity with MRI offers a noninvasive way to identify people at risk early, before problems become entrenched."
+   ],
+   [
+    "p",
+    "For people living with long COVID, the findings support what many have reported for years: that brain fog has a measurable physical basis rather than being imagined or purely psychological. They do not point to a treatment yet. Steps that support blood vessel health in general, such as managing blood pressure, staying physically active within personal limits and not smoking, are sensible, but none has been tested for this problem. For more on how the brain’s plumbing affects thinking, see MIT’s work on how the brain clears waste during sleep and the new obesity definition and dementia risk ."
+   ],
+   [
+    "p",
+    "The study has clear limits. The summary released ahead of the meeting gives no figures for how large the reductions were, does not name the cognitive tests or scores, and does not report whether people with lower blood flow had worse test results. It is a snapshot at one point in time, so it cannot show whether the infection caused the changes or whether people with weaker brain blood vessels were more likely to develop long COVID. The participants were older adults, so the results may not apply to younger people with long COVID, and the work has not yet been published in a peer-reviewed journal."
+   ],
+   [
+    "p",
+    "Fiebiger B, et al. “MRI indicates link between long COVID and persistent brain dysfunction.” Presented at RSNA 2026, the annual meeting of the Radiological Society of North America, Chicago, November 29, 2026 (session S4-SSNR02-8)."
+   ],
+   [
+    "p",
+    "Summary: AuntMinnie RSNA 2026 preview"
    ]
   ]
  ],
@@ -24660,7 +24886,7 @@
   "https://krillion.io/",
   "Games",
   "https://krillion.io/og.png",
-  1797148085
+  1797151675
  ],
  [
   "Tiny Skies",
@@ -24669,7 +24895,7 @@
   "https://tinyskies.vercel.app/",
   "Games",
   "https://tinyskies.vercel.app/social-card.png?v=2",
-  1797148084
+  1797151673
  ],
  [
   "Slow Roads",
@@ -24678,7 +24904,7 @@
   "https://slowroads.io/",
   "Games",
   "https://slowroads.io/meta-winter-01.jpg",
-  1797148084
+  1797151673
  ],
  [
   "Polytrack",
@@ -24687,7 +24913,7 @@
   "https://www.kodub.com/apps/polytrack",
   "Games",
   "https://www.kodub.com/apps/polytrack/image",
-  1797148084
+  1797151673
  ],
  [
   "Terrain Rider",
@@ -24696,7 +24922,7 @@
   "https://terrainrider.com/",
   "Games",
   "https://terrainrider.com/products/terrain-rider/meta/og.png",
-  1797148084
+  1797151673
  ],
  [
   "Off Road Earth",
@@ -24705,7 +24931,7 @@
   "https://offroadearth.com/",
   "Games",
   "https://offroadearth.com/meta/og.png",
-  1797148084
+  1797151673
  ],
  [
   "Track Racer",
@@ -24714,7 +24940,7 @@
   "https://trackracer.io/",
   "Games",
   "https://trackracer.io/assets/brand/og-card.jpg",
-  1797148084
+  1797151673
  ],
  [
   "Forest",
@@ -24723,7 +24949,7 @@
   "https://grassworks.techredux.co/forest-demo",
   "Games",
   "https://grassworks.techredux.co/forest-demo/og-image.jpg",
-  1797148082
+  1797151671
  ],
  [
   "Roadster Thrust",
@@ -24732,7 +24958,7 @@
   "https://bkhan23544.github.io/roadster-thrust-lab/",
   "Games",
   "",
-  1797148082
+  1797151671
  ],
  [
   "Daily Trivia",
@@ -24741,7 +24967,7 @@
   "https://www.bored.com/arcade/daily-trivia/",
   "Games",
   "https://www.bored.com/arcade/daily-trivia/thumbnail.webp",
-  1797148082
+  1797151671
  ],
  [
   "History",
@@ -24750,7 +24976,7 @@
   "https://hisorty.app/",
   "Games",
   "https://hisorty.app/og.jpg",
-  1797148082
+  1797151671
  ],
  [
   "Type Fighter II",
@@ -24759,7 +24985,7 @@
   "https://typefighter2.com/",
   "Games",
   "https://typefighter2.com/releases/20261208T211120Z-9f8ff4517658-f36eae7c/assets/extras/social-card.png",
-  1797148082
+  1797151671
  ],
  [
   "Word Search Rush",
@@ -24768,34 +24994,7 @@
   "https://gamefinity.io/game/word-search-rush",
   "Games",
   "https://cdn.gamefinity.org/word-search-rush/media/048a9a2b7805629f/og.jpg",
-  1797148082
- ],
- [
-  "Cubicle Wreck",
-  "Cubicle Wreck",
-  "One small empty office and everything in it breaks. How big is your damage bill?",
-  "https://www.bored.com/arcade/cubicle-wreck/",
-  "Games",
-  "https://www.bored.com/arcade/cubicle-wreck/thumbnail.webp?v=2",
-  1797148081
- ],
- [
-  "Rage Pit",
-  "Rage Pit",
-  "Grab a sledgehammer, katana or frying pan and wreck a whole room. Free in your browser, no download.",
-  "https://ragepitgame.com/",
-  "Games",
-  "https://ragepitgame.com/opengraph-image?ba2d18bcf540821c",
-  1797148081
- ],
- [
-  "Firewood Chop",
-  "Firewood Chop",
-  "Split firewood in 3D — an interactive Three.js experience",
-  "https://screen.toys/firewood/",
-  "Games",
-  "",
-  1797148081
+  1797151671
  ],
  [
   "Elastic Man",
@@ -24804,7 +25003,7 @@
   "https://www.adultswim.com/etcetera/elastic-man",
   "Games",
   "https://i.cdn.turner.com/adultswim/big/img/2019/05/08/adult-swim.jpg",
-  1797148081
+  1797151670
  ],
  [
   "Nuke Simulation",
@@ -24813,7 +25012,7 @@
   "https://nukesimulation.com/",
   "Games",
   "https://nukesimulation.com/og-image.png",
-  1797148081
+  1797151670
  ],
  [
   "Glider",
@@ -24822,7 +25021,7 @@
   "https://glider.game/",
   "Games",
   "https://glider.game/social/glider-free-flight-v2.png",
-  1797148081
+  1797151670
  ],
  [
   "Quick Draw",
@@ -24831,61 +25030,7 @@
   "https://quickdraw.withgoogle.com/",
   "Games",
   "https://quickdraw.withgoogle.com/static/shareimg.png",
-  1797148081
- ],
- [
-  "Wobble Tower",
-  "Wobble Tower",
-  "Drop blocks from a swinging crane and stack them as high as you can. Real physics means the tower wobbles, sways in the wind and can topple. How many metres can you reach?",
-  "https://www.bored.com/arcade/wobble-tower/",
-  "Games",
-  "https://www.bored.com/arcade/wobble-tower/thumbnail.webp",
-  1797148080
- ],
- [
-  "Pour Point",
-  "Pour Point",
-  "Hold to pour, let go to stop, and make the surface settle right on the line. Ten pours a day from a glass of water to a swimming pool, scored out of 1,000.",
-  "https://www.bored.com/arcade/pour-point/",
-  "Games",
-  "https://www.bored.com/arcade/pour-point/thumbnail.webp",
-  1797148080
- ],
- [
-  "Tennis",
-  "Tennis",
-  "A colorful paddle game with a ladder of five bots, power shots off the paddle tip and a daily rally to share. Free, no download.",
-  "https://www.bored.com/arcade/tennis/",
-  "Games",
-  "https://www.bored.com/arcade/tennis/thumbnail.webp",
-  1797148080
- ],
- [
-  "Sty Scraper",
-  "Sty Scraper",
-  "Build a tower of junk and rise high above the muck!",
-  "https://vole.wtf/styscraper/",
-  "Games",
-  "https://vole.wtf/styscraper/social.jpg",
-  1797148080
- ],
- [
-  "Stack Slice",
-  "Stack Slice",
-  "Drop sliding blocks to build the tallest tower you can. Overhang gets sliced off and the next block shrinks. Nail the centre for a perfect and chain a combo.",
-  "https://www.bored.com/arcade/stack-slice/",
-  "Games",
-  "https://www.bored.com/arcade/stack-slice/thumbnail.webp",
-  1797148080
- ],
- [
-  "Penga",
-  "Penga",
-  "How many penguins can you save from the royal tyrant?",
-  "https://vole.wtf/penga/",
-  "Games",
-  "https://vole.wtf/penga/social.jpg?v=2",
-  1797148080
+  1797151670
  ],
  [
   "One Stroke",
@@ -24894,7 +25039,70 @@
   "https://gamefinity.io/game/one-stroke",
   "Games",
   "https://cdn.gamefinity.org/one-stroke/media/d9855361c3193e16/og.jpg",
-  1797148080
+  1797151669
+ ],
+ [
+  "Cubicle Wreck",
+  "Cubicle Wreck",
+  "One small empty office and everything in it breaks. How big is your damage bill?",
+  "https://www.bored.com/arcade/cubicle-wreck/",
+  "Games",
+  "https://www.bored.com/arcade/cubicle-wreck/thumbnail.webp?v=2",
+  1797151669
+ ],
+ [
+  "Rage Pit",
+  "Rage Pit",
+  "Grab a sledgehammer, katana or frying pan and wreck a whole room. Free in your browser, no download.",
+  "https://ragepitgame.com/",
+  "Games",
+  "https://ragepitgame.com/opengraph-image?ba2d18bcf540821c",
+  1797151669
+ ],
+ [
+  "Firewood Chop",
+  "Firewood Chop",
+  "Split firewood in 3D — an interactive Three.js experience",
+  "https://screen.toys/firewood/",
+  "Games",
+  "",
+  1797151669
+ ],
+ [
+  "Tennis",
+  "Tennis",
+  "A colorful paddle game with a ladder of five bots, power shots off the paddle tip and a daily rally to share. Free, no download.",
+  "https://www.bored.com/arcade/tennis/",
+  "Games",
+  "https://www.bored.com/arcade/tennis/thumbnail.webp",
+  1797151668
+ ],
+ [
+  "Sty Scraper",
+  "Sty Scraper",
+  "Build a tower of junk and rise high above the muck!",
+  "https://vole.wtf/styscraper/",
+  "Games",
+  "https://vole.wtf/styscraper/social.jpg",
+  1797151668
+ ],
+ [
+  "Stack Slice",
+  "Stack Slice",
+  "Drop sliding blocks to build the tallest tower you can. Overhang gets sliced off and the next block shrinks. Nail the centre for a perfect and chain a combo.",
+  "https://www.bored.com/arcade/stack-slice/",
+  "Games",
+  "https://www.bored.com/arcade/stack-slice/thumbnail.webp",
+  1797151668
+ ],
+ [
+  "Penga",
+  "Penga",
+  "How many penguins can you save from the royal tyrant?",
+  "https://vole.wtf/penga/",
+  "Games",
+  "https://vole.wtf/penga/social.jpg?v=2",
+  1797151668
  ],
  [
   "Spend Elon’s Money",
@@ -24903,7 +25111,7 @@
   "https://neal.fun/spend-elon/",
   "Games",
   "",
-  1797148079
+  1797151667
  ],
  [
   "Battle Draw",
@@ -24912,7 +25120,25 @@
   "https://neal.fun/battle-draw/",
   "Games",
   "",
-  1797148079
+  1797151667
+ ],
+ [
+  "Wobble Tower",
+  "Wobble Tower",
+  "Drop blocks from a swinging crane and stack them as high as you can. Real physics means the tower wobbles, sways in the wind and can topple. How many metres can you reach?",
+  "https://www.bored.com/arcade/wobble-tower/",
+  "Games",
+  "https://www.bored.com/arcade/wobble-tower/thumbnail.webp",
+  1797151667
+ ],
+ [
+  "Pour Point",
+  "Pour Point",
+  "Hold to pour, let go to stop, and make the surface settle right on the line. Ten pours a day from a glass of water to a swimming pool, scored out of 1,000.",
+  "https://www.bored.com/arcade/pour-point/",
+  "Games",
+  "https://www.bored.com/arcade/pour-point/thumbnail.webp",
+  1797151667
  ],
  [
   "Bandcamp Daily",
