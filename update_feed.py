@@ -55,6 +55,25 @@ MAX_AGE_DAYS = 30  # stories older than this are dropped (undated ones are kept)
 READER_BONUS = 96 * 3600  # a story with a Reader view counts as this much newer when ranking
 SEARCH_MAX = 12   # at most this many 'Search:' topic stories per category (they never have Reader text), so real sites fill the rest
 SEARCH_IDS = set()  # id() of every story that came from a Search: topic
+TOPIC_KEEP = 2    # newest stories kept for each followed person/topic, on top of the per-category limit, so topics always have something to show
+TOPIC_IDS = {}    # id() of a kept topic story -> the topic it came from (written to s/topics.json for the app)
+TOPIC_NOISE = re.compile(r"\b(guitar|lessons?|tutorials?|chords?|tabs|how to play|beginners?|karaoke|reaction|net worth|betting|odds|fantasy|career statistics|video highlights)\b", re.I)
+
+def _plain(t):
+    import unicodedata
+    return re.sub(r"\s+", " ", unicodedata.normalize("NFKD", t or "").encode("ascii", "ignore").decode().lower()).strip()
+
+def topic_ok(story, topic):
+    """A story found by a followed-topic search must really be about it: the name is in the title or summary,
+    it isn't a lesson/stats/betting page, and it isn't a pasted list of several headlines."""
+    title = story[1] or ""
+    if TOPIC_NOISE.search(title) or title.count(" | ") >= 2:
+        return False
+    name = _plain(topic)
+    if not name:
+        return True
+    return re.search(r"(?<![a-z0-9])" + re.escape(name) + r"(?![a-z0-9])", _plain(title + " " + (story[2] or ""))) is not None
+
 MAX_PER_SITE = 4  # first pass: at most this many per site (Reader stories get 3 extra), so one busy site can't take over
 FIX_NAMES = {"Hi-Frctose Magazine": "Hi-Fructose Magazine"}   # typos in config.json names
 FIX_QUERIES = {"athanasius kirche": "Athanasius Kircher", "harry partc": "Harry Partch", "michael chrichton": "Michael Crichton"}
@@ -472,6 +491,17 @@ def pick(stories):
                 break
             if s not in chosen:
                 chosen.append(s)
+        if cat != GAMES_CAT:   # topic lane: every followed topic keeps its newest few stories even when real sites fill the category
+            per = {}
+            for s in chosen:
+                t = TOPIC_IDS.get(id(s))
+                if t:
+                    per[t] = per.get(t, 0) + 1
+            for s in pool:
+                t = TOPIC_IDS.get(id(s))
+                if t and per.get(t, 0) < TOPIC_KEEP and s not in chosen:
+                    chosen.append(s)
+                    per[t] = per.get(t, 0) + 1
         chosen = [s for s in ser if s[4] == cat] + chosen
         final += sorted(chosen, key=lambda s: -s[6])
     return final
@@ -1110,6 +1140,11 @@ def main():
                     s[1], s[0] = m.group(1), m.group(2).strip()
                     if s[2].startswith(s[1]):
                         s[2] = "Tap the button below for the full story."
+        if name.startswith("Search: "):
+            tq = name[len("Search: "):]
+            got = [g for g in got if topic_ok(g, tq)]
+            for g in got:
+                TOPIC_IDS[id(g)] = tq
         if name.lower().startswith("deviantart"):
             # tag feeds are full of auctions, adoptables, commissions and mature posts: keep plain artwork only
             bad = re.compile(r"auction|adoptable|\badopt\b|commission|paypal|\bsb:|\bbids?\b|autobuy|nsfw|nude|18\+|mature|for sale|\bytp\b|\bpoints?\b|ko-?fi|patreon", re.I)
@@ -1148,6 +1183,11 @@ def main():
     if len(final) >= 20:
         json.dump(final, open("stories.json", "w"), ensure_ascii=False, indent=1)
         print("wrote", len(final))
+        try:   # which stories came from a followed person/topic (the app uses this for its "wildcard" slots)
+            json.dump({x[3]: TOPIC_IDS[id(x)] for x in final if id(x) in TOPIC_IDS}, open(os.path.join("s", "topics.json"), "w"), ensure_ascii=False)
+            print("topic stories:", sum(1 for x in final if id(x) in TOPIC_IDS))
+        except Exception as ex:
+            print("topic list failed:", ex)
         try:
             write_share_pages(final)
         except Exception as ex:
