@@ -459,7 +459,7 @@ body.gaming #oglow{display:none}
 </style>
 <div id="uov" aria-hidden="true"><div id="ush" role="dialog" aria-label="My feed"><div id="uhd"><b>My feed</b><button id="ucx" type="button" aria-label="Close">&#10005;</button></div>
 <div id="ubd">
-<div id="uqz"><div><b>Pop quizzes</b><small>Quiz after you finish reading a story. Passing one levels you up.</small></div><button id="uqzb" type="button" role="switch" aria-checked="false" aria-label="Pop quizzes"></button></div>
+<div id="uqz"><div><b>Pop quizzes</b><small>Quiz after you finish reading a story. Pass one, or pop every bubble on a sheet, to level up.</small></div><button id="uqzb" type="button" role="switch" aria-checked="false" aria-label="Pop quizzes"></button></div>
 <details id="ud1"><summary>My categories <i id="ucn">0/3</i></summary><div class="uin"><div id="ucl2"></div><button id="uadc" type="button" class="uadd">+ Add a category</button><small>Up to 3. Each one gets its own pill next to Games and bubbles in the colour you pick.</small></div></details>
 <details id="ud2"><summary>My feed sources <i id="usn">0/8</i></summary><div class="uin"><div id="usl"></div><div id="unocat"><small>Add a category first.</small></div><div id="uadsw"><input id="uname" placeholder="Title (optional), e.g. Easy Guitar Lessons" maxlength="40" autocomplete="off"><input id="uurl" placeholder="Site or feed address (https://&hellip;)" inputmode="url" autocapitalize="off" autocomplete="off"><select id="ucat"></select><button id="uads" type="button" class="uadd">Add source</button></div><small>Paste a site&rsquo;s home page or its feed. Pick one of your categories or a built-in one (Art, Entertainment&hellip;). Up to 8 sources.</small></div></details>
 <details id="ud2b"><summary>Topics &amp; people <i id="utn">0/6</i></summary><div class="uin"><div id="utl"></div><div id="utno"><small>Add a category first.</small></div><div id="utw"><input id="utq" placeholder="Name or topic, e.g. David Lynch" maxlength="40" autocapitalize="off" autocomplete="off"><select id="utc"></select><button id="uadt" type="button" class="uadd">Add topic</button></div><small>Each update searches the news for this and adds the latest stories to that category. Up to 6.</small></div></details>
@@ -827,14 +827,15 @@ function restorePop(){let a=[];/* every launch starts on a fresh sheet; progress
 function makeAch(){let n=getSheets()+1;
  if(lvlOf(n)>=20&&getPres()<RK.length){const pr=getPres()+1;return{promo:true,rank:pr,lvl:1,n:0,commit(){try{localStorage.setItem('ptf_prestige',String(pr));localStorage.setItem('ptf_sheets_cleared','0')}catch(e){}sheetsMem=0}}}
  return{lvl:lvlOf(n),n,commit(){sheetsMem=n;try{localStorage.setItem('ptf_sheets_cleared',String(n))}catch(e){}}}}
-function sheetDone(){popIdx=[];savePop()}
+function sheetDone(){popIdx=[];savePop();/* clearing every bubble on a sheet earns a level-up, quizzes on or off */const a=makeAch();a.src='sheet';a.commit();pendingAch=a}
 function showAch(a){gmode=null;renderRank();$('achov').classList.toggle('pr',!!a.promo);
  if(a.promo){const r=RK[a.rank-1];$('attl').textContent='PROMOTION!';$('ayes').style.display='none';document.querySelector('#achcard .trophy').innerHTML=rkI(a.rank,92);
   $('ark').style.display='';$('ark').textContent='RANK '+a.rank+' OF '+RK.length;$('avl').textContent=r[1].toUpperCase();$('avl').classList.add('sm');$('aok').textContent='Salute!';
   $('apt').textContent='You beat Level 20, a true Pop Deity! Your levels reset to Level 1, but your rank stays. '+r[2]+(a.rank===RK.length?' You hold the highest rank.':'');
   $('achov').classList.add('show');return}$('attl').textContent='Achievement Unlocked!';$('ayes').style.display='none';document.querySelector('#achcard .trophy').innerHTML='&#127942;';$('ark').style.display='';$('aok').textContent='Keep Popping';$('avl').classList.remove('sm');$('avl').textContent='LEVEL '+a.lvl;$('ark').textContent=RANKS[a.lvl-1];
  const up=LT.indexOf(a.n)>=0;
- $('apt').textContent=a.lvl>=20?(up?'Maximum level reached. You are a legend.':'Another quiz passed. Still a Pop Deity.'):(up?'Quiz passed! Next rank: '+RANKS[a.lvl]+'.':'Quiz passed! '+(LT[a.lvl]-a.n)+' more to reach '+RANKS[a.lvl]+'.');
+ const why=a.src==='sheet'?'Sheet cleared!':'Quiz passed!';
+ $('apt').textContent=a.lvl>=20?(up?'Maximum level reached. You are a legend.':(a.src==='sheet'?'Another sheet cleared.':'Another quiz passed.')+' Still a Pop Deity.'):(up?why+' Next rank: '+RANKS[a.lvl]+'.':why+' '+(LT[a.lvl]-a.n)+' more to reach '+RANKS[a.lvl]+'.');
  $('achov').classList.add('show')}
 /* ===== pop quiz: 3 fill-in-the-blank questions built from stories read in the Reader ===== */
 const QSTOP=new Set('The A An This That These Those It Its In On At For From With By As And But Or If When While After Before During Although However Because Since He She They We You I His Her Their Our Your There Here What Who Which Where Why How Some Many Most More Such Both Each One Two Three New Other Also Still Even Only Just Then Now Not No Yes So To Of Is Was Were Are Be Has Have Had Do Does Did Can Could Will Would Should May Might Mr Mrs Ms Dr St'.split(' '));
@@ -877,7 +878,7 @@ function qzMake(avoid,only){
 let QZ=null;
 let QZbusy=false,QD=[];try{QD=JSON.parse(localStorage.getItem('ptf_qzdone')||'[]');if(!Array.isArray(QD))QD=[]}catch(e){QD=[]}
 function qzMarkDone(u){if(!u||QD.includes(u))return;QD.push(u);if(QD.length>500)QD=QD.slice(-500);try{localStorage.setItem('ptf_qzdone',JSON.stringify(QD))}catch(e){}}
-/* quiz for one article the player finished reading; passing it is the only way to level up */
+/* quiz for one article the player finished reading; passing it levels up (so does clearing a sheet) */
 function qzOn(){try{return localStorage.getItem('ptf_quiz')==='1'}catch(e){return false}}
 function qzTog(){const on=!qzOn();try{localStorage.setItem('ptf_quiz',on?'1':'0')}catch(e){}$('uqzb').setAttribute('aria-checked',String(on));clk()}
 $('uqzb').setAttribute('aria-checked',String(qzOn()));$('uqz').addEventListener('click',qzTog);
