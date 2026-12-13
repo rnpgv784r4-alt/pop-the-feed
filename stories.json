@@ -1,8 +1,17 @@
 [
  [
   "Stereogum",
+  "SNL: Slayyyter Attempts Cleaned-Up “Crank” Lyrics, Mick Jagger Plays Jesus’ Grandma",
+  "Last night’s SNL was hosted by Robert De Niro, with Slayyyter as musical guest. It was De Niro’s fourth time hosting, though he’s made several cameos as special counsel Robert Mueller in…",
+  "https://stereogum.com/2539553/snl-slayyyter-attempts-cleaned-up-crank-lyrics-mick-jagger-plays-jesus-grandma/news/",
+  "Art",
+  "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/image-hd-3.jpg?w=564",
+  1797196695
+ ],
+ [
+  "Stereogum",
   "Bruce Springsteen, Mick Jagger, Michael Stipe, Trey Anastasio, & More Play NYC Club Show With Chad Smith &…",
-  "Red Hot Chili Peppers drummer Chad Smith and producer Andrew Watt have an ever-evolving supergroup called the Smith & Watt Steakhouse. For the past couple of years, they’ve played the…",
+  "Red Hot Chili Peppers drummer Chad Smith and producer Andrew Watt have an ever-evolving supergroup called Smith & Watt Steakhouse. For the past couple of years, they’ve played the holiday…",
   "https://stereogum.com/2539483/bruce-springsteen-mick-jagger-michael-stipe-trey-anastasio-more-play-nyc-club-show-with-chad-smith-andrew-watt/news/",
   "Art",
   "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/5-PC_-DannyClinch__15053_SmithandWatt_IrvingPlaza_2026_L1007724.jpg?w=564",
@@ -453,6 +462,15 @@
   "Art",
   "https://calirb.com/wp-content/uploads/2026/10/Sleeping-Beauties.jpg",
   1797159513
+ ],
+ [
+  "The Observer",
+  "DJ Shadow: ‘I longed to be more than I was supposed to be’",
+  "As he prepares to celebrate 30 years of his seminal album Endtroducing with the BBC Symphony Orchestra, DJ Shadow opens up about the challenging childhood that shaped it",
+  "https://observer.co.uk/culture/interviews/article/dj-shadow-i-longed-to-be-more-than-i-was-supposed-to-be",
+  "Art",
+  "https://cdn.slowdownwiseup.co.uk/media/original_images/WEB-3_872031793c589a2215fca072c56e394c09f621b5_1.jpg",
+  1797152256
  ],
  [
   "DailyArt Magazine",
@@ -1238,15 +1256,6 @@
   1797055200
  ],
  [
-  "The Observer",
-  "DJ Shadow: ‘I longed to be more than I was supposed to be’",
-  "As he prepares to celebrate 30 years of his seminal album Endtroducing with the BBC Symphony Orchestra, DJ Shadow opens up about the challenging childhood that shaped it",
-  "https://observer.co.uk/culture/interviews/article/dj-shadow-i-longed-to-be-more-than-i-was-supposed-to-be",
-  "Art",
-  "https://cdn.slowdownwiseup.co.uk/media/original_images/WEB-3_872031793c589a2215fca072c56e394c09f621b5_1.jpg",
-  1797051804
- ],
- [
   "A Closer Listen",
   "ACL 2026 ~ Top Ten Drone",
   "One can feel the darkness in these releases, whose themes range from commentaries on war and famine to indictments of the response. The drone genre is no stranger to darkness; in fact…",
@@ -1679,15 +1688,6 @@
     ""
    ]
   ]
- ],
- [
-  "Stereogum",
-  "The 5 Best Songs Of The Week",
-  "Every week the Stereogum staff chooses the five best new songs of the week. The eligibility period begins and ends Thursdays right before midnight. You can hear this week’s picks below and…",
-  "https://stereogum.com/2534891/the-5-best-songs-of-the-week-655/lists/the-5-best-songs-of-the-week/",
-  "Art",
-  "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/5best_81cf5f.jpeg?w=564",
-  1797018652
  ],
  [
   "news.artnet.com",
@@ -3597,7 +3597,7 @@
   "By Andy Smith with photo descriptions by Ashley Suszczynski ABOVE: SCHIACHPERCHT, Zell Am See, Salzburg Region, Austria These shaggy monsters actually aren’t Krampus at all. They’re…",
   "https://hifructose.com/2026/12/09/winter-is-coming-ashley-suszczynski-documents-the-ancient-masked-traditions-of-europe/",
   "Art",
-  "",
+  "https://hifructose.com/wp-content/uploads/2023/10/hi-fructose-logo-fancy.png",
   1796846507
  ],
  [
@@ -5180,7 +5180,7 @@
   "Through bursting spines, electric nerves, and scrotums shaped like seed pods, it seems French outsider artist Stéphane Blanquet enjoys getting under our skins. His work is hyper-focused on…",
   "https://hifructose.com/2026/12/03/outsider-artist-stephane-blanquet-gets-under-our-skin/",
   "Art",
-  "",
+  "https://hifructose.com/wp-content/uploads/2023/10/hi-fructose-logo-fancy.png",
   1796338341
  ],
  [
@@ -5751,7 +5751,7 @@
   "https://www.youtube.com/watch?v=XnvrJJPEmbo",
   "Entertainment",
   "https://i.ytimg.com/vi/XnvrJJPEmbo/hqdefault.jpg",
-  1797194917,
+  1797198507,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5768,7 +5768,7 @@
   "https://www.youtube.com/watch?v=YyPJDVQ4Cu8",
   "Entertainment",
   "https://i.ytimg.com/vi/YyPJDVQ4Cu8/hqdefault.jpg",
-  1797194916,
+  1797198506,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5785,7 +5785,7 @@
   "https://www.youtube.com/watch?v=3JoKXPO2-L8",
   "Entertainment",
   "https://i.ytimg.com/vi/3JoKXPO2-L8/hqdefault.jpg",
-  1797194915,
+  1797198505,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5802,7 +5802,7 @@
   "https://www.youtube.com/watch?v=X74TQ1UMLxo",
   "Entertainment",
   "https://i.ytimg.com/vi/X74TQ1UMLxo/hqdefault.jpg",
-  1797194914,
+  1797198504,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5819,7 +5819,7 @@
   "https://www.youtube.com/watch?v=PyFx4kS7xJM",
   "Entertainment",
   "https://i.ytimg.com/vi/PyFx4kS7xJM/hqdefault.jpg",
-  1797194913,
+  1797198503,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5836,7 +5836,7 @@
   "https://www.youtube.com/watch?v=phsorPotl5Q",
   "Entertainment",
   "https://i.ytimg.com/vi/phsorPotl5Q/hqdefault.jpg",
-  1797194912,
+  1797198502,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5853,7 +5853,7 @@
   "https://www.youtube.com/watch?v=Q5itZPTiZ9g",
   "Entertainment",
   "https://i.ytimg.com/vi/Q5itZPTiZ9g/hqdefault.jpg",
-  1797194911,
+  1797198501,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5870,7 +5870,7 @@
   "https://www.youtube.com/watch?v=HWhRBA-BKFA",
   "Entertainment",
   "https://i.ytimg.com/vi/HWhRBA-BKFA/hqdefault.jpg",
-  1797194910,
+  1797198500,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5887,7 +5887,7 @@
   "https://www.youtube.com/watch?v=U_17EqTHUIo",
   "Entertainment",
   "https://i.ytimg.com/vi/U_17EqTHUIo/hqdefault.jpg",
-  1797194909,
+  1797198499,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5904,7 +5904,7 @@
   "https://www.youtube.com/watch?v=a8Tb2k8AuDQ",
   "Entertainment",
   "https://i.ytimg.com/vi/a8Tb2k8AuDQ/hqdefault.jpg",
-  1797194908,
+  1797198498,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5921,7 +5921,7 @@
   "https://www.youtube.com/watch?v=UJiI0eHQRnk",
   "Entertainment",
   "https://i.ytimg.com/vi/UJiI0eHQRnk/hqdefault.jpg",
-  1797194907,
+  1797198497,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5938,7 +5938,7 @@
   "https://www.youtube.com/watch?v=Jov6TZ7U-Pw",
   "Entertainment",
   "https://i.ytimg.com/vi/Jov6TZ7U-Pw/hqdefault.jpg",
-  1797194906,
+  1797198496,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5955,7 +5955,7 @@
   "https://www.youtube.com/watch?v=ZdLlMyEO-Sw",
   "Entertainment",
   "https://i.ytimg.com/vi/ZdLlMyEO-Sw/hqdefault.jpg",
-  1797194905,
+  1797198495,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5972,7 +5972,7 @@
   "https://www.youtube.com/watch?v=6BlDivAdYio",
   "Entertainment",
   "https://i.ytimg.com/vi/6BlDivAdYio/hqdefault.jpg",
-  1797194904,
+  1797198494,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5989,7 +5989,7 @@
   "https://www.youtube.com/watch?v=LIrT4MTo7Nc",
   "Entertainment",
   "https://i.ytimg.com/vi/LIrT4MTo7Nc/hqdefault.jpg",
-  1797194903,
+  1797198493,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6006,7 +6006,7 @@
   "https://www.youtube.com/watch?v=JMIa7AyBKX4",
   "Entertainment",
   "https://i.ytimg.com/vi/JMIa7AyBKX4/hqdefault.jpg",
-  1797194902,
+  1797198492,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6023,7 +6023,7 @@
   "https://www.youtube.com/watch?v=kW7nT6nctVo",
   "Entertainment",
   "https://i.ytimg.com/vi/kW7nT6nctVo/hqdefault.jpg",
-  1797194901,
+  1797198491,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6040,7 +6040,7 @@
   "https://www.youtube.com/watch?v=dd-Fy3LHJF8",
   "Entertainment",
   "https://i.ytimg.com/vi/dd-Fy3LHJF8/hqdefault.jpg",
-  1797194900,
+  1797198490,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6057,7 +6057,7 @@
   "https://www.youtube.com/watch?v=vMhZnI1N7OA",
   "Entertainment",
   "https://i.ytimg.com/vi/vMhZnI1N7OA/hqdefault.jpg",
-  1797194899,
+  1797198489,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6074,7 +6074,7 @@
   "https://www.youtube.com/watch?v=wLn1jEQqEMc",
   "Entertainment",
   "https://i.ytimg.com/vi/wLn1jEQqEMc/hqdefault.jpg",
-  1797194898,
+  1797198488,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6091,7 +6091,7 @@
   "https://www.youtube.com/watch?v=Xqwu0Wx4fIQ",
   "Entertainment",
   "https://i.ytimg.com/vi/Xqwu0Wx4fIQ/hqdefault.jpg",
-  1797194897,
+  1797198487,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6108,7 +6108,7 @@
   "https://www.youtube.com/watch?v=59F4FJU6gBE",
   "Entertainment",
   "https://i.ytimg.com/vi/59F4FJU6gBE/hqdefault.jpg",
-  1797194896,
+  1797198486,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6125,7 +6125,7 @@
   "https://www.youtube.com/watch?v=O4j-ZA9kYFI",
   "Entertainment",
   "https://i.ytimg.com/vi/O4j-ZA9kYFI/hqdefault.jpg",
-  1797194895,
+  1797198485,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6142,7 +6142,7 @@
   "https://www.youtube.com/watch?v=usbzVo8lxB0",
   "Entertainment",
   "https://i.ytimg.com/vi/usbzVo8lxB0/hqdefault.jpg",
-  1797194894,
+  1797198484,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6159,7 +6159,7 @@
   "https://www.youtube.com/watch?v=HRs0vrCm84M",
   "Entertainment",
   "https://i.ytimg.com/vi/HRs0vrCm84M/hqdefault.jpg",
-  1797194893,
+  1797198483,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6176,7 +6176,7 @@
   "https://www.youtube.com/watch?v=hCXm09-UCbU",
   "Entertainment",
   "https://i.ytimg.com/vi/hCXm09-UCbU/hqdefault.jpg",
-  1797194892,
+  1797198482,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6193,7 +6193,7 @@
   "https://www.youtube.com/watch?v=qeWiAHSG5E4",
   "Entertainment",
   "https://i.ytimg.com/vi/qeWiAHSG5E4/hqdefault.jpg",
-  1797194891,
+  1797198481,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6210,7 +6210,7 @@
   "https://www.youtube.com/watch?v=cJsKLFrBug4",
   "Entertainment",
   "https://i.ytimg.com/vi/cJsKLFrBug4/hqdefault.jpg",
-  1797194890,
+  1797198480,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6227,7 +6227,7 @@
   "https://www.youtube.com/watch?v=F8qnptkH2Ao",
   "Entertainment",
   "https://i.ytimg.com/vi/F8qnptkH2Ao/hqdefault.jpg",
-  1797194889,
+  1797198479,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6244,7 +6244,7 @@
   "https://www.youtube.com/watch?v=PM3joQKKxvU",
   "Entertainment",
   "https://i.ytimg.com/vi/PM3joQKKxvU/hqdefault.jpg",
-  1797194888,
+  1797198478,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6261,7 +6261,7 @@
   "https://www.youtube.com/watch?v=WisjwmQHPRQ",
   "Entertainment",
   "https://i.ytimg.com/vi/WisjwmQHPRQ/hqdefault.jpg",
-  1797194887,
+  1797198477,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6278,7 +6278,7 @@
   "https://www.youtube.com/watch?v=XfOEPajh0do",
   "Entertainment",
   "https://i.ytimg.com/vi/XfOEPajh0do/hqdefault.jpg",
-  1797194886,
+  1797198476,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6295,7 +6295,7 @@
   "https://www.youtube.com/watch?v=3lHMtaawQaQ",
   "Entertainment",
   "https://i.ytimg.com/vi/3lHMtaawQaQ/hqdefault.jpg",
-  1797194885,
+  1797198475,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6312,7 +6312,7 @@
   "https://www.youtube.com/watch?v=RGqhSRTqsr8",
   "Entertainment",
   "https://i.ytimg.com/vi/RGqhSRTqsr8/hqdefault.jpg",
-  1797194884,
+  1797198474,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6329,7 +6329,7 @@
   "https://www.youtube.com/watch?v=s-z5x2aEOhk",
   "Entertainment",
   "https://i.ytimg.com/vi/s-z5x2aEOhk/hqdefault.jpg",
-  1797194883,
+  1797198473,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6346,7 +6346,7 @@
   "https://www.youtube.com/watch?v=xVVVQjaD-pg",
   "Entertainment",
   "https://i.ytimg.com/vi/xVVVQjaD-pg/hqdefault.jpg",
-  1797194882,
+  1797198472,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6363,7 +6363,7 @@
   "https://www.youtube.com/watch?v=50kEuC0Z4Ew",
   "Entertainment",
   "https://i.ytimg.com/vi/50kEuC0Z4Ew/hqdefault.jpg",
-  1797194881,
+  1797198471,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6380,7 +6380,7 @@
   "https://www.youtube.com/watch?v=wttTpvO69_o",
   "Entertainment",
   "https://i.ytimg.com/vi/wttTpvO69_o/hqdefault.jpg",
-  1797194880,
+  1797198470,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6397,7 +6397,7 @@
   "https://www.youtube.com/watch?v=xISu9LHKWoc",
   "Entertainment",
   "https://i.ytimg.com/vi/xISu9LHKWoc/hqdefault.jpg",
-  1797194879,
+  1797198469,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6414,7 +6414,7 @@
   "https://www.youtube.com/watch?v=B1AdQ_xsb_s",
   "Entertainment",
   "https://i.ytimg.com/vi/B1AdQ_xsb_s/hqdefault.jpg",
-  1797194878,
+  1797198468,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6431,7 +6431,7 @@
   "https://www.youtube.com/watch?v=-BqjW45mKKo",
   "Entertainment",
   "https://i.ytimg.com/vi/-BqjW45mKKo/hqdefault.jpg",
-  1797194877,
+  1797198467,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6448,7 +6448,7 @@
   "https://www.youtube.com/watch?v=K1BmX19R92w",
   "Entertainment",
   "https://i.ytimg.com/vi/K1BmX19R92w/hqdefault.jpg",
-  1797194876,
+  1797198466,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6465,7 +6465,7 @@
   "https://www.youtube.com/watch?v=0DzwXhkBmz8",
   "Entertainment",
   "https://i.ytimg.com/vi/0DzwXhkBmz8/hqdefault.jpg",
-  1797194875,
+  1797198465,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6482,7 +6482,7 @@
   "https://www.youtube.com/watch?v=AKg5aGAyysM",
   "Entertainment",
   "https://i.ytimg.com/vi/AKg5aGAyysM/hqdefault.jpg",
-  1797194874,
+  1797198464,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6499,7 +6499,7 @@
   "https://www.youtube.com/watch?v=Q-1ECtFffiY",
   "Entertainment",
   "https://i.ytimg.com/vi/Q-1ECtFffiY/hqdefault.jpg",
-  1797194873,
+  1797198463,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6516,7 +6516,7 @@
   "https://www.youtube.com/watch?v=O12DwVf556w",
   "Entertainment",
   "https://i.ytimg.com/vi/O12DwVf556w/hqdefault.jpg",
-  1797194872,
+  1797198462,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6533,7 +6533,7 @@
   "https://www.youtube.com/watch?v=QKLj6Ar4Gl4",
   "Entertainment",
   "https://i.ytimg.com/vi/QKLj6Ar4Gl4/hqdefault.jpg",
-  1797194871,
+  1797198461,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6550,7 +6550,7 @@
   "https://www.youtube.com/watch?v=8lV50bsFOos",
   "Entertainment",
   "https://i.ytimg.com/vi/8lV50bsFOos/hqdefault.jpg",
-  1797194870,
+  1797198460,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6567,7 +6567,7 @@
   "https://www.youtube.com/watch?v=OAuHBJ9o21w",
   "Entertainment",
   "https://i.ytimg.com/vi/OAuHBJ9o21w/hqdefault.jpg",
-  1797194869,
+  1797198459,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6584,7 +6584,7 @@
   "https://www.youtube.com/watch?v=bcko474BLTk",
   "Entertainment",
   "https://i.ytimg.com/vi/bcko474BLTk/hqdefault.jpg",
-  1797194868,
+  1797198458,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6601,7 +6601,7 @@
   "https://www.youtube.com/watch?v=MP7pMT6gUgA",
   "Entertainment",
   "https://i.ytimg.com/vi/MP7pMT6gUgA/hqdefault.jpg",
-  1797194867,
+  1797198457,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6618,7 +6618,7 @@
   "https://www.youtube.com/watch?v=qdes2934cKY",
   "Entertainment",
   "https://i.ytimg.com/vi/qdes2934cKY/hqdefault.jpg",
-  1797194866,
+  1797198456,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6635,7 +6635,7 @@
   "https://www.youtube.com/watch?v=m9uVpV8LK10",
   "Entertainment",
   "https://i.ytimg.com/vi/m9uVpV8LK10/hqdefault.jpg",
-  1797194865,
+  1797198455,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6652,7 +6652,7 @@
   "https://www.youtube.com/watch?v=RMkj6tD4wM8",
   "Entertainment",
   "https://i.ytimg.com/vi/RMkj6tD4wM8/hqdefault.jpg",
-  1797194864,
+  1797198454,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6669,7 +6669,7 @@
   "https://www.youtube.com/watch?v=gdXSqg_wORQ",
   "Entertainment",
   "https://i.ytimg.com/vi/gdXSqg_wORQ/hqdefault.jpg",
-  1797194863,
+  1797198453,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6686,7 +6686,7 @@
   "https://www.youtube.com/watch?v=ijkAF_UvhJA",
   "Entertainment",
   "https://i.ytimg.com/vi/ijkAF_UvhJA/hqdefault.jpg",
-  1797194862,
+  1797198452,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6703,7 +6703,7 @@
   "https://www.youtube.com/watch?v=EPz7GHCPdV8",
   "Entertainment",
   "https://i.ytimg.com/vi/EPz7GHCPdV8/hqdefault.jpg",
-  1797194861,
+  1797198451,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6720,7 +6720,7 @@
   "https://www.youtube.com/watch?v=a_akK7Nr9qY",
   "Entertainment",
   "https://i.ytimg.com/vi/a_akK7Nr9qY/hqdefault.jpg",
-  1797194860,
+  1797198450,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6737,7 +6737,7 @@
   "https://www.youtube.com/watch?v=zB2LCAhkx0g",
   "Entertainment",
   "https://i.ytimg.com/vi/zB2LCAhkx0g/hqdefault.jpg",
-  1797194859,
+  1797198449,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6754,7 +6754,7 @@
   "https://www.youtube.com/watch?v=KBbFNoyJA48",
   "Entertainment",
   "https://i.ytimg.com/vi/KBbFNoyJA48/hqdefault.jpg",
-  1797194858,
+  1797198448,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6771,7 +6771,7 @@
   "https://www.youtube.com/watch?v=YKlNJGiCLNs",
   "Entertainment",
   "https://i.ytimg.com/vi/YKlNJGiCLNs/hqdefault.jpg",
-  1797194857,
+  1797198447,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6788,7 +6788,7 @@
   "https://www.youtube.com/watch?v=Sf9ihvL0Usk",
   "Entertainment",
   "https://i.ytimg.com/vi/Sf9ihvL0Usk/hqdefault.jpg",
-  1797194856,
+  1797198446,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6805,7 +6805,7 @@
   "https://www.youtube.com/watch?v=9ZgT207BGiU",
   "Entertainment",
   "https://i.ytimg.com/vi/9ZgT207BGiU/hqdefault.jpg",
-  1797194855,
+  1797198445,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6822,7 +6822,7 @@
   "https://www.youtube.com/watch?v=GfeNCye40SY",
   "Entertainment",
   "https://i.ytimg.com/vi/GfeNCye40SY/hqdefault.jpg",
-  1797194854,
+  1797198444,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6839,7 +6839,7 @@
   "https://www.youtube.com/watch?v=9MdE9ohPCig",
   "Entertainment",
   "https://i.ytimg.com/vi/9MdE9ohPCig/hqdefault.jpg",
-  1797194853,
+  1797198443,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6856,7 +6856,7 @@
   "https://www.youtube.com/watch?v=8RYAGvs1Q-0",
   "Entertainment",
   "https://i.ytimg.com/vi/8RYAGvs1Q-0/hqdefault.jpg",
-  1797194852,
+  1797198442,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6873,7 +6873,7 @@
   "https://www.youtube.com/watch?v=h0IzXeh0XjI",
   "Entertainment",
   "https://i.ytimg.com/vi/h0IzXeh0XjI/hqdefault.jpg",
-  1797194851,
+  1797198441,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6890,7 +6890,7 @@
   "https://www.youtube.com/watch?v=LtVhEwZgvTc",
   "Entertainment",
   "https://i.ytimg.com/vi/LtVhEwZgvTc/hqdefault.jpg",
-  1797194850,
+  1797198440,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6907,7 +6907,7 @@
   "https://www.youtube.com/watch?v=ZzkOw54_VrU",
   "Entertainment",
   "https://i.ytimg.com/vi/ZzkOw54_VrU/hqdefault.jpg",
-  1797194849,
+  1797198439,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6924,7 +6924,7 @@
   "https://www.youtube.com/watch?v=-Dt-YuiSgfI",
   "Entertainment",
   "https://i.ytimg.com/vi/-Dt-YuiSgfI/hqdefault.jpg",
-  1797194848,
+  1797198438,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6941,7 +6941,7 @@
   "https://www.youtube.com/watch?v=i4lJTtldg4I",
   "Entertainment",
   "https://i.ytimg.com/vi/i4lJTtldg4I/hqdefault.jpg",
-  1797194847,
+  1797198437,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6958,7 +6958,7 @@
   "https://www.youtube.com/watch?v=wvA28uYwVIY",
   "Entertainment",
   "https://i.ytimg.com/vi/wvA28uYwVIY/hqdefault.jpg",
-  1797194846,
+  1797198436,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6975,7 +6975,7 @@
   "https://www.youtube.com/watch?v=HNqW1q3gNRw",
   "Entertainment",
   "https://i.ytimg.com/vi/HNqW1q3gNRw/hqdefault.jpg",
-  1797194845,
+  1797198435,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6992,7 +6992,7 @@
   "https://www.youtube.com/watch?v=6uKDf4Ygx9o",
   "Entertainment",
   "https://i.ytimg.com/vi/6uKDf4Ygx9o/hqdefault.jpg",
-  1797194844,
+  1797198434,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -7003,13 +7003,59 @@
   }
  ],
  [
-  "ESPN",
-  "Kylian Mbappé scores penalty goal vs. Osasuna",
-  "Tap the button below for the full story.",
-  "https://www.espn.com/video/clip/_/id/50771981/kylian-mbappe-scores-penalty-goal-vs-osasuna",
+  "Dangerous Minds",
+  "2008 Paris heist: The drag queens who stole $100 million in diamonds",
+  "It took three years for the story to be uncovered.",
+  "https://dangerousminds.net/comments/the-drag-queens-who-stole-100-million-diamonds-paris/",
   "Entertainment",
-  "",
-  1797193882
+  "https://cdn1.dangerousminds.net/uploads/7/2026/12/The-drag-queens-who-stole-100000000-in-diamonds-Dangerous-Minds.jpg",
+  1797195600,
+  [
+   [
+    "p",
+    "As a great philosopher once said, “Diamonds are a girls best friend.” One can only imagine how many times the staff of the Harry Winston flagship boutique in Paris had heard variations of that sentiment before they’d had the most surreal version of that sentiment thrown in their face on December 4th, 2008."
+   ],
+   [
+    "p",
+    "Just before closing time, at around 5.30pm, a group of four people entered the store. One was a man in a suit; the other three were dressed in fabulous silk scarves, heels and dresses. I’m sure the staff of the shop knew something was up in some way long before said group did the one thing no one was expecting them to do, which is reach into their clutches to take out pistols and hand grenades. This was a robbery, and these queens meant business."
+   ],
+   [
+    "p",
+    "In a way, the fact that a shot wasn’t fired while the robbers got to work is a testament to how much they meant business. It was a sign that these were hardened, experienced criminals who knew exactly what they were doing, no matter how much they looked like an average stag night roaming down the Bastille on the surface. They might have been running a heist on one of the most protected and high-value locations in Paris, but they were calm while they did so."
+   ],
+   [
+    "p",
+    "So calm, in fact, that they referred to all the staff by their first names."
+   ],
+   [
+    "p",
+    "Which revealed the other side of this job. This wasn’t their first time running it. Maybe the staff or the security team didn’t recognise them in their finery, but this was a group run by Douadi ‘Doudou’ Yahiaoui, who had actually robbed the same joint the year before for a score worth €10,000,000. This time, though, they were back for an even bigger score. One that added an extra zero to their previous take, and to do that, they weren’t going to make like average thieves and break open the display cases to help themselves to the diamonds within."
+   ],
+   [
+    "p",
+    "No, they spoke to the employees and used them to go straight for the storage boxes that should have been a complete secret to them. They lifted nearly 300 pieces of jewellery and over 100 watches for a score worth over $100,000,000, and how did they know about these ‘secret’ storage boxes? The same reason that the gang had been able to get in and out of a store that one needs to be personally let into. They had a man on the inside."
+   ],
+   [
+    "p",
+    "The same man they had on the inside when they held up the joint in 2007. Then they’d been disguised as builders, but in both cases, the job lived and died based on whether they could get into the store and on each occasion, security guard Mouloud Djennad let them in and out. For a period of time, it looked like the gang had gotten away with it. Initial surveillance tapes had shown the criminals speaking a foreign language, and thus, authorities first suspected a completely different gang from the Balkans called the Pink Panthers."
+   ],
+   [
+    "p",
+    "However, a closer look at the surveillance tapes and interviews with the staff confirmed that the majority of the gang weren’t just speaking French, but were doing so with northern Parisian accents. These were local boys and it allowed authorities to focus their search on the French capital. The police finally managed to arrest the suspects in June 2009 after finding their suspected buyer of their diamonds, but they still hadn’t found their actual quarry."
+   ],
+   [
+    "p",
+    "At least until March 2011, when the investigators received an anonymous tip that a rainwater drain in Seine-Saint-Denis had what they were looking for. After investigating further, a plastic container was found with 19 rings and three sets of earrings worth around £12 million inside it. Nearly half of that valuation came from one of the diamonds, a 31-carat jewel valued at €6 million. Now they had some of the loot, the witnesses and the suspects, so the jig was finally up."
+   ],
+   [
+    "p",
+    "Eight men were convicted for both the 2007 and 2008 heists, with the 50-year-old Yahiaoui receiving 15 years in prison to add to his existing 23 years in the slammer. The rest of the culprits received similar sentences, and their inside man, Djennad, received five. However, while enough of their loot was discovered to put them in prison, the majority of their spoils have never been recovered despite Parisian authorities spending years raiding…"
+   ],
+   [
+    "m",
+    ""
+   ]
+  ]
  ],
  [
   "Dangerous Minds",
@@ -7088,6 +7134,15 @@
   1797188248
  ],
  [
+  "AV Club",
+  "Joe Carnahan out there telling people he used Claude to research his Bad Boys 5 screenplay",
+  "As he acknowledges that AI use in Hollywood will result in job losses across the industry, <i>The Grey</i> director Joe Carnahan has revealed that he's written a screenplay for <i>Bad Boys…",
+  "https://www.avclub.com/joe-carnahan-used-claude-llm-ai-bad-boys-5",
+  "Entertainment",
+  "https://www.avclub.com/wp-content/uploads/2026/12/13/carnahan-header.jpg",
+  1797186934
+ ],
+ [
   "Bloody Disgusting",
   "Horror Fishing Game ‘Mourning Tide’ Out Now on Steam [Trailer]",
   "Despite missing its original intended release at the beginning of the year, Black Lantern Collective and developer Liquid Squid’s Mourning Tide is finally out now on Steam. As an added…",
@@ -7124,15 +7179,6 @@
   1797185633
  ],
  [
-  "Paste",
-  "'Grand Theft Auto VI: Original Score' is Justice’s biggest triumph",
-  "'Grand Theft Auto VI: Original Score' is Justice’s biggest triumph Paste Magazine",
-  "https://www.pastemagazine.com/music/justice/justice-grand-theft-auto-vi-score-review",
-  "Entertainment",
-  "",
-  1797184690
- ],
- [
   "Gizmodo",
   "Matt Shumer's AI-Generated Game Aftershock Is Actually Fun",
   "Matt Shumer's AI-Generated Game Aftershock Is Actually Fun Gizmodo",
@@ -7158,6 +7204,24 @@
   "Entertainment",
   "https://media.pitchfork.com/photos/6b1ecfcb657d0c9eba1af8c9/master/pass/MixCollage-13-Dec-2026-12-00-PM-566.jpg",
   1797181488
+ ],
+ [
+  "AV Club",
+  "The A.V. Club's favorite live shows of 2026",
+  "The best live shows of the year include both high-profile Broadway shows and scrappy theatrical productions.",
+  "https://www.avclub.com/favorite-live-shows-theater-concerts-2026",
+  "Entertainment",
+  "https://www.avclub.com/wp-content/uploads/2026/12/11/Best-of-2026-9.jpg",
+  1797181220
+ ],
+ [
+  "AV Club",
+  "R.I.P. Al Leong, unforgettable action movie henchman, stuntman, and martial artist",
+  "Al Leong, the stuntman and martial artist who memorably perished at the hands of several action stars throughout the '80s and '90s, died on Thursday at 74 from complications of a recent…",
+  "https://www.avclub.com/rip-al-leong-die-hard-lethal-weapon-big-trouble-in-little-china",
+  "Entertainment",
+  "https://www.avclub.com/wp-content/uploads/2026/12/13/leong-header.jpg",
+  1797179321
  ],
  [
   "Indie Wire",
@@ -7229,6 +7293,15 @@
     "gxDXTu44fSY"
    ]
   ]
+ ],
+ [
+  "AV Club",
+  "How The Devils became the rerelease hit of the year",
+  "The creative team helping bring Ken Russell's 1971 opus The Devils to new audiences gave the restoration its overdue flowers.",
+  "https://www.avclub.com/operation-restoration-the-devils-ken-russell-4k-became-biggest-rerelease-of-2026-interview",
+  "Entertainment",
+  "https://www.avclub.com/wp-content/uploads/2026/12/11/devils-header.jpg",
+  1797174038
  ],
  [
   "Pitchfork",
@@ -7341,15 +7414,6 @@
   "Entertainment",
   "",
   1797148858
- ],
- [
-  "AV Club",
-  "Simply having a pretty good Christmastime with Robert De Niro returning to SNL",
-  "De Niro just became the second-oldest host in SNL history. Isn't that nice?!",
-  "https://www.avclub.com/saturday-night-live-recap-season-52-episode-8",
-  "Entertainment",
-  "https://www.avclub.com/wp-content/uploads/2026/12/13/De-Niro-SNL.jpg",
-  1797146519
  ],
  [
   "SPIN",
@@ -7639,15 +7703,6 @@
   ]
  ],
  [
-  "AV Club",
-  "Robert De Niro is Saturday Night Live's gift that stopped giving",
-  "The curious case of Robert De Niro: Great Saturday Night Live cameo player, bad SNL host.",
-  "https://www.avclub.com/saturday-night-live-snl-robert-de-niro",
-  "Entertainment",
-  "https://www.avclub.com/wp-content/uploads/2026/12/12/MixCollage-11-Dec-2026-04-34-PM-4856.jpg",
-  1797094855
- ],
- [
   "Bloody Disgusting",
   "The Silent Killer Returns With Gory Vengeance in Exclusive New ‘In a Violent Nature 2’ Image Ahead of 2027…",
   "In exactly two months from today, masked killer Johnny (Ry Barrett) will rise again to unleash a bigger, gorier bloodbath than before in the upcoming sequel In a Violent Nature 2, and one…",
@@ -7695,15 +7750,6 @@
   ]
  ],
  [
-  "AV Club",
-  "Author brutally slams Amazon's upcoming movie of her book: \"Almost everything of mine was erased\"",
-  "Author brutally slams Amazon's upcoming movie of her book: \"Almost everything of mine was erased.\"",
-  "https://www.avclub.com/author-slams-amazon-you-deserve-each-other-adaptation-sarah-hogle",
-  "Entertainment",
-  "https://www.avclub.com/wp-content/uploads/2026/12/11/you-deserve-each-other-feature.jpg",
-  1797094809
- ],
- [
   "Indie Wire",
   "‘My Body Had to Do Some Unthinkable Things’: Aaron Taylor-Johnson on the Hypothermia, Full-Frontal Nudity…",
   "When even Robert Eggers warns you that his script might be too dark for you, it's a sign that you're getting into something serious.",
@@ -7713,13 +7759,13 @@
   1797091200
  ],
  [
-  "AV Club",
-  "Hulu cuts the cord on Jake Johnson and Damon Wayans Jr.'s Cable Guy remake",
-  "Jake Johnson and Damon Wayans Jr. won't be getting intensely friendly and then increasingly antagonistic in The Cable Guy remake after all.",
-  "https://www.avclub.com/hulu-drops-cable-guy-pilot-jake-johnson-damon-wayans-jr",
+  "Paste",
+  "'Grand Theft Auto VI: Original Score' is Justice’s biggest triumph",
+  "'Grand Theft Auto VI: Original Score' is Justice’s biggest triumph Paste Magazine",
+  "https://www.pastemagazine.com/music/justice/justice-grand-theft-auto-vi-score-review",
   "Entertainment",
-  "https://www.avclub.com/wp-content/uploads/2026/12/12/MixCollage-12-Dec-2026-08-41-AM-4239.jpg",
-  1797088665
+  "",
+  1797084000
  ],
  [
   "Talk House",
@@ -9680,37 +9726,6 @@
   ]
  ],
  [
-  "Bloody Disgusting",
-  "[TGA 2026] Ghost Story Games’ ‘Judas’ Coming in 2027 [Trailer]",
-  "Ghost Story Games‘ Judas returned to The Game Awards with a new trailer, as well as a 2027 release window. Titled “Friend or Foe”, the trailer reveals that your only hope for survival is to…",
-  "https://bloody-disgusting.com/video-games/3978169/tga-2026-ghost-story-games-judas-coming-in-2027-trailer/",
-  "Entertainment",
-  "https://bloody-disgusting.com/wp-content/uploads/2026/12/judas.jpg",
-  1796960196,
-  [
-   [
-    "p",
-    "Ghost Story Games ‘ Judas returned to The Game Awards with a new trailer, as well as a 2027 release window. Titled “Friend or Foe”, the trailer reveals that y our only hope for survival is to make or break alliances with your former enemies."
-   ],
-   [
-    "p",
-    "The three leaders of the Mayflower drive your experience, each with their own motives, strengths, and flaws. You’ll need help to escape, but your ride only has room for one more. As you plan your escape with the Big 3, you’ll get to know them closely. Who you choose to help determines who saves or sabotages you along the way, and they never forget a slight."
-   ],
-   [
-    "p",
-    "From Ken Levine , the creator of BioShock ( which already had its moment earlier tonight ), the story for Judas revolves around a disintegrating starship, and a desperate escape plan. You are the mysterious and troubled Judas. Your only hope for survival is to make or break alliances with your worst enemies. Will you work together to fix what you broke – or will you leave it to burn?"
-   ],
-   [
-    "p",
-    "Judas is currently in development for the PlayStation 5 , Xbox Series , and PC via Steam and Epic Games Store ."
-   ],
-   [
-    "v",
-    "mjnP7ZsvyFI"
-   ]
-  ]
- ],
- [
   "XKCD",
   "Bank Exchange",
   "Tap the button below for the full story.",
@@ -10090,6 +10105,15 @@
   "Entertainment",
   "https://media.ixbt.games/1600x900/smart/jpeg/ixbt-images/1752892/4a48c28c-13ef-4472-a457-2e4e812d1c40.jpg",
   1796904000
+ ],
+ [
+  "ESPN",
+  "Kylian Mbappé's goal vs. Arsenal showed why he's the best, even without a Ballon d'Or",
+  "Tap the button below for the full story.",
+  "https://www.espn.com/soccer/story/_/id/50739658/champions-league-real-madrid-kylian-mbappe-arsenal-goal",
+  "Entertainment",
+  "",
+  1796900100
  ],
  [
   "Search: Patrick Stewart",
@@ -10597,7 +10621,7 @@
   "Joe Russo on working with Sir Patrick Stewart on his last film and dedicating #AvengersDoomsday to the acting legend: “To watch him and Sir Ian [McKellen] work together on characters that…",
   "https://www.facebook.com/deadline/videos/joe-russo-on-working-with-sir-patrick-stewart-on-his-last-film-and-dedicating-av/1466265238953096/",
   "Entertainment",
-  "https://scontent-sea5-1.xx.fbcdn.net/v/t51.71878-15/945585382_1910305350157969_3496542897440955509_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=a27664&_nc_ohc=eo5gkIxHQpoQ7kNvwGquIhG&_nc_oc=AdqjJIaoW2btDkLI6hDi01Vg5tJA6SJ-JeAGxN1UVld_HbPpBDxtaECV_N7WEADc5W4&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=3lBn0Jp_alxd3ybN971nUg&_nc_ss=7030f&oh=00_AQXeXPg3Hml39DCDR3rWtICUpS022CJAlT1CO4q197s0Gw&oe=6B24CDCF",
+  "https://scontent-sjc6-1.xx.fbcdn.net/v/t51.71878-15/945585382_1910305350157969_3496542897440955509_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=a27664&_nc_ohc=eo5gkIxHQpoQ7kNvwH0S_3X&_nc_oc=Adpwz90XZ8Q6C7m087XxOEhuZF3Cbl7HkaeaO7BDWloGIqx3vO-tb9JH0eT9UoLT_mU&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&_nc_gid=AgqJRi2VxPZfnpfNUFiVlQ&_nc_ss=7030f&oh=00_AQXSoiHPue6JvMUWy2tmIEMO4bd6Ij0LvHQYKvmztKAuCw&oe=6B24CDCF",
   1796674833
  ],
  [
@@ -10729,12 +10753,12 @@
   1796409600
  ],
  [
-  "Yahoo",
-  "Gael García Bernal's Journey From Actor to Filmmaker",
-  "Tap the button below for the full story.",
-  "https://www.yahoo.com/entertainment/slideshows/gael-garc-bernals-journey-actor-100700312.html",
+  "Search: Gael García Bernal",
+  "Magellan review: A never-chillier Gael García Bernal is superb as Lav Diaz’s greedy, bloodthirsty zealot -…",
+  "Magellan review: A never-chillier Gael García Bernal is superb as Lav Diaz’s greedy, bloodthirsty zealot The Irish Times",
+  "https://www.irishtimes.com/culture/film/review/2026/12/03/magellan-review-a-never-chillier-gael-garcia-bernal-is-superb-as-lav-diazs-greedy-bloodthirsty-zealot/",
   "Entertainment",
-  "https://s.yimg.com/lo/mysterio/api/c8845d726bf77f6fc8284345edfb566ed7c7811408c75f75aeafcc0683bde2f3/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ffcce_216%2Ffd728708fe487a693a34bd2a69c145d7.jpg",
+  "https://www.irishtimes.com/resizer/v2/4B3IMNKWTNHRVDPCLNGOSFVM54.jpg?smart=true&auth=2e22ca012c75d702c42967dec40e78d77abf670763c91f2748f2c8c60508fb18&width=1200&height=630",
   1796284800
  ],
  [
@@ -11324,16 +11348,55 @@
   "https://play.js13kgames.com/virtual-war/",
   "Oddities",
   "",
-  1797194938
+  1797198532
  ],
  [
-  "Good News Network",
-  "She Planted a Front-Yard Garden and Ended Up Growing a Community",
-  "In 2023, I planted a cottage garden in my front yard in Grand Rapids, Michigan, simply because I wanted more flowers in my life. What I didn’t expect was how much it would change my…",
-  "https://www.goodnewsnetwork.org/she-planted-a-front-yard-garden-and-ended-up-growing-a-community/",
+  "mentalfloss.com",
+  "The Career Dick Van Dyke Dreamed of Pursuing Before Becoming an Actor",
+  "Though his career path evolved from his childhood dream, Dick Van Dyke always wanted to be an entertainer.",
+  "https://www.mentalfloss.com/entertainment/career-dick-van-dyke-dreamed-before-becoming-actor?utm_source=RSS",
   "Oddities",
-  "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Kristen-Freeland-with-front-flower-garden-submitted.jpg",
-  1797184808
+  "https://images2.minutemediacdn.com/image/upload/c_crop,w_3648,h_2052,x_0,y_195/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/GettyImages/mmsport/mentalfloss/01m9gbhk3bxy1djj6kyc.jpg",
+  1797195601
+ ],
+ [
+  "futilitycloset.com",
+  "Sitting in His Nowhere Land",
+  "In 1985, Bolling Air Force Base received a letter from one Robbins Phillips, who identified himself as chairman of the board of selectmen of Ripton, Massachusetts. He offered his town as…",
+  "https://www.futilitycloset.com/2026/12/13/sitting-in-his-nowhere-land/",
+  "Oddities",
+  "",
+  1797195187,
+  [
+   [
+    "p",
+    "In 1985, Bolling Air Force Base received a letter from one Robbins Phillips, who identified himself as chairman of the board of selectmen of Ripton, Massachusetts. He offered his town as the site for a controversial Air Force communications center, saying that its towers might provide nesting sites for eagles."
+   ],
+   [
+    "p",
+    "“Physiographically,” the letter observed, “Ripton, like Hawley, lies along a ridge which varies in elevation from about 1,900 to 2,200 feet above sea level.” An official-looking seal proclaimed that the town had been founded in 1767."
+   ],
+   [
+    "p",
+    "Dozens of state officials had received similar letters from Phillips, mailed from Springfield and Pittsfield. They bore no phone number or return address, and recipients who tried to contact Phillips found that Ripton is not listed in the records of the post office, the telephone company, the state elections office, or the Department of Revenue. And it’s not on any map."
+   ],
+   [
+    "p",
+    "Richard Cronin, director of the state Division of Fisheries and Wildlife, told UPI that he’d earlier received a letter complaining that a pond in Ripton ought to be cleaned and that the town did not receive adequate police protection. “I think this is some kind of shindig,” he said. “It’s somebody who’s very clever. Somewhere, somebody very cleverly designed a town.”"
+   ],
+   [
+    "p",
+    "He was right. University of Massachusetts professor Hugh Davis had invented Ripton to demonstrate the state government’s ignorance of the state’s rural areas."
+   ],
+   [
+    "p",
+    "The charge may have had some merit. An aide to Rep. Silvio Conte, whose district would have included Ripton, said, “I’m not familiar with the community myself. I’ve checked the congressional directory. I’m not sure exactly where they are. I’d be embarrassed to find that it was in our own district. But I’ve never heard of it.” A spokesman for governor Michael Dukakis told the Associated Press, “Someone out there has a good sense of humor. I would have to say that Ripton is located between East Overshoe and South Mudpuddle, right near Never-Never Land.”"
+   ],
+   [
+    "p",
+    "The town still maintains a ghostly existence. A fictitious website contains a list of further appearances in the news , though it’s hard now to tell fact from fiction. And Ripton is still occasionally painted onto a historic guideboard on the town common of Shutesbury — listing it as 27 miles away."
+   ]
+  ]
  ],
  [
   "mentalfloss.com",
@@ -11354,15 +11417,6 @@
   1797180720
  ],
  [
-  "Good News Network",
-  "California Opens World’s Largest Wildlife Crossing Over 10-Lane Highway to Make Way for Lions",
-  "For decades, highways have divided natural landscapes, isolating wildlife and threatening driver safety when animals try to migrate. To mitigate the problem in a sensational way, California…",
-  "https://www.goodnewsnetwork.org/ca-opens-worlds-largest-wildlife-crossing-over-10-lane-highway/",
-  "Oddities",
-  "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Wallis-Annenberg-Wildlife-Crossing-CA-governors-office.jpeg",
-  1797174018
- ],
- [
   "mentalfloss.com",
   "The Best American Cities to Celebrate New Year's Eve, Mapped",
   "If you're planning to ditch your couch for the crowds and countdowns this year, consider celebrating in one of these fun cities!",
@@ -11370,15 +11424,6 @@
   "Oddities",
   "https://images2.minutemediacdn.com/image/upload/c_crop,w_1388,h_780,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/voltaxMediaLibrary/mmsport/mentalfloss/01m9kjt1c393dcf4qye9.png",
   1797174001
- ],
- [
-  "Good News Network",
-  "Good News in History, December 13",
-  "Happy Birthday to beloved entertainer Dick Van Dyke, who turns 101 years old today.",
-  "https://www.goodnewsnetwork.org/events061213/",
-  "Oddities",
-  "https://www.goodnewsnetwork.org/wp-content/uploads/2024/12/Dick-Van-Dyke-in-Coldplay-Video-youtube.jpg",
-  1797148800
  ],
  [
   "mentalfloss.com",
@@ -11408,15 +11453,6 @@
   1797108085
  ],
  [
-  "Good News Network",
-  "Freshwater Fish Populations Increased Over Last 1/4 Century, ‘Encouraging’ Numbers From England’s Rivers",
-  "The freshwater fish populations in England’s rivers have increased over the past two decades, shows a new study. Despite ongoing concerns about water pollution, researchers discovered the…",
-  "https://www.goodnewsnetwork.org/freshwater-fish-populations-increased-over-last-1-4-century-in-england/",
-  "Oddities",
-  "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/herring-fish-in-river-by-Renato-Leal-For-Unsplash-XoCYztmBVS8-unsplash.jpeg",
-  1797102025
- ],
- [
   "mentalfloss.com",
   "The States With the Most—And Least—Hours of Sunlight on the Shortest Day of the Year",
   "Check in to see how many hours of sunlight you can expect in your state on December 21, which marks the winter solstice.",
@@ -11444,24 +11480,6 @@
   1797094801
  ],
  [
-  "Good News Network",
-  "Blind Boy Creates First Track Records for 8-yo Age Group So Other Kids Could Set a Goal",
-  "A young boy has made himself the fastest blind eight-year-old in the world—by organizing the first-ever timed events of their kind. Registered blind, Balthazar Winter ran four runs last…",
-  "https://www.goodnewsnetwork.org/blind-boy-creates-first-track-records-for-8-yo-age-group/",
-  "Oddities",
-  "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/blind-boy-running-track-by-Kedra-Winter-and-SWNS-cropped.jpeg",
-  1797091246
- ],
- [
-  "Good News Network",
-  "Instead of Breast Cancer Surgery, Tumors Can be Frozen – Phase III Trial is 100% Successful",
-  "Surgery has been the standard treatment for early-stage breast cancer for many years—but the procedure can be invasive, carry some risks, and require anesthesia and recovery. There is…",
-  "https://www.goodnewsnetwork.org/instead-of-breast-cancer-surgery-tumors-can-be-frozen-phase-iii-trial-is-100-successful/",
-  "Oddities",
-  "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Breast-exam-mammogram-National-Cancer-Institute-0izFVmwJ5pw-unsplash.jpeg",
-  1797080414
- ],
- [
   "mentalfloss.com",
   "Why Frank Sinatra Didn't Fight in World War II, According to His FBI File",
   "The examiner had a few notes after speaking with Ol' Blue Eyes, ultimately deeming him unfit for service.",
@@ -11471,15 +11489,6 @@
   1797080400
  ],
  [
-  "Good News Network",
-  "Your Positive Weekly Horoscope: ‘Free Will Astrology’ by Rob Brezsny",
-  "Our partner Rob Brezsny, whose latest book is Enlightenment for Rebels: Celebrating Our Wild and Sacred Earthly Selves, provides his weekly wisdom to enlighten our thinking and motivate our…",
-  "https://www.goodnewsnetwork.org/horoscope-from-rob-brezsnys-free-will-astrology-12-12-2026/",
-  "Oddities",
-  "https://www.goodnewsnetwork.org/wp-content/uploads/2020/10/Freewill-Astrology-horoscope-logo.jpg",
-  1797073254
- ],
- [
   "Bleap",
   "1 MOONDOG to XRP - MOONDOG to Ripple Live Exchange Rate",
   "Check the live rate for 1 MOONDOG to XRP. Convert MOONDOG to Ripple with Bleap, see how much XRP you'll get, and trade with zero fees in the app.",
@@ -11487,15 +11496,6 @@
   "Oddities",
   "https://cdn.bleap.finance/website-images/bleap-og-beyond-money.jpg",
   1797065444
- ],
- [
-  "Good News Network",
-  "Good News in History, December 12",
-  "163 years ago today, Edvard Munch was born.",
-  "https://www.goodnewsnetwork.org/events061212/",
-  "Oddities",
-  "https://www.goodnewsnetwork.org/wp-content/uploads/2024/12/The-Scream.jpg",
-  1797062400
  ],
  [
   "Bleap",
@@ -11990,15 +11990,6 @@
   1797008400
  ],
  [
-  "Good News Network",
-  "Goodbye, Punch: The Orphaned Monkey Who Won the World’s Heart Leaves a Legacy of Kindness",
-  "Punch, the orphaned baby macaque who won hearts around the world by clinging to a stuffed orangutan, has died. Fans who donated hundreds of thousands of dollars during his short life are…",
-  "https://www.goodnewsnetwork.org/goodbye-punch-the-orphaned-monkey-who-won-the-worlds-heart-leaves-a-legacy-of-kindness/",
-  "Oddities",
-  "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-14.jpg",
-  1797007900
- ],
- [
   "Reader's Digest",
   "Stores Are Using a Sneaky Tactic to Charge You More for Holiday Gifts—Here’s How to Outsmart Them",
   "Shopping for holiday gifts and goodies should be joyous, not accompanied by a side of price gouging. Here's how to get lower prices on items.",
@@ -12072,15 +12063,6 @@
     ""
    ]
   ]
- ],
- [
-  "Good News Network",
-  "Rescuers Spend 3 Hours Pulling Bison Herd Out of Sinking Mud: ‘Animal Wellbeing is always priority’",
-  "Incredible footage of first responders rescuing a herd of European bison up to their horns in mud has gone viral overnight on Monday.",
-  "https://www.goodnewsnetwork.org/rescuers-spend-3-hours-pulling-bison-herd-out-of-sinking-mud-animal-wellbeing-is-always-priority/",
-  "Oddities",
-  "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-13.jpg",
-  1797006649
  ],
  [
   "Kottke",
@@ -12240,6 +12222,15 @@
  ],
  [
   "Long Reads",
+  "The Top 5 Longreads of the Week",
+  "Highlighting stories by Tommy Trenchard, Claire Wilmot, Annie Rosenthal, Devin Kelly, and Abe Beame.",
+  "https://longreads.com/2026/12/11/top-5-636/",
+  "Oddities",
+  "https://i0.wp.com/longreads.com/wp-content/uploads/2026/12/wikipedia-search-bar-alternative-facts.gif?fit=2400%2C1400&ssl=1",
+  1796986800
+ ],
+ [
+  "Long Reads",
   "A Year in Reading: Maintenance Mode",
   "What would it take to lead a life that doesn’t require growth?",
   "https://longreads.com/2026/12/11/a-year-in-reading-maintenance-mode/",
@@ -12300,6 +12291,24 @@
     ""
    ]
   ]
+ ],
+ [
+  "futilitycloset.com",
+  "A Moral?",
+  "Lawyer, Heal Thyself!, Bill Mortlock’s 1959 novel about a divorce attorney in a failing marriage, bears this enigmatic epigraph: “The product of an infinite series of integers of whatsoever…",
+  "https://www.futilitycloset.com/2026/12/11/a-moral/",
+  "Oddities",
+  "",
+  1796970652
+ ],
+ [
+  "Kottke",
+  "Teaser Trailer for Spaceballs: The New One",
+  "This is looks fun, a proper 80s throwback. I can’t believe they got Rick Moranis out of retirement — this is the first theatrical release he’s been in since 1996 . 1 He was in a documentary…",
+  "https://kottke.org/26/12/teaser-trailer-for-spaceballs-the-new-one",
+  "Oddities",
+  "https://i.ytimg.com/vi/ykEF7XkoZUY/maxresdefault.jpg",
+  1796954340
  ],
  [
   "Kottke",
@@ -14967,6 +14976,57 @@
   ]
  ],
  [
+  "Long Reads",
+  "A Year in Reading: The Waves",
+  "Grief comes in waves. So, it turns out, did my reading.",
+  "https://longreads.com/2026/12/07/year-in-reading-waves-grief/",
+  "Oddities",
+  "https://i0.wp.com/longreads.com/wp-content/uploads/2026/11/A-Year-in-Reading-Carolyn-Black-w-border.png?fit=1024%2C605&ssl=1",
+  1796637600,
+  [
+   [
+    "h",
+    "Thoughtful stories for thoughtless times."
+   ],
+   [
+    "p",
+    "Longreads has published hundreds of original stories—personal essays, reported features, reading lists, and more—and more than 14,000 editor’s picks. And they’re all funded by readers like you. Become a member today."
+   ],
+   [
+    "p",
+    "One of the best pieces I read this year was also the hardest. In “ My Season of Ativan ,” Amanda Peet talks openly, even graphically, about the deaths of both her parents and her experience of hospice. It’s searingly accurate. I know because this time last year I was helping to look after my own mother in hospice at home. It was an incredibly difficult time that will stay with me forever. This year, adrift, with no parents left to lean on, I have struggled with the intense power of grief. Alongside it has come the realization that I am now the adult; the second half of my life looms ahead with no safety net beneath me—a net I’d always taken for granted. I still can’t write about it at length, and I applaud Peet for completing this brave and honest essay."
+   ],
+   [
+    "p",
+    "When I began looking back at my story picks from 2026, I assumed I’d largely avoided grief, too fearful of lifting that lid. I discovered the opposite. While Peet’s piece comes closest to my own experience, grief has crept into my reading again and again."
+   ],
+   [
+    "p",
+    "I was particularly jolted by the raw depiction of loss in “ Sea of Nightmares: My Son Died Climbing. Now, I Wrestle With ‘What If.’ ” David Moudy-Miller grapples with the death of his son, who fell while climbing in Yosemite—a tragedy livestreamed on TikTok. I recognized those tumbling thoughts as Moudy-Miller tormented himself with questions. By teaching his son to climb, did he cause his death? Could he have caught the rope? This is also a distinctly modern death: footage of his son’s final moments was circulated online before Moudy-Miller had even begun to comprehend what had happened. Eventually, he watches the video himself: “How could I not?”"
+   ],
+   [
+    "p",
+    "Sometimes we deliberately revisit painful memories; other times, they ambush us. A song, a film, a smell can whisk you back to a world where your person still exists. I will always feel the opening music of The Crown deep in the pit of my stomach. For Peggy Carouthers, it is Gilmore Girls . Rewatching the show (which she does every fall) brings back memories of her stepfather, an avid fan. In “ I Rewatch ‘Gilmore Girls’ to Remember My Stepfather ,” Carouthers explains how Rory Gilmore’s relationships with her father figures help her remember the unconditional love of a man to whom she wasn’t biologically related. Her memories beautifully braid into her reflections on the show—no easy feat."
+   ],
+   [
+    "p",
+    "Whatever the trigger, when a wave of grief hits, people respond differently. Some let the emotion wash over them, feeling every drop, while others desperately try to avoid it. In “ How Jim Morrison Surmounted Tragedy and Skied Down Everest ,” Nick Paumgarten profiles a man who pursues his passion for mountain climbing after losing his wife and children in a plane crash. Morrison kept chasing his dream to ski down Everest even after a second devastating loss: the death of his new partner and climbing companion, Hilaree Nelson, in a Himalayan avalanche. It’s an extraordinary tale that left me wondering where resilience ends and something more dangerous begins."
+   ],
+   [
+    "p",
+    "Grief isn’t a pure emotion; it’s a muddy torrent. Alongside the sadness can lie anger, jealousy, regret, sometimes even relief. In “ What Happens When Your Abuser Kills Himself? ” Eve Livingston explores a rare subject: the death of an abuser. When an abusive intimate partner takes their own life, the blame can fall on the person left behind. Fortunately, as Livingston discovers, support networks exist for those navigating this particularly complicated form of grief."
+   ],
+   [
+    "p",
+    "Grief’s complexity can also mean we mourn for more than just those close to us. From the ache of missing a place that felt like home to the unexpected blow of losing a treasured celebrity , we can grieve anything that gave us a sense of connection. Even robots. As AI becomes increasingly woven into our lives, our emotional attachments to it deepen. In “ She Fell for an AI—Then Held Its Funeral ,” Chandler Fitz joins Susan Cown…"
+   ],
+   [
+    "m",
+    ""
+   ]
+  ]
+ ],
+ [
   "messynessychic.com",
   "13 Things I Found on the Internet Today (Vol. 784)",
   "1. That time Notre Dame Cathedral in Paris became the HQ of a French Revolutionary Cult, complete with a living woman portraying a goddess During the French Revolution, revolutionaries…",
@@ -15126,6 +15186,42 @@
   "Oddities",
   "https://bloximages.newyork1.vip.townnews.com/myhorrynews.com/content/tncms/assets/v3/editorial/b/5f/b5f51bac-b0cc-11ef-b0c9-7be01592b051/674de48b2913e.image.jpg?crop=1762%2C926%2C0%2C124&resize=1200%2C631&order=crop%2Cresize",
   1795712760
+ ],
+ [
+  "Good News Network",
+  "Family Is Thankful Their Baby, Given Weeks to Live on Christmas Eve, Now Brain Cancer-Free",
+  "An infant girl with weeks to live from aggressive brain cancer has made a full recovery after her case arrived at the desk of a hospital which had just finished a rigorous study on her form…",
+  "https://www.goodnewsnetwork.org/girl-given-weeks-to-live-on-christmas-eve-makes-miracle-recovery-after-serendipitous-call-to-st-jude/",
+  "Oddities",
+  "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/The-Mehtabd-family-with-Imani-on-the-right-credit-family-photo.jpg",
+  1795701654
+ ],
+ [
+  "Good News Network",
+  "Texans Work for Free on Farms That Aren’t Theirs to Send Others’ Kids to College",
+  "Texas residents are farming land that isn’t theirs for free in order to raise money to help send kids—who also aren’t theirs—off to college. As true to the spirit of Thanksgiving as…",
+  "https://www.goodnewsnetwork.org/texans-work-for-free-on-farms-that-arent-theirs-to-send-others-kids-to-college/",
+  "Oddities",
+  "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/credit-Gruver-High-School.jpg",
+  1795696216
+ ],
+ [
+  "Good News Network",
+  "This Year, The Perfect Thanksgiving Film Features Two Icons, One Friendship and Endless Joy",
+  "Few films capture that spirit better than Mission: JOY.",
+  "https://www.goodnewsnetwork.org/mission-joy-perfect-friendship-film-key-to-happiness/",
+  "Oddities",
+  "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/mission-joy-1-1.jpg",
+  1795690841
+ ],
+ [
+  "Good News Network",
+  "Good News in History, November 26",
+  "105 years ago today, Rued Langgaard’s “Music of the Spheres” (Sfærernes Musik) premiered at Konzerthaus in Karlsruhe, Germany. Replicating a variety of outer spatial senses through the…",
+  "https://www.goodnewsnetwork.org/events061125-2/",
+  "Oddities",
+  "https://www.goodnewsnetwork.org/wp-content/uploads/2024/11/Rued-Langgaard.jpg",
+  1795680000
  ],
  [
   "Dangerous Minds",
@@ -21692,6 +21788,15 @@
   ]
  ],
  [
+  "Yahoo Tech",
+  "All fish locations in Hollow Knight: Silksong and how to catch them",
+  "All fish locations in Hollow Knight: Silksong and how to catch them Yahoo Tech",
+  "https://tech.yahoo.com/gaming/articles/fish-locations-hollow-knight-silksong-071414335.html",
+  "Science",
+  "https://s.yimg.com/lo/mysterio/api/dfeee52307257a36a366ea1f1d804ec37399361726d9ff7238a2815a8519f3a5/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdestructoid_573%2Fad6f4e68b4bb2c62f5c9ba7de3f82a16.png",
+  1797146040
+ ],
+ [
   "Scientific American",
   "Math war erupts as OpenAI undercuts Anthropic proof claims",
   "Collectively, the two companies’ AI-generated proofs could rewrite our theory of numbers and how they work",
@@ -22923,15 +23028,6 @@
     "The team isn’t arguing that their interpretation is definitely correct, Cooley adds. They simply wish to inspire new discussion of the inscription."
    ]
   ]
- ],
- [
-  "Yahoo Tech",
-  "Cash, hard copies and code words: How to prepare for an AI disaster",
-  "Cash, hard copies and code words: How to prepare for an AI disaster Yahoo Tech",
-  "https://tech.yahoo.com/ai/breaking-news/article/cash-hard-copies-and-code-words-how-to-prepare-for-an-ai-disaster-160000537.html",
-  "Science",
-  "https://s.yimg.com/lo/mysterio/api/11a5a0e94d0c3a8eb1c8bfeb9923ded05857e7f21f7aaca30f3727451f41e6a5/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Flead-ai-disaster_9332.jpg",
-  1797004800
  ],
  [
   "Live Science",
@@ -25520,40 +25616,13 @@
   ]
  ],
  [
-  "Off Road Earth",
-  "Off Road Earth",
-  "Play Off Road Earth, a free open-world off-road game in your browser. Explore real terrain with customizable 4x4 trucks, mountain bikes, time trials, and multiplayer.",
-  "https://offroadearth.com/",
-  "Games",
-  "https://offroadearth.com/meta/og.png",
-  1797194919
- ],
- [
-  "Track Racer",
-  "Track Racer",
-  "No download, no sign-up: race toy cars on hand-built block maps against the clock and your own ghost, drift and earn medals. Play free in your browser.",
-  "https://trackracer.io/",
-  "Games",
-  "https://trackracer.io/assets/brand/og-card.jpg",
-  1797194919
- ],
- [
   "Krillion",
   "Krillion",
   "Seven prompts a day. Rare answers sink you deeper. How far down can you go?",
   "https://krillion.io/",
   "Games",
   "https://krillion.io/og.png",
-  1797194919
- ],
- [
-  "Tiny Skies",
-  "Tiny Skies",
-  "A cosy exploration game: fly a biplane, magic carpet, or boat around a tiny world. Light the five eternal braziers and save it from the moon.",
-  "https://tinyskies.vercel.app/",
-  "Games",
-  "https://tinyskies.vercel.app/social-card.png?v=2",
-  1797194918
+  1797198510
  ],
  [
   "Slow Roads",
@@ -25562,7 +25631,7 @@
   "https://slowroads.io/",
   "Games",
   "https://slowroads.io/meta-winter-01.jpg",
-  1797194918
+  1797198509
  ],
  [
   "Polytrack",
@@ -25571,7 +25640,7 @@
   "https://www.kodub.com/apps/polytrack",
   "Games",
   "https://www.kodub.com/apps/polytrack/image",
-  1797194918
+  1797198509
  ],
  [
   "Terrain Rider",
@@ -25580,52 +25649,34 @@
   "https://terrainrider.com/",
   "Games",
   "https://terrainrider.com/products/terrain-rider/meta/og.png",
-  1797194918
+  1797198509
  ],
  [
-  "History",
-  "History",
-  "A daily puzzle game where you sort historical events into chronological order. How well do you know hisorty?",
-  "https://hisorty.app/",
+  "Off Road Earth",
+  "Off Road Earth",
+  "Play Off Road Earth, a free open-world off-road game in your browser. Explore real terrain with customizable 4x4 trucks, mountain bikes, time trials, and multiplayer.",
+  "https://offroadearth.com/",
   "Games",
-  "https://hisorty.app/og.jpg",
-  1797194916
+  "https://offroadearth.com/meta/og.png",
+  1797198509
  ],
  [
-  "Type Fighter II",
-  "Type Fighter II",
-  "Learn touch typing in a free typing game. Type what is on screen to land hits, and pick up the keys a few at a time over five leagues. Play in your browser.",
-  "https://typefighter2.com/",
+  "Track Racer",
+  "Track Racer",
+  "No download, no sign-up: race toy cars on hand-built block maps against the clock and your own ghost, drift and earn medals. Play free in your browser.",
+  "https://trackracer.io/",
   "Games",
-  "https://typefighter2.com/releases/20261208T211120Z-9f8ff4517658-f36eae7c/assets/extras/social-card.png",
-  1797194916
+  "https://trackracer.io/assets/brand/og-card.jpg",
+  1797198509
  ],
  [
-  "Word Search Rush",
-  "Word Search Rush",
-  "Play Word Search Rush, a free daily word search: three new grids every day, the same for everyone. Find all 18 hidden words fast to score more. One try a day.",
-  "https://gamefinity.io/game/word-search-rush",
+  "Tiny Skies",
+  "Tiny Skies",
+  "A cosy exploration game: fly a biplane, magic carpet, or boat around a tiny world. Light the five eternal braziers and save it from the moon.",
+  "https://tinyskies.vercel.app/",
   "Games",
-  "https://cdn.gamefinity.org/word-search-rush/media/048a9a2b7805629f/og.jpg",
-  1797194916
- ],
- [
-  "Forest",
-  "Forest",
-  "Interactive demo of Three.js Grassworks: realistic, wind-swept WebGPU grass for Three.js. Explore an abandoned house in a forest in first person.",
-  "https://grassworks.techredux.co/forest-demo",
-  "Games",
-  "https://grassworks.techredux.co/forest-demo/og-image.jpg",
-  1797194915
- ],
- [
-  "Roadster Thrust",
-  "Roadster Thrust",
-  "Tap the button below for the full story.",
-  "https://bkhan23544.github.io/roadster-thrust-lab/",
-  "Games",
-  "",
-  1797194915
+  "https://tinyskies.vercel.app/social-card.png?v=2",
+  1797198508
  ],
  [
   "Daily Trivia",
@@ -25634,7 +25685,52 @@
   "https://www.bored.com/arcade/daily-trivia/",
   "Games",
   "https://www.bored.com/arcade/daily-trivia/thumbnail.webp",
-  1797194915
+  1797198506
+ ],
+ [
+  "History",
+  "History",
+  "A daily puzzle game where you sort historical events into chronological order. How well do you know hisorty?",
+  "https://hisorty.app/",
+  "Games",
+  "https://hisorty.app/og.jpg",
+  1797198506
+ ],
+ [
+  "Type Fighter II",
+  "Type Fighter II",
+  "Learn touch typing in a free typing game. Type what is on screen to land hits, and pick up the keys a few at a time over five leagues. Play in your browser.",
+  "https://typefighter2.com/",
+  "Games",
+  "https://typefighter2.com/releases/20261208T211120Z-9f8ff4517658-f36eae7c/assets/extras/social-card.png",
+  1797198506
+ ],
+ [
+  "Word Search Rush",
+  "Word Search Rush",
+  "Play Word Search Rush, a free daily word search: three new grids every day, the same for everyone. Find all 18 hidden words fast to score more. One try a day.",
+  "https://gamefinity.io/game/word-search-rush",
+  "Games",
+  "https://cdn.gamefinity.org/word-search-rush/media/048a9a2b7805629f/og.jpg",
+  1797198506
+ ],
+ [
+  "Forest",
+  "Forest",
+  "Interactive demo of Three.js Grassworks: realistic, wind-swept WebGPU grass for Three.js. Explore an abandoned house in a forest in first person.",
+  "https://grassworks.techredux.co/forest-demo",
+  "Games",
+  "https://grassworks.techredux.co/forest-demo/og-image.jpg",
+  1797198505
+ ],
+ [
+  "Roadster Thrust",
+  "Roadster Thrust",
+  "Tap the button below for the full story.",
+  "https://bkhan23544.github.io/roadster-thrust-lab/",
+  "Games",
+  "",
+  1797198505
  ],
  [
   "Glider",
@@ -25643,7 +25739,7 @@
   "https://glider.game/",
   "Games",
   "https://glider.game/social/glider-free-flight-v2.png",
-  1797194914
+  1797198504
  ],
  [
   "Quick Draw",
@@ -25652,16 +25748,7 @@
   "https://quickdraw.withgoogle.com/",
   "Games",
   "https://quickdraw.withgoogle.com/static/shareimg.png",
-  1797194914
- ],
- [
-  "Cubicle Wreck",
-  "Cubicle Wreck",
-  "One small empty office and everything in it breaks. How big is your damage bill?",
-  "https://www.bored.com/arcade/cubicle-wreck/",
-  "Games",
-  "https://www.bored.com/arcade/cubicle-wreck/thumbnail.webp?v=2",
-  1797194913
+  1797198504
  ],
  [
   "Rage Pit",
@@ -25670,7 +25757,7 @@
   "https://ragepitgame.com/",
   "Games",
   "https://ragepitgame.com/opengraph-image?ba2d18bcf540821c",
-  1797194913
+  1797198503
  ],
  [
   "Firewood Chop",
@@ -25679,7 +25766,7 @@
   "https://screen.toys/firewood/",
   "Games",
   "",
-  1797194913
+  1797198503
  ],
  [
   "Elastic Man",
@@ -25688,7 +25775,7 @@
   "https://www.adultswim.com/etcetera/elastic-man",
   "Games",
   "https://i.cdn.turner.com/adultswim/big/img/2019/05/08/adult-swim.jpg",
-  1797194913
+  1797198503
  ],
  [
   "Nuke Simulation",
@@ -25697,16 +25784,7 @@
   "https://nukesimulation.com/",
   "Games",
   "https://nukesimulation.com/og-image.png",
-  1797194913
- ],
- [
-  "Sty Scraper",
-  "Sty Scraper",
-  "Build a tower of junk and rise high above the muck!",
-  "https://vole.wtf/styscraper/",
-  "Games",
-  "https://vole.wtf/styscraper/social.jpg",
-  1797194912
+  1797198503
  ],
  [
   "Stack Slice",
@@ -25715,7 +25793,7 @@
   "https://www.bored.com/arcade/stack-slice/",
   "Games",
   "https://www.bored.com/arcade/stack-slice/thumbnail.webp",
-  1797194912
+  1797198502
  ],
  [
   "Penga",
@@ -25724,7 +25802,7 @@
   "https://vole.wtf/penga/",
   "Games",
   "https://vole.wtf/penga/social.jpg?v=2",
-  1797194912
+  1797198502
  ],
  [
   "One Stroke",
@@ -25733,34 +25811,16 @@
   "https://gamefinity.io/game/one-stroke",
   "Games",
   "https://cdn.gamefinity.org/one-stroke/media/d9855361c3193e16/og.jpg",
-  1797194912
+  1797198502
  ],
  [
-  "Spend Elon’s Money",
-  "Spend Elon’s Money",
-  "Tap the button below to play.",
-  "https://neal.fun/spend-elon/",
+  "Cubicle Wreck",
+  "Cubicle Wreck",
+  "One small empty office and everything in it breaks. How big is your damage bill?",
+  "https://www.bored.com/arcade/cubicle-wreck/",
   "Games",
-  "",
-  1797194911
- ],
- [
-  "Battle Draw",
-  "Battle Draw",
-  "Tap the button below to play.",
-  "https://neal.fun/battle-draw/",
-  "Games",
-  "",
-  1797194911
- ],
- [
-  "Wobble Tower",
-  "Wobble Tower",
-  "Drop blocks from a swinging crane and stack them as high as you can. Real physics means the tower wobbles, sways in the wind and can topple. How many metres can you reach?",
-  "https://www.bored.com/arcade/wobble-tower/",
-  "Games",
-  "https://www.bored.com/arcade/wobble-tower/thumbnail.webp",
-  1797194911
+  "https://www.bored.com/arcade/cubicle-wreck/thumbnail.webp?v=2",
+  1797198502
  ],
  [
   "Pour Point",
@@ -25769,7 +25829,7 @@
   "https://www.bored.com/arcade/pour-point/",
   "Games",
   "https://www.bored.com/arcade/pour-point/thumbnail.webp",
-  1797194911
+  1797198501
  ],
  [
   "Tennis",
@@ -25778,7 +25838,43 @@
   "https://www.bored.com/arcade/tennis/",
   "Games",
   "https://www.bored.com/arcade/tennis/thumbnail.webp",
-  1797194911
+  1797198501
+ ],
+ [
+  "Sty Scraper",
+  "Sty Scraper",
+  "Build a tower of junk and rise high above the muck!",
+  "https://vole.wtf/styscraper/",
+  "Games",
+  "https://vole.wtf/styscraper/social.jpg",
+  1797198501
+ ],
+ [
+  "Spend Elon’s Money",
+  "Spend Elon’s Money",
+  "Tap the button below to play.",
+  "https://neal.fun/spend-elon/",
+  "Games",
+  "",
+  1797198500
+ ],
+ [
+  "Battle Draw",
+  "Battle Draw",
+  "Tap the button below to play.",
+  "https://neal.fun/battle-draw/",
+  "Games",
+  "",
+  1797198500
+ ],
+ [
+  "Wobble Tower",
+  "Wobble Tower",
+  "Drop blocks from a swinging crane and stack them as high as you can. Real physics means the tower wobbles, sways in the wind and can topple. How many metres can you reach?",
+  "https://www.bored.com/arcade/wobble-tower/",
+  "Games",
+  "https://www.bored.com/arcade/wobble-tower/thumbnail.webp",
+  1797198500
  ],
  [
   "Bandcamp Daily",
