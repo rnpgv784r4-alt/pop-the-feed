@@ -157,6 +157,7 @@
    "name": "Hyperallergic",
    "home": "https://hyperallergic.com",
    "feeds": [
+    "https://hyperallergic.com/latest/rss/",
     "https://hyperallergic.com/feed/"
    ],
    "cat": "Art"
@@ -165,6 +166,7 @@
    "name": "It's Nice That",
    "home": "https://www.itsnicethat.com",
    "feeds": [
+    "https://feeds2.feedburner.com/itsnicethat/SlXC",
     "https://www.itsnicethat.com/rss"
    ],
    "cat": "Art"
@@ -274,7 +276,9 @@
   {
    "name": "Hi-Frctose Magazine",
    "home": "https://hifructose.com/",
-   "feeds": [],
+   "feeds": [
+    "https://hifructose.com/feed/"
+   ],
    "cat": "Art"
   },
   {
@@ -286,7 +290,9 @@
   {
    "name": "The Conversation",
    "home": "https://theconversation.com/topics/history-180",
-   "feeds": [],
+   "feeds": [
+    "https://theconversation.com/topics/history-180/articles.atom"
+   ],
    "cat": "History"
   },
   {
@@ -298,13 +304,17 @@
   {
    "name": "Long Reads",
    "home": "https://longreads.com/",
-   "feeds": [],
+   "feeds": [
+    "https://longreads.com/feed/"
+   ],
    "cat": "Oddities"
   },
   {
    "name": "Damn Interesting",
    "home": "https://www.damninteresting.com/",
-   "feeds": [],
+   "feeds": [
+    "https://www.damninteresting.com/feeds/everything/"
+   ],
    "cat": "Oddities"
   },
   {
@@ -322,19 +332,25 @@
   {
    "name": "XKCD",
    "home": "https://xkcd.com/",
-   "feeds": [],
+   "feeds": [
+    "https://xkcd.com/atom.xml"
+   ],
    "cat": "Entertainment"
   },
   {
    "name": "Scientific American",
    "home": "https://www.scientificamerican.com/",
-   "feeds": [],
+   "feeds": [
+    "https://www.scientificamerican.com/platform/syndication/rss/"
+   ],
    "cat": "Science"
   },
   {
    "name": "Pop Sci",
    "home": "https://www.popsci.com/",
-   "feeds": [],
+   "feeds": [
+    "https://www.popsci.com/feed/"
+   ],
    "cat": "Science"
   },
   {
@@ -346,13 +362,17 @@
   {
    "name": "AV Club",
    "home": "https://www.avclub.com/",
-   "feeds": [],
+   "feeds": [
+    "https://www.avclub.com/rss.xml"
+   ],
    "cat": "Entertainment"
   },
   {
    "name": "Tech Spot",
    "home": "https://www.techspot.com/",
-   "feeds": [],
+   "feeds": [
+    "https://www.techspot.com/backend.xml"
+   ],
    "cat": "Science"
   },
   {
@@ -370,25 +390,33 @@
   {
    "name": "Drowned In Sound",
    "home": "https://www.drownedinsound.org/",
-   "feeds": [],
+   "feeds": [
+    "https://www.drownedinsound.org/rss/"
+   ],
    "cat": "Entertainment"
   },
   {
    "name": "Talk House",
    "home": "https://talkhouse.com/",
-   "feeds": [],
+   "feeds": [
+    "https://talkhouse.com/feed"
+   ],
    "cat": "Entertainment"
   },
   {
    "name": "Beat In My Bones",
    "home": "https://beatinmybones.com/",
-   "feeds": [],
+   "feeds": [
+    "https://beatinmybones.com/feed/"
+   ],
    "cat": "Entertainment"
   },
   {
    "name": "The Data Drop",
    "home": "https://sheets.works/data-viz",
-   "feeds": [],
+   "feeds": [
+    "https://sheets.works/feed.xml"
+   ],
    "cat": "Science"
   },
   {
@@ -766,7 +794,9 @@
   {
    "name": "Indie Wire",
    "home": "https://www.indiewire.com/",
-   "feeds": [],
+   "feeds": [
+    "https://www.indiewire.com/feed/rss/"
+   ],
    "cat": "Entertainment"
   },
   {
@@ -784,7 +814,9 @@
   {
    "name": "The Daily Art Magazine",
    "home": "https://www.dailyartmagazine.com/",
-   "feeds": [],
+   "feeds": [
+    "https://www.dailyartmagazine.com/feed/"
+   ],
    "cat": "Art"
   },
   {
@@ -826,13 +858,17 @@
   {
    "name": "Live Science",
    "home": "https://www.livescience.com/premium?utm_source=internal_nav&utm_medium=mobile_header_nav&utm_campaign=live_science_pro",
-   "feeds": [],
+   "feeds": [
+    "https://www.livescience.com/feeds.xml"
+   ],
    "cat": "Science"
   },
   {
    "name": "Psy Secrets",
    "home": "https://psysecrets.info/category/neuroscience/",
-   "feeds": [],
+   "feeds": [
+    "https://psysecrets.info/category/neuroscience/feed/"
+   ],
    "cat": "Science"
   },
   {

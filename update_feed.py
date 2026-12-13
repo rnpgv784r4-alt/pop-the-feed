@@ -1,4 +1,4 @@
-import os, json, re, html, urllib.request, urllib.parse, xml.etree.ElementTree as ET
+import os, json, re, html, urllib.request, urllib.error, urllib.parse, xml.etree.ElementTree as ET
 from email.utils import parsedate_to_datetime
 from datetime import datetime
 from concurrent.futures import ThreadPoolExecutor
@@ -116,7 +116,41 @@ def text(e, *names):
 def _get(url):
     return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=25).read(3000000)
 
+RETRY_LEFT = 12        # second tries allowed in one run, so retries can't push the job past its time limit
+TIMEOUT_RETRY_LEFT = 3 # of those, how many may follow a timeout (each can cost another 40 seconds)
+
+def _busy(e):
+    """How long to wait before a second try, or None if trying again won't help (403, 404 and the like)."""
+    if isinstance(e, urllib.error.HTTPError):
+        if e.code == 429 or 500 <= e.code < 600:
+            try:
+                wait = int((e.headers or {}).get("Retry-After") or 5)
+            except (TypeError, ValueError):
+                wait = 5
+            return max(2, min(wait, 15))
+        return None
+    if isinstance(e, (TimeoutError, urllib.error.URLError, ConnectionError)):
+        return 3
+    return None
+
 def get(url, limit=40):
+    # A site that is busy (too many requests, a server error, a timeout) gets one second try after a short wait.
+    global RETRY_LEFT, TIMEOUT_RETRY_LEFT
+    try:
+        return _get_once(url, limit)
+    except Exception as e:
+        wait = _busy(e)
+        timed_out = isinstance(e, TimeoutError) or "timed out" in str(e).lower()
+        if wait is None or RETRY_LEFT <= 0 or (timed_out and TIMEOUT_RETRY_LEFT <= 0):
+            raise
+        RETRY_LEFT -= 1
+        if timed_out:
+            TIMEOUT_RETRY_LEFT -= 1
+        print("  busy, trying again in %ds:" % wait, url, e)
+        time.sleep(wait)
+        return _get_once(url, limit)
+
+def _get_once(url, limit=40):
     # hard time limit per feed: a slow or stuck site is skipped instead of holding up the whole run
     import threading
     box = {}
@@ -344,6 +378,17 @@ def parse(name, data):
     except Exception:
         pass
     return loose(name, data)
+
+def reddit_feeds(*urls):
+    """Feed addresses to try for a subreddit. Reddit often turns away servers on www.reddit.com but lets old.reddit.com through."""
+    out = []
+    for u in urls:
+        m = re.match(r"https?://(?:www\.|old\.|new\.|m\.)?reddit\.com/r/([A-Za-z0-9_]+)", str(u or ""), re.I)
+        if m:
+            for f in ("https://old.reddit.com/r/%s/.rss" % m.group(1), "https://www.reddit.com/r/%s/.rss" % m.group(1)):
+                if f not in out:
+                    out.append(f)
+    return out
 
 def discover(home):
     page = get(home).decode("utf-8", "ignore")
@@ -983,8 +1028,15 @@ def user_stories():
                 continue
             FEED_CAP = USER_PER_SITE
             got = []
+            for f in reddit_feeds(url):
+                try:
+                    got = parse(name, get(f))
+                except Exception as e:
+                    print("  user reddit feed failed", name, f, e)
+                if got:
+                    break
             try:
-                if re.search(r"(/feed|/rss|\.xml|\.rss|/atom)", url, re.I):
+                if not got and re.search(r"(/feed|/rss|\.xml|\.rss|/atom)", url, re.I):
                     got = parse(name, get(url))
                 if not got:
                     for f in discover(url):
@@ -1095,12 +1147,15 @@ def main():
             print(name, "1 (game page)")
             stories += got
             continue
-        for url in feeds:
+        tries = list(feeds) + [f for f in reddit_feeds(home, *feeds) if f not in feeds]
+        for url in tries:
             try:
                 got = parse(name, get(url))
             except Exception as e:
                 print("  try failed", name, url, e)
             if got:
+                if url not in feeds:
+                    print("  found feed for", name, url)
                 break
         if not got and home:
             try:
