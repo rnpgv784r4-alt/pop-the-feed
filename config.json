@@ -296,12 +296,6 @@
    "cat": "History"
   },
   {
-   "name": "American History",
-   "home": "https://learnaboutamerica.com/american-history",
-   "feeds": [],
-   "cat": "History"
-  },
-  {
    "name": "Long Reads",
    "home": "https://longreads.com/",
    "feeds": [
@@ -648,6 +642,38 @@
    "home": "https://www.todayifoundout.com",
    "feeds": [
     "https://www.todayifoundout.com/index.php/feed/"
+   ],
+   "cat": "History"
+  },
+  {
+   "name": "American Heritage",
+   "home": "https://www.americanheritage.com",
+   "feeds": [
+    "https://www.americanheritage.com/rss.xml"
+   ],
+   "cat": "History"
+  },
+  {
+   "name": "Headlines & Heroes",
+   "home": "https://blogs.loc.gov/headlinesandheroes/",
+   "feeds": [
+    "https://blogs.loc.gov/headlinesandheroes/feed/"
+   ],
+   "cat": "History"
+  },
+  {
+   "name": "Ephemeral New York",
+   "home": "https://ephemeralnewyork.wordpress.com",
+   "feeds": [
+    "https://ephemeralnewyork.wordpress.com/feed/"
+   ],
+   "cat": "History"
+  },
+  {
+   "name": "The Bowery Boys",
+   "home": "https://www.boweryboyshistory.com",
+   "feeds": [
+    "https://www.boweryboyshistory.com/feed"
    ],
    "cat": "History"
   },
