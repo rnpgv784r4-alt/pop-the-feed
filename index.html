@@ -967,7 +967,7 @@ function showStory(st){cur=st;markRead(st[3]);if(SF&&st[0]===SF.src)SF.seen.add(
  setTimeout(()=>$('ov').classList.add('show'),90);
 }
 /* B32: reader stories show their full text in the story modal, scrollable in place; the Reader button still opens the full reader */
-function smFill(st){const bx=$('smx'),bl=Array.isArray(st[7])?st[7]:[],on=bl.some(b=>b[0]==='p');$('card').classList.toggle('rdin',on);bx.textContent='';bx.scrollTop=0;bx.classList.remove('end');bx.style.maxHeight='';if(!on)return;
+function smFill(st){smGrowOff();const bx=$('smx'),bl=Array.isArray(st[7])?st[7]:[],on=bl.some(b=>b[0]==='p');$('card').classList.toggle('rdin',on);bx.textContent='';bx.scrollTop=0;bx.classList.remove('end');bx.style.maxHeight='';if(!on)return;
  const ps=bl.filter(b=>b[0]==='p'),s=(st[2]||'').trim();let prev=/longreads/i.test(st[0]||'');
  if(s&&!/^Tap the button/.test(s)){const k=s.replace(/[\s.…]+$/,'').slice(0,40);if(!(ps[0]&&ps[0][1].startsWith(k))){const l=document.createElement('p');l.className='lede';l.textContent=s;bx.appendChild(l)}}
  bl.forEach(b=>{const k=b[0],v=b[1];
@@ -981,7 +981,24 @@ function smFit(){const bx=$('smx'),cd=$('card'),ov=$('ov');if(!cd.classList.cont
  const rest=cd.offsetHeight-bx.offsetHeight,av=ov.clientHeight-cd.offsetTop-rest-14;bx.style.maxHeight=Math.round(Math.max(116,Math.min(av,440)))+'px';smEnd()}
 function smEnd(){const bx=$('smx');bx.classList.toggle('end',bx.scrollTop+bx.clientHeight>=bx.scrollHeight-4)}
 $('smx').addEventListener('scroll',smEnd,{passive:true});
-window.addEventListener('resize',()=>{if(cur)smFit()});
+window.addEventListener('resize',()=>{if(cur){smGrowOff();smFit()}});
+/* B33: hold a thumb on the story text (~0.45s) and the card's top grows up to just under the category chips; its bottom stays put, so more text shows. Hold again to shrink it back. Every new story (swipe, Next, reopen) starts at normal size. */
+var smBig=0,smTop0=0;
+function smGrowOff(){const cd=$('card');smBig=0;cd.classList.remove('smbig');cd.style.top=''}
+function smGrow(){const cd=$('card'),bx=$('smx'),ct=$('cats');if(!cur||!ct||!cd.classList.contains('rdin')||swBusy||rdOpen)return;
+ if(smBig){const b=bx.getBoundingClientRect().height,d=smBig;smBig=0;bx.style.maxHeight=Math.max(116,Math.round(b-d))+'px';cd.style.top=smTop0+'px';
+  setTimeout(()=>{if(!smBig){cd.classList.remove('smbig');cd.style.top=''}},360);setTimeout(smEnd,360);return}
+ if(bx.scrollHeight<=bx.clientHeight+4)return; /* whole story already shows */
+ const top=cd.offsetTop,goal=Math.round(ct.getBoundingClientRect().bottom+8),d=top-goal;if(d<12)return;
+ const b=bx.getBoundingClientRect().height;smTop0=top;
+ bx.style.maxHeight=b+'px';cd.style.top=top+'px';void cd.offsetWidth;cd.classList.add('smbig');
+ smBig=d;cd.style.top=goal+'px';bx.style.maxHeight=Math.round(b+d)+'px';setTimeout(smEnd,360)}
+(function(){const bx=$('smx');let tm=0,x0=0,y0=0;const stop=()=>{clearTimeout(tm);tm=0};
+ bx.addEventListener('pointerdown',e=>{stop();x0=e.clientX;y0=e.clientY;tm=setTimeout(()=>{tm=0;smGrow()},450)},{passive:true});
+ bx.addEventListener('pointermove',e=>{if(tm&&Math.hypot(e.clientX-x0,e.clientY-y0)>10)stop()},{passive:true});
+ ['pointerup','pointercancel','pointerleave'].forEach(t=>bx.addEventListener(t,stop,{passive:true}));
+ bx.addEventListener('scroll',stop,{passive:true});
+ bx.addEventListener('contextmenu',e=>e.preventDefault())})();
 function closeCard(){closedAt=Date.now();vpStop();if(G&&G.state==='card'){G.state='next';setTimeout(nextRound,200)}$('ov').classList.remove('show');document.querySelectorAll('.cat.lit').forEach(e=>e.classList.remove('lit'));SF=null;$('card').classList.remove('sf');cur=null;const pc=pendingCat;pendingCat=null;if(popped>=N){$('reset').classList.add('ready');$('toast').style.display='block';setTimeout(()=>$('toast').style.display='none',3500)}if(pc)celebrate(pc,popped>=N);if(pendingAch){const a=pendingAch;pendingAch=null;setTimeout(()=>showAch(a),pc?900:250)}}
 /* Reader view: the story popup grows into a full-screen, scrollable reader (transform + opacity only) */
 let rdOpen=false,rdAt=0,rdTm=0,rdDone=false,rdSt=null;
@@ -1680,5 +1697,7 @@ body.gaming #snow{display:none}
 #smx h3{margin:18px 0 8px;color:#fff;font:600 17px/1.25 'Fraunces',Georgia,'Times New Roman',serif}
 #smx img{display:block;width:100%;height:auto;margin:4px 0 14px;border-radius:6px;border:1px solid rgb(216 166 244 / 45%);background:#2f1736}
 #smx .smpv{margin:14px 0 4px;padding:10px 12px;border:1px solid #c9a227;border-radius:8px;background:rgba(255,226,122,.12);color:#ffe9a8;font:600 13px/1.4 -apple-system,system-ui,sans-serif;text-align:center}
+#ov #card.smbig{transition:top .32s cubic-bezier(.2,.8,.2,1),transform .32s cubic-bezier(.2,.9,.3,1)}
+#ov #card.smbig #smx{transition:max-height .32s cubic-bezier(.2,.8,.2,1)}
 #smx::-webkit-scrollbar{width:4px}#smx::-webkit-scrollbar-thumb{background:rgb(216 166 244 / 45%);border-radius:2px}
 </style><script>(function(){var c=document.getElementById('card'),r=document.getElementById('row');if(!c||!r)return;function f(){try{var d=r.getBoundingClientRect().bottom-c.getBoundingClientRect().top;if(d>40&&d<400)c.style.setProperty('--story-fade-depth',Math.round(d)+'px')}catch(e){}}f();if(window.ResizeObserver)new ResizeObserver(f).observe(r);if(window.MutationObserver)new MutationObserver(f).observe(r,{childList:true,characterData:true,subtree:true,attributes:true});window.addEventListener('resize',f)})()</script></body></html>
