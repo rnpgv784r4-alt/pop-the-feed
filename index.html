@@ -982,7 +982,7 @@ function smFit(){const bx=$('smx'),cd=$('card'),ov=$('ov');if(!cd.classList.cont
 function smEnd(){const bx=$('smx');bx.classList.toggle('end',bx.scrollTop+bx.clientHeight>=bx.scrollHeight-4)}
 $('smx').addEventListener('scroll',smEnd,{passive:true});
 window.addEventListener('resize',()=>{if(cur){smGrowOff();smFit()}});
-/* B33: hold a thumb on the story text (~0.45s) and the card's top grows up to just under the category chips; its bottom stays put, so more text shows. Hold again to shrink it back. Every new story (swipe, Next, reopen) starts at normal size. */
+/* B33: double tap the story text and the card's top grows up to just under the category chips; its bottom stays put, so more text shows. Double tap again to shrink it back. Every new story (swipe, Next, reopen) starts at normal size. */
 var smBig=0,smTop0=0;
 function smGrowOff(){const cd=$('card');smBig=0;cd.classList.remove('smbig');cd.style.top=''}
 function smGrow(){const cd=$('card'),bx=$('smx'),ct=$('cats');if(!cur||!ct||!cd.classList.contains('rdin')||swBusy||rdOpen)return;
@@ -993,11 +993,14 @@ function smGrow(){const cd=$('card'),bx=$('smx'),ct=$('cats');if(!cur||!ct||!cd.
  const b=bx.getBoundingClientRect().height;smTop0=top;
  bx.style.maxHeight=b+'px';cd.style.top=top+'px';void cd.offsetWidth;cd.classList.add('smbig');
  smBig=d;cd.style.top=goal+'px';bx.style.maxHeight=Math.round(b+d)+'px';setTimeout(smEnd,360)}
-(function(){const bx=$('smx');let tm=0,x0=0,y0=0;const stop=()=>{clearTimeout(tm);tm=0};
- bx.addEventListener('pointerdown',e=>{stop();x0=e.clientX;y0=e.clientY;tm=setTimeout(()=>{tm=0;smGrow()},450)},{passive:true});
- bx.addEventListener('pointermove',e=>{if(tm&&Math.hypot(e.clientX-x0,e.clientY-y0)>10)stop()},{passive:true});
- ['pointerup','pointercancel','pointerleave'].forEach(t=>bx.addEventListener(t,stop,{passive:true}));
- bx.addEventListener('scroll',stop,{passive:true});
+(function(){const bx=$('smx');let t0=0,x0=0,y0=0,lt=0,lx=0,ly=0,mv=false;
+ /* double tap on the story text grows/shrinks the card. Done on touchend (iOS can cancel pointer events on text) plus dblclick for mice. */
+ bx.addEventListener('touchstart',e=>{if(e.touches.length!==1){t0=0;return}const t=e.touches[0];t0=Date.now();x0=t.clientX;y0=t.clientY;mv=false},{passive:true});
+ bx.addEventListener('touchmove',e=>{const t=e.touches[0];if(t&&Math.hypot(t.clientX-x0,t.clientY-y0)>10)mv=true},{passive:true});
+ bx.addEventListener('touchend',e=>{if(!t0||mv||Date.now()-t0>350){lt=0;return}const n=Date.now();
+  if(lt&&n-lt<380&&Math.hypot(x0-lx,y0-ly)<40){lt=0;if(e.cancelable)e.preventDefault();smGrow();return}
+  lt=n;lx=x0;ly=y0},{passive:false});
+ bx.addEventListener('dblclick',e=>{if(e.sourceCapabilities&&e.sourceCapabilities.firesTouchEvents)return;e.preventDefault();smGrow()});
  bx.addEventListener('contextmenu',e=>e.preventDefault())})();
 function closeCard(){closedAt=Date.now();vpStop();if(G&&G.state==='card'){G.state='next';setTimeout(nextRound,200)}$('ov').classList.remove('show');document.querySelectorAll('.cat.lit').forEach(e=>e.classList.remove('lit'));SF=null;$('card').classList.remove('sf');cur=null;const pc=pendingCat;pendingCat=null;if(popped>=N){$('reset').classList.add('ready');$('toast').style.display='block';setTimeout(()=>$('toast').style.display='none',3500)}if(pc)celebrate(pc,popped>=N);if(pendingAch){const a=pendingAch;pendingAch=null;setTimeout(()=>showAch(a),pc?900:250)}}
 /* Reader view: the story popup grows into a full-screen, scrollable reader (transform + opacity only) */
