@@ -730,15 +730,6 @@
   ]
  ],
  [
-  "Print Magazine",
-  "- PRINT Magazine",
-  "PRINT Magazine",
-  "https://www.printmag.com/wp-json/woocommerce-analytics/v1/track",
-  "Art",
-  "",
-  1797178112
- ],
- [
   "mymodernmet.com",
   "Marlo Pascual Transforms Anonymous Vintage Portraits Into Unexpected Sculptural Works",
   "Marlo Pascual Transforms Anonymous Vintage Portraits Into Unexpected Sculptural Works American artist Marlo Pascual (1972–2020) challenged the boundaries between photography and sculpture…",
@@ -1209,6 +1200,15 @@
     "Anyone who makes such an offer or request is not an NPR employee and does not represent NPR."
    ]
   ]
+ ],
+ [
+  "Guitar Player",
+  "Peter Frampton on his lifelong friendship with David Bowie",
+  "As he celebrates his new documentary, Frampton looks back on his work and friendships with Bowie, Steve Marriott, Hank Marvin and John Entwistle",
+  "https://www.guitarplayer.com/guitarists/peter-frampton-on-his-lifelong-friendship-with-david-bowie-and-the-airplane-scare-that-defined-it-dave-said-you-go-first",
+  "Art",
+  "https://cdn.mos.cms.futurecdn.net/PvMogHri5gSHjYcizW5Uhd-2000-80.jpg",
+  1797091780
  ],
  [
   "IMDb",
@@ -2501,11 +2501,81 @@
  [
   "Print Magazine",
   "Production Designer Christopher Glass is Keeping Practical Worlds Alive On Screen",
-  "Production Designer Christopher Glass is Keeping Practical Worlds Alive On Screen PRINT Magazine",
+  "The production designer for I Love Boosters, The Jungle Book, and others shares his creative journey and commitment to building physical worlds in-camera in the modern age of movie-making.",
   "https://www.printmag.com/film-and-motion-design/production-designer-christopher-glass/",
   "Art",
-  "",
-  1796997600
+  "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/Screenshot-2024-10-11-at-20.06.27.jpeg?resize=1000%2C369&quality=89&ssl=1",
+  1797001200,
+  [
+   [
+    "p",
+    "A movie, TV show, or even a commercial is the result of immense creative collaboration. The team assembled to bring this sort of media to life can be as vast as it is dynamic, with every member playing an important role. A production designer is one such piece of the puzzle, who is essential to realizing the visual world of a film or series and figuring out how to make ideas a reality on screen. Award-winning production designer Christopher Glass has been building physical, practical worlds across film, TV, and commercials throughout his career, and has been keeping those techniques alive as the industry has undergone extreme technological changes."
+   ],
+   [
+    "p",
+    "With studios increasingly turning to AI tools and digital VFX, Glass strives to continue physically building the worlds actors inhabit and cameras capture. Most recently, he was the production designer on Boots Riley’s I Love Boosters (2026) in which he and his team built its surreal world in-camera, using custom sets, miniatures, stop-motion, and puppets."
+   ],
+   [
+    "p",
+    "Below, Glass walks me through his journey to production design and unpacks certain marquee projects that brought out the best in him as an artist."
+   ],
+   [
+    "i",
+    "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/Screenshot-2024-10-11-at-20.06.27.jpeg?resize=1000%2C369&quality=89&ssl=1"
+   ],
+   [
+    "i",
+    "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/IMG_4698-2.jpg?resize=1000%2C563&quality=89&ssl=1"
+   ],
+   [
+    "p",
+    "Can you walk me through your origin story as a production designer, and your path to the film industry?"
+   ],
+   [
+    "p",
+    "My origin story is definitely different from a lot of production designers. I come from an interesting family; my grandparents were circus clowns and puppeteers and cartoonists and my great-grandfather was a vaudeville performer. And film kind of feels like a circus sometimes! Then my dad was a designer for a local NBC-affiliate news TV station in Atlanta, so I was exposed to storyboarding, title graphics, flying logos, and set design of the news desk. In college he worked at Bob Baker’s Marionettes in the 60s, and he actually did some of the puppeteering on some of the original Star Trek episodes."
+   ],
+   [
+    "p",
+    "In general, my father was very much into film. He didn’t actually work in the film industry per se, but he would get these magazines called Cinefantastique , which I wish still existed. It’s one of the best filmmaking magazines from the 70s and 80s. Basically, there would be a whole issue just about David Lynch and how he made Eraserhead and Dune , and then there’d be a whole issue about Alien or John Carpenter’s The Thing . It was very genre focused and that’s kind of what hooked me in—genre movies and how they were made. As a kid, it was fascinating. I saw Alien in the theater at a very young age, like, too young. I was about six, it scared the shit out of me. But I wanted to know how they made it. So that started a lifelong journey of wanting to work in film."
+   ],
+   [
+    "i",
+    "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/11/IMG_4030-2.jpg?resize=768%2C1024&quality=89&ssl=1"
+   ],
+   [
+    "i",
+    "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/11/IMG_4027-2.jpg?resize=1000%2C750&quality=89&ssl=1"
+   ],
+   [
+    "p",
+    "I’ve always been able to draw, so once I got out of college, I put two and two together, and I started to apprentice with a storyboard artist in Atlanta doing advertising, and the movie Ronin with John Frankenheimer, and one of the Spider-Man movies with Sam Raimi. So then I threw myself into it, that’s sort of how I am. I was like, I’m going to learn how to do this."
+   ],
+   [
+    "p",
+    "Eventually I moved out to LA, and started getting into storyboarding commercials and then got into movies. My big movie break storyboarding-wise was The Last Samurai with Tom Cruise. Ed Zwick was the director, and that really opened my mind to every aspect of filmmaking. That was sort of my de facto graduate school."
+   ],
+   [
+    "i",
+    "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/IMG_0020-2.jpg?resize=1000%2C750&quality=89&ssl=1"
+   ],
+   [
+    "p",
+    "Can you elaborate on that Last Samurai production experience and the specific ways it taught you about filmmaking beyond storyboarding?"
+   ],
+   [
+    "p",
+    "It was a fantastic experience. I got to live in New Zealand. We were in a small town in the middle of nowhere, and all the departments were together. There was this big warehouse building, and one area was costumes and the other was production design. You had special effects, the camera department, whatever. We were all in this one small town, there was nothing to do except work on this film, and we all hung out. I got exposed to a lot of different art department things, model making, and also costume."
+   ],
+   [
+    "p",
+    "The costumes, by Ngila Dickson, were fantastic in that movie. It was just a great, inspiring process. I got to be on set storyboarding because this is back before everything was remote. I got to be out on the battlefield…"
+   ],
+   [
+    "m",
+    ""
+   ]
+  ]
  ],
  [
   "Beautiful Bizarre Magazine",
@@ -2745,6 +2815,53 @@
   ]
  ],
  [
+  "Print Magazine",
+  "The Daily Heller: Non-AI Words That We Can Treasure",
+  "'Words We Keep' is on a quest to 'bring back the best of the internet.'",
+  "https://www.printmag.com/daily-heller/the-daily-heller-non-generative-words-that-we-can-treasure/",
+  "Art",
+  "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/6.png?resize=1000%2C615&quality=80&ssl=1",
+  1796990400,
+  [
+   [
+    "p",
+    "Bill Chien (Zheng Jian), a designer at Work & Co., is a founder and maker of a website that collects important, meaningful, inspiring sayings and epiphanies. He calls it Words We Keep . It’s a crowdsourced, non-commercial collection of the words people live by. “The idea is to bring back the best of the internet,” he explains, “where something a stranger once said might be exactly what someone needed to hear.”"
+   ],
+   [
+    "p",
+    "They can come from any culture, time or corner of life, from song lyrics to something a close friend once said, and each one meant something to someone. Anyone can contribute to the collection."
+   ],
+   [
+    "p",
+    "How long have you been working on this project?"
+   ],
+   [
+    "p",
+    "The idea came in June. I asked friends on Instagram to send me the words they live by through a Google Form, and spent the summer sketching and collecting. I started building the site in late September, working every night and weekend, and launched in October."
+   ],
+   [
+    "p",
+    "When I started, the goal was to bring out the best of the internet by building an archive of words of wisdom. Like a museum of words, or food for the mind. It’s meant to be inspiring and to help us through the hardest moments of life, like a friend sharing the words you needed to hear. But the site has taken on more flavors as new quotes come in. I was surprised by how personal some of the submissions were, and that’s what makes the site unique. The words don’t have to come from an old scholar. They can come from your family, your friends or you. And most importantly, each one comes with why it matters to that person."
+   ],
+   [
+    "p",
+    "It’s for anyone who needs a reminder or some inspiration, anyone who scrolls the internet, and anyone who has carried a line with them for years. I’ve had hard moments when the right words from someone got me through, and I hope this site will do the same for others."
+   ],
+   [
+    "p",
+    "How do you hope visitors will experience the site?"
+   ],
+   [
+    "p",
+    "Simply scroll, like walking down a collective memory lane, word after word. I hope people browse slowly, sit with the words, and dive deeper into any line that speaks to them. And hopefully, they leave their thoughts or contribute the words of their own lives too."
+   ],
+   [
+    "p",
+    "Everyone I’ve shared it with has loved it. One person told me, “This is something I want to bookmark forever and revisit.” Getting people to contribute has been the hard part, though. Many friends sent likes but not words, so I’ve been putting up posters on community boards and asking in person. The entries that do come in are often very personal, which makes each one feel like a gift."
+   ]
+  ]
+ ],
+ [
   "thequietus.com",
   "Tom Mudd – Cord Collisions",
   "Tom Mudd Cord Collisions The British computer music wizard recreates the guitar from scratch – as software PP-19: Cord Collisions by Tom Mudd A throughline in much of the AI slop I’ve…",
@@ -2756,11 +2873,41 @@
  [
   "Print Magazine",
   "Now Open For Entries: PRINT Awards 2027",
-  "Now Open For Entries: PRINT Awards 2027 PRINT Magazine",
+  "From a single book cover to a full brand identity, we want to see the work you spent time getting right. Enter at the Early Bird rate through January 20th.",
   "https://www.printmag.com/print-awards-3/now-open-for-entries-print-awards-2027/",
   "Art",
-  "",
-  1796974157
+  "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/CATEGORIES-768x1024-1.png?resize=768%2C1024&quality=80&ssl=1",
+  1796977757,
+  [
+   [
+    "p",
+    "PRINT has always celebrated designers for their ideas and the craft it takes to bring them to life. Year after year, the PRINT Awards recognize inventive work that shows what can happen when a strong idea is carried through to the smallest detail. From a single book cover to a full brand identity, we want to see the work you spent time getting right. Show us how you brought an idea to life through type, gave it rhythm through motion, or made it something we could hold through packaging."
+   ],
+   [
+    "i",
+    "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/CATEGORIES-768x1024-1.png?resize=768%2C1024&quality=80&ssl=1"
+   ],
+   [
+    "i",
+    "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/EARLY-BIRD-RATE-ENDS-1-1.png?resize=768%2C1024&quality=80&ssl=1"
+   ],
+   [
+    "p",
+    "As the design industry changes, so do the PRINT Awards. What we look for stays the same. We want to see what you imagined and the choices you made to bring that idea to life."
+   ],
+   [
+    "p",
+    "The 2027 PRINT Awards celebrate the craft behind those decisions and the ideas that show us where design can go next. This year, we’ve reworked our categories to make it easier to find a home for your work, with dedicated places for everything from zines and independent publications to packaging systems, digital experiences, and motion identities."
+   ],
+   [
+    "p",
+    "Whether you’re entering as an independent designer, a studio, an in-house team, or a student, send us the project you’re proud to put your name on."
+   ],
+   [
+    "p",
+    "Submit by January 20th, 2027, to enter at the"
+   ]
+  ]
  ],
  [
   "A Closer Listen",
@@ -2885,15 +3032,6 @@
   "Art",
   "",
   1796933854
- ],
- [
-  "Yahoo News Canada",
-  "David Byrne says the quiet part out loud about Olivia Rodrigo",
-  "Olivia Rodrigo is trying to carve out a career by doing things her own way, and David Byrne is fully behind that idea.",
-  "https://ca.news.yahoo.com/david-byrne-says-quiet-part-200004267.html",
-  "Art",
-  "https://s.yimg.com/lo/mysterio/api/65d32bffb7d121e9faaa0615dda708857df2b62d4240051019300c813137e0fc/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Faudiophix_articles_905%2F04ef3cccd62a867fc45dea31d56eead0.jpg_up.jpg",
-  1796932804
  ],
  [
   "GraffitiStreet",
@@ -3342,21 +3480,51 @@
   ]
  ],
  [
+  "Print Magazine",
+  "The Daily Heller: ACME Novelty Vs. Chris Ware and the Exploding Box",
+  "Ware's latest requires no signature. The post The Daily Heller: ACME Novelty Vs.",
+  "https://www.printmag.com/daily-heller/the-daily-heller-acme-novelty-vs-chris-ware-and-the-exploding-box/",
+  "Art",
+  "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/ACME21.cover_-2.jpg?resize=1000%2C752&quality=89&ssl=1",
+  1796904000,
+  [
+   [
+    "p",
+    "Two months ago I received a large manila tightly packed envelope via USPS with only a return address and nothing more. As is my practice, I threw it the corner where similar unnamed packages accumulate like CVS receipts in all my kitchen drawers. It wasn’t that I had no interest, but I had no motivation like on a cell phone, I protectively only answer the recognizable numbers or names. I am, however seduced by mail that come splattered with lots of colorful postage stamps. Return addresses with names are the prime incentives to yay or nay a delivery."
+   ],
+   [
+    "p",
+    "Late last week, though, in my Gmail inbox was a note from Drawn & Quarterly asking me to confirm receipt of Chris Ware’s recent Acme Novelty Library #21 . I was about to reply “no,” when I glanced at the aforementioned pile of unopened packages. Could the unattributed one be it? Take a wild guess."
+   ],
+   [
+    "i",
+    "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/ACME-21-Box-Exploded-1024x863.jpg?resize=1000%2C843&quality=89&ssl=1"
+   ],
+   [
+    "p",
+    "It is funny how synchronicity works: Just the day before getting the mystery package, while watching the film Coyote Vs. ACME , I was thinking that Chris Ware must make a feature film about Jimmy Corrigan, the Smartest Kid on Earth . It would be a smash! And as is the case with random thoughts, I mentally segued to not having seen a new Ware production since his 2023 Acme Novelty Date Book . And then I thought, by the by, it is odd that Ware never signs his work with his name (that I can find), crediting only The ACME Novelty Library? (I should ask him “why” someday, but not today because I wanted to see what was in the mystery package.)"
+   ],
+   [
+    "p",
+    "Cutting through the tight shrinkwrap required a kitchen knife, which wounded my finger, so when I finally succeeded in wiping off the blood I realized it was indeed the ACME Novelty Libraries #21 in a specially constructed box that was designed, in part, to be folded into two modern office buildings that was labeled the “New Facility for our Operations.” This is actually the frame into which are placed four comics, “The Last Saturday No. 6,” “Alice White,” “Pandemic” and a broadsheet page of everything else in the box. Akin to Ware’s 2012 Building Stories , each one of the items is variously sized, differently themed with a cast of characters, some new to me. On the opening flap is a sobering recollection about Ware’s mom: “Doris Ann ‘Tanya’ Ware McCall (1943–2026),” about whom he confesses: “My mother was not the person I thought she was.”"
+   ],
+   [
+    "i",
+    "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/ACME-21-Booklets-1.jpg?resize=1000%2C822&quality=89&ssl=1"
+   ],
+   [
+    "p",
+    "As with everything—resin toys to lunchboxes—that Ware produces, we are greeted with empathic wry comedy and exquisite precise visual irony. His attention to graphic detail demands the reader’s attention; the few words he uses often speak loudly. His lettering is an art all its own. Although inspired by vintage commercial art and comics, his typography is not to be confused with self-conscious retro. His visual, verbal and alphabetic languages, so unique among illustrators and designers, make it unnecessary to sign his name—his signature pervades the entire work. With these books it is clear exactly who did what … and how much genius went into each."
+   ]
+  ]
+ ],
+ [
   "It's Nice That",
   "Club kids assemble – Gary Grimes on the nightlife inspirations of Madonna and Jordan Firstman",
   "It’s Nice That’s culture columnist celebrates the visual parallels between A24’s hit Club Kid and queen of pop Madonna’s most recent album – two modern masterpieces of dancefloor art.",
   "https://www.itsnicethat.com/articles/club-kids-gary-grimes-culture-column-101226",
   "Art",
   "https://m.itsnicethat.com/original_images/club_kid_jordan_firstman_a24_poster_compressed.jpeg?class=w1440",
-  1796900400
- ],
- [
-  "Print Magazine",
-  "The Daily Heller: ACME Novelty Vs. Chris Ware and the Exploding Box",
-  "The Daily Heller: ACME Novelty Vs. Chris Ware and the Exploding Box PRINT Magazine",
-  "https://www.printmag.com/daily-heller/the-daily-heller-acme-novelty-vs-chris-ware-and-the-exploding-box/",
-  "Art",
-  "",
   1796900400
  ],
  [
@@ -4152,6 +4320,77 @@
   1796821226
  ],
  [
+  "Print Magazine",
+  "The Daily Heller: When Is it Time to Retire?!",
+  "Growing old is not easy, and retirement does not make it any easier. The post The Daily Heller: When Is it Time to Retire?!",
+  "https://www.printmag.com/daily-heller/the-daily-heller-is-time-to-retire-part-one/",
+  "Art",
+  "https://i0.wp.com/www.printmag.com/wp-content/uploads/2023/05/Screen-Shot-2023-05-09-at-5.38.57-AM.png?resize=506%2C606&quality=80&ssl=1",
+  1796817600,
+  [
+   [
+    "p",
+    "This post was originally published on May 9, 2023, when I was taking a poll of artists and designers about their respective futures in the brave new work-a-day world. Most had not thought of or prepared for an inevitable graceful departure from work they had held so dear for a lifetime. Lately, however, I’ve heard from a number of colleagues that it’s time to anticipate what it would be like. For all of you entering this netherworld, here are some random thoughts …"
+   ],
+   [
+    "p",
+    "Time to Re-tire was a great slogan for Fisk Tires but time for retirement is a double-edged X-Acto: a release from and reward for decades of toil—for some. For others, it is a giant step into an abyss. Among the professions least likely to even consider cold-turkey retirement, illustrators and designers are high on the list. But inevitably the time will come when it is time."
+   ],
+   [
+    "p",
+    "The legal retirement age of 65 in the United States was secured by Franklin D. Roosevelt (who died two years short of the deadline) through the original Social Security Act of 1935. Americans born in 1960 or later, however, must wait until 67 to be eligible for their full Social Security benefits. So retiring before 65 exacts lower monthly payments. Regardless of your age, you should read Dana G. Smith’s informative article in The New York Times ; it details that when the bill was signed, average life expectancy was at a lower level and the majority of the workforce was involved in heavy industry."
+   ],
+   [
+    "p",
+    "Here are some reasons why designers and illustrators might consider retirement …"
+   ],
+   [
+    "p",
+    "When your staff of 20-somethings reminds you of your grandchildren."
+   ],
+   [
+    "p",
+    "When you neither care about nor know current branding-design-speak."
+   ],
+   [
+    "p",
+    "When you make cultural references that no one in the room knows."
+   ],
+   [
+    "p",
+    "When the once joyful act of making design becomes drudgery."
+   ],
+   [
+    "p",
+    "When your clients are as young as your grandchildren."
+   ],
+   [
+    "p",
+    "When you cannot remember the names of people on your staff like those of your grandchildren."
+   ],
+   [
+    "p",
+    "When your wisdom is not enough to sustain interest in what you have to say."
+   ],
+   [
+    "p",
+    "When your design work is a repeat of what you’ve done for the past 20 years."
+   ],
+   [
+    "p",
+    "When you feel uncomfortably out of place at a design gathering."
+   ],
+   [
+    "p",
+    "When all of the above, and more, makes you feel as though you’re in a constant fog."
+   ],
+   [
+    "p",
+    "Milton Glaser retired gradually during his last years. He often said, “If I cannot work, I’ll die.” I think that is the consensus among designers and illustrators in later years. Growing old is not easy, and retirement does not make it any easier."
+   ]
+  ]
+ ],
+ [
   "GraffitiStreet",
   "The Women Who Shaped Serbia’s Street Art Scene: Three Decades of Creativity and Solidarity",
   "From pioneering street interventions in the 1990s to monumental murals and women-led artistic initiatives, discover the artists who have shaped Serbia’s street art scene over three decades.",
@@ -4409,6 +4648,208 @@
    [
     "p",
     "Explore an archive of Visual AIDS projects on its website , and get your copy of Absence/Presence on Bookshop ."
+   ]
+  ]
+ ],
+ [
+  "Print Magazine",
+  "What Matters to Teri Bradi",
+  "Dagger agency president Teri Brady on thirty seconds of casino heroism, My Girl, caviar, and lady peas in this week's iteration of What Matters.",
+  "https://www.printmag.com/what-matters/what-matters/",
+  "Art",
+  "https://www.printmag.com/wp-content/uploads/2026/12/Teri_Brady.jpg",
+  1796755477,
+  [
+   [
+    "p",
+    "Teri Brady is the President of Dagger, the Atlanta-based independent agency, after two decades leading brands like Target, StreetEasy, Campari, and Panera — most recently as Managing Director at Mother New York. A Snellville, GA native, she’s known for being equally fluent in creative and the P&L, and for rebuilding what isn’t working rather than optimizing around it."
+   ],
+   [
+    "p",
+    "What is the thing you like doing most in the world?"
+   ],
+   [
+    "p",
+    "Sure, I could say spending time with friends and family. Or even traveling abroad, home cooked meals, sunsets on a boat, game nights, shopping, going to a Georgia game – would all be other things I could say."
+   ],
+   [
+    "p",
+    "But if we’re aiming to keep it real… then I gotta be honest. It’s being around a craps table in Vegas, putting money on hard ten – rallying all the strangers around the table (who also become your close-knit family for those 45 min) – to also put money on a hard ten. Then believing in yourself so much to call a hard ten. Actually throwing it, winning everyone money, and being a hero for those 30 seconds. Truly nothing I love more."
+   ],
+   [
+    "p",
+    "What is the first memory you have of being creative?"
+   ],
+   [
+    "p",
+    "When I was in third grade, I wrote a book report on Seahorses, and apparently it was so impressive that it transcended me into the gifted program in elementary school. Where I quickly learned that I was good at words and arts – but not so elite in math."
+   ],
+   [
+    "p",
+    "Calculus and trigonometry are for some people, but being creative with everything else can actually take you pretty far in life. Good thing I doubled down on what I was good at… and divested from sine, cosine, tangent."
+   ],
+   [
+    "p",
+    "I have a few tattoos that I would re-brief the artist on. But honestly, probably in my first 3 years in advertising, not speaking up more in meetings. I was always full of thoughts and ideas, but was always worried about saying the wrong thing. Once I started to speak up and trust my gut, the reactions and encouragement from more senior people in the room helped build my confidence."
+   ],
+   [
+    "p",
+    "How have you gotten over heartbreak?"
+   ],
+   [
+    "p",
+    "Getting over heartbreak is all relative to what you took away from it. My instances of heartbreak made me stronger in the end, and I always learned a bit more about myself."
+   ],
+   [
+    "p",
+    "Now, there are a few Georgia games that I am still heartbroken over, but revenge and anger are powerful emotions to harness."
+   ],
+   [
+    "p",
+    "The scene from ‘My Girl’ where Vada is trying to give Thomas J. his glasses at his funeral."
+   ],
+   [
+    "p",
+    "How long does the pride and joy of accomplishing something last for you?"
+   ],
+   [
+    "p",
+    "Organizing a closet – maybe an hour."
+   ],
+   [
+    "p",
+    "Working the Delta system to ensure an 8th consecutive year of being a Diamond Medallion is happening, or finessing a Delta One upgrade – a solid 3 days."
+   ],
+   [
+    "p",
+    "Selling in an actual good idea to a massive brand, or seeing a campaign I spent months working on go live – tends to be something I find pride and joy in forever."
+   ],
+   [
+    "p",
+    "Do you believe in an afterlife, and if so, what does that look like to you?"
+   ],
+   [
+    "p",
+    "I kinda like to think that our souls just live on forever in different forms or dimensions over time. To me, it looks like a version of me 150 years ago, ignoring the rules of what women could and should do, and probably forming an underground league of dice or cards to have a side hustle."
+   ],
+   [
+    "p",
+    "What do you hate most about yourself?"
+   ],
+   [
+    "p",
+    "That I’m naive to want the connections we make professionally to feel real, fun, and not superficial."
+   ],
+   [
+    "p",
+    "What do you love most about yourself?"
+   ],
+   [
+    "p",
+    "That I’m naive to want the connections we make professionally to feel real, fun, and not superficial."
+   ],
+   [
+    "p",
+    "What is your absolute favorite meal?"
+   ],
+   [
+    "p",
+    "Last meal would be a unique combo of Caviar and Champagne as an appetizer, followed by a home cooked meal of fried chicken, collard greens, squash casserole, lady peas, and biscuits."
+   ]
+  ]
+ ],
+ [
+  "Print Magazine",
+  "The Daily Heller: Glenn Bray’s Raw Culture, Photographed and Organized",
+  "For over 50 years, Glenn Bray has been shining a spotlight on some of the most outrageous, powerful and subversive artists.",
+  "https://www.printmag.com/daily-heller/the-daily-heller-glenn-bray/",
+  "Art",
+  "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/2.-Bookcover.jpg?resize=1000%2C862&quality=89&ssl=1",
+  1796731200,
+  [
+   [
+    "p",
+    "For over 50 years, Glenn Bray has been shining a spotlight on some of the most outrageous, powerful and subversive artists. He was the first to note and preserve what amounts to an alternative history of gritty American pop culture."
+   ],
+   [
+    "p",
+    "In his new book, At, With and About , Bray turns his focus on the potent Postwar landscape of the San Fernando Valley’s washed-up entertainers, suburbs and Hollywood debris that lit the fuse for a life of endless aesthetic engagement. A pop-cultural sociologist, Bray met and befriended some of the most off-the-wall icons of outré world as well as fellow travelers, collectors and dealers that make up the world of So Cal pop history. With all-new artist interviews and Bray’s own large-format photographs, this book bears graphic witness to it all with hundreds of images tracing his life of collecting art and befriending artists. Here we talk about the inspirations and priorities that drive his documentation."
+   ],
+   [
+    "i",
+    "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/2.-Bookcover.jpg?resize=1000%2C862&quality=89&ssl=1"
+   ],
+   [
+    "p",
+    "When did you begin compiling your scrapbooks? Can you explain your collection and how it has evolved over time?"
+   ],
+   [
+    "p",
+    "I started taking my own photographs of people and things at about age 14 in 1962. Like most people at that time, I had my photos developed and then placed them in scrapbooks. The process continued until 2002, when it all became digital and no plastic film was used anymore. That’s where my physical scrapbooks stop, and my photos went to files on my computer. Luckily, I saved 90% of my old plastic negatives, and I was able to scan them for best quality for the book."
+   ],
+   [
+    "i",
+    "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/TOR-JOHNSON.jpg?resize=1000%2C575&quality=89&ssl=1"
+   ],
+   [
+    "p",
+    "Scrapbooks like yours are personal and sacred—a lot like diaries. What moves you to share your life through this and other books?"
+   ],
+   [
+    "p",
+    "I have my collection of photo scrapbooks in my workroom, and about a year ago, I thought it was a shame that they were just sitting there on shelves not being shared. Not to boast, but I was wondering who else would have personal photos of people like Tor Johnson, Carl Barks, Basil Wolverton, Leonardo DiCaprio?"
+   ],
+   [
+    "i",
+    "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/SUNSET-STRIP.jpg?resize=1000%2C551&quality=89&ssl=1"
+   ],
+   [
+    "p",
+    "My social standing had been raised since the Netflix documentary on Stanislav Szukalski ( STRUGGLE ) was released in 2018 and the book of my personal art collection ( THE BLIGHTED EYE ) in 2015. Fantagraphics greenlit the idea of a photo book of my photos of artists, etc."
+   ],
+   [
+    "i",
+    "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/SAN-FERNANDO.jpg?resize=1000%2C558&quality=89&ssl=1"
+   ],
+   [
+    "p",
+    "Is collecting ephemeral culture a form of hoarding? Or is there more going on here than meets the eye?"
+   ],
+   [
+    "p",
+    "I suppose the idea collecting/hoarding is in the mind of the beholder. I’m sure “hoarders” like you see on the TV program really think they are collecting, and “collectors” don’t think they are hoarding. In my case, early on, I was told that I could save and keep magazines and comic books as I bought them as long as I kept them in order, so that my mother wouldn’t have to clean up my room. Looking back, it was a luxury given to me to be able to live in a space that I could have a trunk or a wall to store items that were important to me."
+   ],
+   [
+    "i",
+    "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/RICK-BAKER.jpg?resize=940%2C1024&quality=89&ssl=1"
+   ],
+   [
+    "p",
+    "How would you define the current book?"
+   ],
+   [
+    "p",
+    "I just wanted to share the photos and stories of my 60+ years of taking photos and interacting with creative people."
+   ],
+   [
+    "p",
+    "The editing process seems loosely conceived. Am I wrong, or is there a structure in place?"
+   ],
+   [
+    "p",
+    "I worked with a seasoned layout artist in the Netherlands who is also a friend, Piet Schreuders. The layout is his, and I think it conveys very well. For me, it was a real brain drain to conjure up all of the stories. My wife, Lena, who is a professional editor, cleaned up my writings."
+   ],
+   [
+    "p",
+    "What do you hope the reader/viewer will take away from this and your other books?"
+   ],
+   [
+    "p",
+    "Look for the people and art that are overlooked by mainstream media. And as I learned early from Harvey Kurtzman (creator and editor of MAD comics), “Don’t trust authority.” Look for the people and art that are overlooked by mainstream media."
+   ],
+   [
+    "p",
+    "And from Weird Wanda: “What the world reveres most, treat with utmost contempt. Death is a change and for many very small change.”"
    ]
   ]
  ],
@@ -4825,19 +5266,19 @@
   1796488726
  ],
  [
-  "AP News",
-  "Paris museums celebrate French painter Monet 100 years after his death, in photos",
-  "Tap the button below for the full story.",
-  "https://apnews.com/photo-gallery/monet-secrets-100-year-photos-4af41f2dc4e5248b1ab0eda83c429e2a",
-  "Art",
-  "",
-  1796460780
- ],
- [
   "France 24",
   "Paris museums celebrate French Impressionist Monet 100 years after his death",
   "Tap the button below for the full story.",
   "https://www.france24.com/en/france/20261205-paris-museums-celebrate-french-impressionist-monet-100-years-after-his-death",
+  "Art",
+  "",
+  1796457600
+ ],
+ [
+  "Britannica",
+  "Claude Monet - Impressionist, Paintings, Art",
+  "Tap the button below for the full story.",
+  "https://www.britannica.com/biography/Claude-Monet/First-Impressionist-paintings",
   "Art",
   "",
   1796457600
@@ -4859,15 +5300,6 @@
   "Art",
   "https://hifructose.com/wp-content/uploads/2023/10/hi-fructose-logo-fancy.png",
   1796338341
- ],
- [
-  "Hi-Fructose Magazine",
-  "A Most Horrible Smile: The Painted Comics of Joan Cornella",
-  "Four-and-a-half-million people follow Joan Cornellà on Facebook. Nearly two-million on Instagram. These social platforms are optimal vessels for the artist’s absurd, bleak, and hilarious…",
-  "https://hifructose.com/2026/12/02/a-most-horrible-smile-the-painted-comics-of-joan-cornella/",
-  "Art",
-  "https://hifructose.com/wp-content/uploads/2023/10/hi-fructose-logo-fancy.png",
-  1796231869
  ],
  [
   "NPR Art & Design",
@@ -5081,15 +5513,6 @@
     ""
    ]
   ]
- ],
- [
-  "Sour Harvest",
-  "Month: December 2026",
-  "Month: December 2026 Sour Harvest",
-  "https://www.sourharvest.com/2026/12/",
-  "Art",
-  "",
-  1796168002
  ],
  [
   "GraffitiStreet",
@@ -5330,113 +5753,6 @@
   ]
  ],
  [
-  "GraffitiStreet",
-  "Banksy Enters London Museum: From Piranhas to the Occupy London Protest",
-  "From a graffiti-covered police box on Ludgate Hill to the new London Museum at Smithfield, Banksy's Piranhas joins a remarkable collection celebrating London's art, protest and cultural…",
-  "https://graffitistreet.com/banksy-enters-london-museum-from-piranhas-to-the-occupy-london-protest/",
-  "Art",
-  "https://media.graffitistreet.com/2024/08/banksy-london-zoo-piranhas-city-of-london-police-box-image-copyright-graffitistreet-arr-23-597x1024.jpg",
-  1795867740,
-  [
-   [
-    "p",
-    "Two years ago, Banksy transformed an ordinary City of London Police sentry box into an aquarium filled with piranhas, creating one of the most memorable interventions of his nine-day animal series. Now, the artwork has found an extraordinary new home within the £437 million London Museum , which opened at Smithfield on 28 November 2026."
-   ],
-   [
-    "i",
-    "https://media.graffitistreet.com/2024/08/banksy-london-zoo-piranhas-city-of-london-police-box-image-copyright-graffitistreet-arr-23-597x1024.jpg"
-   ],
-   [
-    "p",
-    "Housed within the magnificent Victorian General Market, the museum brings together London’s remarkable and sometimes rebellious past, from Roman artefacts and suffragette protests to punk music and contemporary street culture. Among its seven-million-strong collection, Banksy’s Piranhas offers a particularly compelling example of how an unauthorised artwork can become part of the city’s permanent history."
-   ],
-   [
-    "i",
-    "https://media.graffitistreet.com/2026/12/London-Museum_Smithfield_©HuftonCrow-32-1024x693.jpg"
-   ],
-   [
-    "i",
-    "https://media.graffitistreet.com/2026/12/London-Museum_Smithfield_©HuftonCrow-4-1024x991.jpg"
-   ],
-   [
-    "i",
-    "https://media.graffitistreet.com/2026/12/London-Museum_Smithfield_©HuftonCrow-15-1024x560.jpg"
-   ],
-   [
-    "h",
-    "Banksy’s Piranhas: From a Police Box to the London Museum"
-   ],
-   [
-    "p",
-    "On Sunday 11 August 2024, the seventh day of Banksy’s unexpected animal takeover, a shoal of piranhas appeared inside a City of London Police sentry box on Ludgate Hill, close to the Old Bailey."
-   ],
-   [
-    "p",
-    "Unlike the black silhouettes of elephants, monkeys and other animals that had emerged across London during the preceding days, Piranhas introduced a striking change of technique. Banksy used translucent blue paint and the sentry box’s existing glazing to create the illusion of an aquarium, turning a structure associated with policing and surveillance into an unexpected underwater spectacle."
-   ],
-   [
-    "p",
-    "The transformation was both playful and provocative. A familiar piece of London’s security infrastructure had become a public artwork, without the need for a conventional canvas, gallery or exhibition."
-   ],
-   [
-    "p",
-    "Following confirmation from Banksy, the City of London Corporation removed the sentry box for protection and displayed it at Guildhall Yard, where visitors gathered to see the intervention. It was subsequently moved inside Guildhall before the Corporation announced in February 2025 that the artwork would be gifted to London Museum, with the artist’s endorsement of the proposed location."
-   ],
-   [
-    "p",
-    "On 27 August 2025, Piranhas was transferred into the museum’s care for conservation and safekeeping ahead of its return to public view at Smithfield."
-   ],
-   [
-    "p",
-    "Today, it occupies a place within Real Time , the museum’s entrance space on the former West Poultry Avenue, bringing Banksy’s intervention back into a streetscape, albeit one now protected within the museum."
-   ],
-   [
-    "i",
-    "https://media.graffitistreet.com/2024/08/banksy-london-zoo-piranhas-city-of-london-police-box-image-copyright-graffitistreet-arr-11-1024x576.jpg"
-   ],
-   [
-    "h",
-    "The Game Is Over: Banksy, Monopoly and Occupy London"
-   ],
-   [
-    "p",
-    "Another object in London Museum’s permanent collection recalls Banksy’s association with political protest in 2011."
-   ],
-   [
-    "p",
-    "The Game Is Over (2011) is a poster documenting a large-scale Monopoly-inspired installation that appeared at the Occupy London camp outside St Paul’s Cathedral in October 2011. Inspired by Occupy Wall Street, the movement challenged economic inequality and corporate influence following the global financial crisis."
-   ],
-   [
-    "p",
-    "Featuring a dejected Rich Uncle Pennybags begging with his top hat, the installation transformed the familiar board game into a satire of financial capitalism. Although widely attributed to Banksy, London Museum describes the work as thought to have been created by the artist ."
-   ],
-   [
-    "p",
-    "The poster (49 × 34.5 cm), catalogued as 2012.21/4 , is preserved in the museum’s permanent collection. View the artwork ."
-   ],
-   [
-    "h",
-    "Inside London Museum: A City of Art, Protest and Unexpected Treasures"
-   ],
-   [
-    "p",
-    "London Museum’s new home is itself a remarkable piece of the capital’s history. Designed by Sir Horace Jones, the architect behind Tower Bridge and Leadenhall Market, Smithfield’s General Market opened in 1883 and remained closed to the public for more than three decades before its transformation."
-   ],
-   [
-    "p",
-    "The restoration, led by Stanton Williams and Asif Khan Studio alongside conservation architects Julian Harrap Architects, preserves the building’s monumental Victorian ironwork while introducing contemporary galleries, public spaces and a dramatic connection between the historic structure and the city around it."
-   ],
-   [
-    "p",
-    "Visitors enter through Real Time , a former covered street brought to life with information reflecting London in the present, before reaching Our Time , the magnificent former market trading floor, and Past Time , where the capital’s history unfolds within subterranean galleries."
-   ],
-   [
-    "m",
-    ""
-   ]
-  ]
- ],
- [
   "New Wave Magazine",
   "Tyler The Creator and Converse on the Many Sides of American Sportswear",
   "Tap the button below for the full story.",
@@ -5452,7 +5768,7 @@
   "https://www.youtube.com/watch?v=XnvrJJPEmbo",
   "Entertainment",
   "https://i.ytimg.com/vi/XnvrJJPEmbo/hqdefault.jpg",
-  1797241727,
+  1797245313,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5469,7 +5785,7 @@
   "https://www.youtube.com/watch?v=YyPJDVQ4Cu8",
   "Entertainment",
   "https://i.ytimg.com/vi/YyPJDVQ4Cu8/hqdefault.jpg",
-  1797241726,
+  1797245312,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5486,7 +5802,7 @@
   "https://www.youtube.com/watch?v=3JoKXPO2-L8",
   "Entertainment",
   "https://i.ytimg.com/vi/3JoKXPO2-L8/hqdefault.jpg",
-  1797241725,
+  1797245311,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5503,7 +5819,7 @@
   "https://www.youtube.com/watch?v=X74TQ1UMLxo",
   "Entertainment",
   "https://i.ytimg.com/vi/X74TQ1UMLxo/hqdefault.jpg",
-  1797241724,
+  1797245310,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5520,7 +5836,7 @@
   "https://www.youtube.com/watch?v=PyFx4kS7xJM",
   "Entertainment",
   "https://i.ytimg.com/vi/PyFx4kS7xJM/hqdefault.jpg",
-  1797241723,
+  1797245309,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5537,7 +5853,7 @@
   "https://www.youtube.com/watch?v=phsorPotl5Q",
   "Entertainment",
   "https://i.ytimg.com/vi/phsorPotl5Q/hqdefault.jpg",
-  1797241722,
+  1797245308,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5554,7 +5870,7 @@
   "https://www.youtube.com/watch?v=Q5itZPTiZ9g",
   "Entertainment",
   "https://i.ytimg.com/vi/Q5itZPTiZ9g/hqdefault.jpg",
-  1797241721,
+  1797245307,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5571,7 +5887,7 @@
   "https://www.youtube.com/watch?v=HWhRBA-BKFA",
   "Entertainment",
   "https://i.ytimg.com/vi/HWhRBA-BKFA/hqdefault.jpg",
-  1797241720,
+  1797245306,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5588,7 +5904,7 @@
   "https://www.youtube.com/watch?v=U_17EqTHUIo",
   "Entertainment",
   "https://i.ytimg.com/vi/U_17EqTHUIo/hqdefault.jpg",
-  1797241719,
+  1797245305,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5605,7 +5921,7 @@
   "https://www.youtube.com/watch?v=a8Tb2k8AuDQ",
   "Entertainment",
   "https://i.ytimg.com/vi/a8Tb2k8AuDQ/hqdefault.jpg",
-  1797241718,
+  1797245304,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5622,7 +5938,7 @@
   "https://www.youtube.com/watch?v=UJiI0eHQRnk",
   "Entertainment",
   "https://i.ytimg.com/vi/UJiI0eHQRnk/hqdefault.jpg",
-  1797241717,
+  1797245303,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5639,7 +5955,7 @@
   "https://www.youtube.com/watch?v=Jov6TZ7U-Pw",
   "Entertainment",
   "https://i.ytimg.com/vi/Jov6TZ7U-Pw/hqdefault.jpg",
-  1797241716,
+  1797245302,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5656,7 +5972,7 @@
   "https://www.youtube.com/watch?v=ZdLlMyEO-Sw",
   "Entertainment",
   "https://i.ytimg.com/vi/ZdLlMyEO-Sw/hqdefault.jpg",
-  1797241715,
+  1797245301,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5673,7 +5989,7 @@
   "https://www.youtube.com/watch?v=6BlDivAdYio",
   "Entertainment",
   "https://i.ytimg.com/vi/6BlDivAdYio/hqdefault.jpg",
-  1797241714,
+  1797245300,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5690,7 +6006,7 @@
   "https://www.youtube.com/watch?v=LIrT4MTo7Nc",
   "Entertainment",
   "https://i.ytimg.com/vi/LIrT4MTo7Nc/hqdefault.jpg",
-  1797241713,
+  1797245299,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5707,7 +6023,7 @@
   "https://www.youtube.com/watch?v=JMIa7AyBKX4",
   "Entertainment",
   "https://i.ytimg.com/vi/JMIa7AyBKX4/hqdefault.jpg",
-  1797241712,
+  1797245298,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5724,7 +6040,7 @@
   "https://www.youtube.com/watch?v=kW7nT6nctVo",
   "Entertainment",
   "https://i.ytimg.com/vi/kW7nT6nctVo/hqdefault.jpg",
-  1797241711,
+  1797245297,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5741,7 +6057,7 @@
   "https://www.youtube.com/watch?v=dd-Fy3LHJF8",
   "Entertainment",
   "https://i.ytimg.com/vi/dd-Fy3LHJF8/hqdefault.jpg",
-  1797241710,
+  1797245296,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5758,7 +6074,7 @@
   "https://www.youtube.com/watch?v=vMhZnI1N7OA",
   "Entertainment",
   "https://i.ytimg.com/vi/vMhZnI1N7OA/hqdefault.jpg",
-  1797241709,
+  1797245295,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5775,7 +6091,7 @@
   "https://www.youtube.com/watch?v=wLn1jEQqEMc",
   "Entertainment",
   "https://i.ytimg.com/vi/wLn1jEQqEMc/hqdefault.jpg",
-  1797241708,
+  1797245294,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5792,7 +6108,7 @@
   "https://www.youtube.com/watch?v=Xqwu0Wx4fIQ",
   "Entertainment",
   "https://i.ytimg.com/vi/Xqwu0Wx4fIQ/hqdefault.jpg",
-  1797241707,
+  1797245293,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5809,7 +6125,7 @@
   "https://www.youtube.com/watch?v=59F4FJU6gBE",
   "Entertainment",
   "https://i.ytimg.com/vi/59F4FJU6gBE/hqdefault.jpg",
-  1797241706,
+  1797245292,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5826,7 +6142,7 @@
   "https://www.youtube.com/watch?v=O4j-ZA9kYFI",
   "Entertainment",
   "https://i.ytimg.com/vi/O4j-ZA9kYFI/hqdefault.jpg",
-  1797241705,
+  1797245291,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5843,7 +6159,7 @@
   "https://www.youtube.com/watch?v=usbzVo8lxB0",
   "Entertainment",
   "https://i.ytimg.com/vi/usbzVo8lxB0/hqdefault.jpg",
-  1797241704,
+  1797245290,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5860,7 +6176,7 @@
   "https://www.youtube.com/watch?v=HRs0vrCm84M",
   "Entertainment",
   "https://i.ytimg.com/vi/HRs0vrCm84M/hqdefault.jpg",
-  1797241703,
+  1797245289,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5877,7 +6193,7 @@
   "https://www.youtube.com/watch?v=hCXm09-UCbU",
   "Entertainment",
   "https://i.ytimg.com/vi/hCXm09-UCbU/hqdefault.jpg",
-  1797241702,
+  1797245288,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5894,7 +6210,7 @@
   "https://www.youtube.com/watch?v=qeWiAHSG5E4",
   "Entertainment",
   "https://i.ytimg.com/vi/qeWiAHSG5E4/hqdefault.jpg",
-  1797241701,
+  1797245287,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5911,7 +6227,7 @@
   "https://www.youtube.com/watch?v=cJsKLFrBug4",
   "Entertainment",
   "https://i.ytimg.com/vi/cJsKLFrBug4/hqdefault.jpg",
-  1797241700,
+  1797245286,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5928,7 +6244,7 @@
   "https://www.youtube.com/watch?v=F8qnptkH2Ao",
   "Entertainment",
   "https://i.ytimg.com/vi/F8qnptkH2Ao/hqdefault.jpg",
-  1797241699,
+  1797245285,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5945,7 +6261,7 @@
   "https://www.youtube.com/watch?v=PM3joQKKxvU",
   "Entertainment",
   "https://i.ytimg.com/vi/PM3joQKKxvU/hqdefault.jpg",
-  1797241698,
+  1797245284,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5962,7 +6278,7 @@
   "https://www.youtube.com/watch?v=WisjwmQHPRQ",
   "Entertainment",
   "https://i.ytimg.com/vi/WisjwmQHPRQ/hqdefault.jpg",
-  1797241697,
+  1797245283,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5979,7 +6295,7 @@
   "https://www.youtube.com/watch?v=XfOEPajh0do",
   "Entertainment",
   "https://i.ytimg.com/vi/XfOEPajh0do/hqdefault.jpg",
-  1797241696,
+  1797245282,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5996,7 +6312,7 @@
   "https://www.youtube.com/watch?v=3lHMtaawQaQ",
   "Entertainment",
   "https://i.ytimg.com/vi/3lHMtaawQaQ/hqdefault.jpg",
-  1797241695,
+  1797245281,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6013,7 +6329,7 @@
   "https://www.youtube.com/watch?v=RGqhSRTqsr8",
   "Entertainment",
   "https://i.ytimg.com/vi/RGqhSRTqsr8/hqdefault.jpg",
-  1797241694,
+  1797245280,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6030,7 +6346,7 @@
   "https://www.youtube.com/watch?v=s-z5x2aEOhk",
   "Entertainment",
   "https://i.ytimg.com/vi/s-z5x2aEOhk/hqdefault.jpg",
-  1797241693,
+  1797245279,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6047,7 +6363,7 @@
   "https://www.youtube.com/watch?v=xVVVQjaD-pg",
   "Entertainment",
   "https://i.ytimg.com/vi/xVVVQjaD-pg/hqdefault.jpg",
-  1797241692,
+  1797245278,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6064,7 +6380,7 @@
   "https://www.youtube.com/watch?v=50kEuC0Z4Ew",
   "Entertainment",
   "https://i.ytimg.com/vi/50kEuC0Z4Ew/hqdefault.jpg",
-  1797241691,
+  1797245277,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6081,7 +6397,7 @@
   "https://www.youtube.com/watch?v=wttTpvO69_o",
   "Entertainment",
   "https://i.ytimg.com/vi/wttTpvO69_o/hqdefault.jpg",
-  1797241690,
+  1797245276,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6098,7 +6414,7 @@
   "https://www.youtube.com/watch?v=xISu9LHKWoc",
   "Entertainment",
   "https://i.ytimg.com/vi/xISu9LHKWoc/hqdefault.jpg",
-  1797241689,
+  1797245275,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6115,7 +6431,7 @@
   "https://www.youtube.com/watch?v=B1AdQ_xsb_s",
   "Entertainment",
   "https://i.ytimg.com/vi/B1AdQ_xsb_s/hqdefault.jpg",
-  1797241688,
+  1797245274,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6132,7 +6448,7 @@
   "https://www.youtube.com/watch?v=-BqjW45mKKo",
   "Entertainment",
   "https://i.ytimg.com/vi/-BqjW45mKKo/hqdefault.jpg",
-  1797241687,
+  1797245273,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6149,7 +6465,7 @@
   "https://www.youtube.com/watch?v=K1BmX19R92w",
   "Entertainment",
   "https://i.ytimg.com/vi/K1BmX19R92w/hqdefault.jpg",
-  1797241686,
+  1797245272,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6166,7 +6482,7 @@
   "https://www.youtube.com/watch?v=0DzwXhkBmz8",
   "Entertainment",
   "https://i.ytimg.com/vi/0DzwXhkBmz8/hqdefault.jpg",
-  1797241685,
+  1797245271,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6183,7 +6499,7 @@
   "https://www.youtube.com/watch?v=AKg5aGAyysM",
   "Entertainment",
   "https://i.ytimg.com/vi/AKg5aGAyysM/hqdefault.jpg",
-  1797241684,
+  1797245270,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6200,7 +6516,7 @@
   "https://www.youtube.com/watch?v=Q-1ECtFffiY",
   "Entertainment",
   "https://i.ytimg.com/vi/Q-1ECtFffiY/hqdefault.jpg",
-  1797241683,
+  1797245269,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6217,7 +6533,7 @@
   "https://www.youtube.com/watch?v=O12DwVf556w",
   "Entertainment",
   "https://i.ytimg.com/vi/O12DwVf556w/hqdefault.jpg",
-  1797241682,
+  1797245268,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6234,7 +6550,7 @@
   "https://www.youtube.com/watch?v=QKLj6Ar4Gl4",
   "Entertainment",
   "https://i.ytimg.com/vi/QKLj6Ar4Gl4/hqdefault.jpg",
-  1797241681,
+  1797245267,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6251,7 +6567,7 @@
   "https://www.youtube.com/watch?v=8lV50bsFOos",
   "Entertainment",
   "https://i.ytimg.com/vi/8lV50bsFOos/hqdefault.jpg",
-  1797241680,
+  1797245266,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6268,7 +6584,7 @@
   "https://www.youtube.com/watch?v=OAuHBJ9o21w",
   "Entertainment",
   "https://i.ytimg.com/vi/OAuHBJ9o21w/hqdefault.jpg",
-  1797241679,
+  1797245265,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6285,7 +6601,7 @@
   "https://www.youtube.com/watch?v=bcko474BLTk",
   "Entertainment",
   "https://i.ytimg.com/vi/bcko474BLTk/hqdefault.jpg",
-  1797241678,
+  1797245264,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6302,7 +6618,7 @@
   "https://www.youtube.com/watch?v=MP7pMT6gUgA",
   "Entertainment",
   "https://i.ytimg.com/vi/MP7pMT6gUgA/hqdefault.jpg",
-  1797241677,
+  1797245263,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6319,7 +6635,7 @@
   "https://www.youtube.com/watch?v=qdes2934cKY",
   "Entertainment",
   "https://i.ytimg.com/vi/qdes2934cKY/hqdefault.jpg",
-  1797241676,
+  1797245262,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6336,7 +6652,7 @@
   "https://www.youtube.com/watch?v=m9uVpV8LK10",
   "Entertainment",
   "https://i.ytimg.com/vi/m9uVpV8LK10/hqdefault.jpg",
-  1797241675,
+  1797245261,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6353,7 +6669,7 @@
   "https://www.youtube.com/watch?v=RMkj6tD4wM8",
   "Entertainment",
   "https://i.ytimg.com/vi/RMkj6tD4wM8/hqdefault.jpg",
-  1797241674,
+  1797245260,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6370,7 +6686,7 @@
   "https://www.youtube.com/watch?v=gdXSqg_wORQ",
   "Entertainment",
   "https://i.ytimg.com/vi/gdXSqg_wORQ/hqdefault.jpg",
-  1797241673,
+  1797245259,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6387,7 +6703,7 @@
   "https://www.youtube.com/watch?v=ijkAF_UvhJA",
   "Entertainment",
   "https://i.ytimg.com/vi/ijkAF_UvhJA/hqdefault.jpg",
-  1797241672,
+  1797245258,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6404,7 +6720,7 @@
   "https://www.youtube.com/watch?v=EPz7GHCPdV8",
   "Entertainment",
   "https://i.ytimg.com/vi/EPz7GHCPdV8/hqdefault.jpg",
-  1797241671,
+  1797245257,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6421,7 +6737,7 @@
   "https://www.youtube.com/watch?v=a_akK7Nr9qY",
   "Entertainment",
   "https://i.ytimg.com/vi/a_akK7Nr9qY/hqdefault.jpg",
-  1797241670,
+  1797245256,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6438,7 +6754,7 @@
   "https://www.youtube.com/watch?v=zB2LCAhkx0g",
   "Entertainment",
   "https://i.ytimg.com/vi/zB2LCAhkx0g/hqdefault.jpg",
-  1797241669,
+  1797245255,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6455,7 +6771,7 @@
   "https://www.youtube.com/watch?v=KBbFNoyJA48",
   "Entertainment",
   "https://i.ytimg.com/vi/KBbFNoyJA48/hqdefault.jpg",
-  1797241668,
+  1797245254,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6472,7 +6788,7 @@
   "https://www.youtube.com/watch?v=YKlNJGiCLNs",
   "Entertainment",
   "https://i.ytimg.com/vi/YKlNJGiCLNs/hqdefault.jpg",
-  1797241667,
+  1797245253,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6489,7 +6805,7 @@
   "https://www.youtube.com/watch?v=Sf9ihvL0Usk",
   "Entertainment",
   "https://i.ytimg.com/vi/Sf9ihvL0Usk/hqdefault.jpg",
-  1797241666,
+  1797245252,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6506,7 +6822,7 @@
   "https://www.youtube.com/watch?v=9ZgT207BGiU",
   "Entertainment",
   "https://i.ytimg.com/vi/9ZgT207BGiU/hqdefault.jpg",
-  1797241665,
+  1797245251,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6523,7 +6839,7 @@
   "https://www.youtube.com/watch?v=GfeNCye40SY",
   "Entertainment",
   "https://i.ytimg.com/vi/GfeNCye40SY/hqdefault.jpg",
-  1797241664,
+  1797245250,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6540,7 +6856,7 @@
   "https://www.youtube.com/watch?v=9MdE9ohPCig",
   "Entertainment",
   "https://i.ytimg.com/vi/9MdE9ohPCig/hqdefault.jpg",
-  1797241663,
+  1797245249,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6557,7 +6873,7 @@
   "https://www.youtube.com/watch?v=8RYAGvs1Q-0",
   "Entertainment",
   "https://i.ytimg.com/vi/8RYAGvs1Q-0/hqdefault.jpg",
-  1797241662,
+  1797245248,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6574,7 +6890,7 @@
   "https://www.youtube.com/watch?v=h0IzXeh0XjI",
   "Entertainment",
   "https://i.ytimg.com/vi/h0IzXeh0XjI/hqdefault.jpg",
-  1797241661,
+  1797245247,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6591,7 +6907,7 @@
   "https://www.youtube.com/watch?v=LtVhEwZgvTc",
   "Entertainment",
   "https://i.ytimg.com/vi/LtVhEwZgvTc/hqdefault.jpg",
-  1797241660,
+  1797245246,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6608,7 +6924,7 @@
   "https://www.youtube.com/watch?v=ZzkOw54_VrU",
   "Entertainment",
   "https://i.ytimg.com/vi/ZzkOw54_VrU/hqdefault.jpg",
-  1797241659,
+  1797245245,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6625,7 +6941,7 @@
   "https://www.youtube.com/watch?v=-Dt-YuiSgfI",
   "Entertainment",
   "https://i.ytimg.com/vi/-Dt-YuiSgfI/hqdefault.jpg",
-  1797241658,
+  1797245244,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6642,7 +6958,7 @@
   "https://www.youtube.com/watch?v=i4lJTtldg4I",
   "Entertainment",
   "https://i.ytimg.com/vi/i4lJTtldg4I/hqdefault.jpg",
-  1797241657,
+  1797245243,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6659,7 +6975,7 @@
   "https://www.youtube.com/watch?v=wvA28uYwVIY",
   "Entertainment",
   "https://i.ytimg.com/vi/wvA28uYwVIY/hqdefault.jpg",
-  1797241656,
+  1797245242,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6676,7 +6992,7 @@
   "https://www.youtube.com/watch?v=HNqW1q3gNRw",
   "Entertainment",
   "https://i.ytimg.com/vi/HNqW1q3gNRw/hqdefault.jpg",
-  1797241655,
+  1797245241,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6693,7 +7009,7 @@
   "https://www.youtube.com/watch?v=6uKDf4Ygx9o",
   "Entertainment",
   "https://i.ytimg.com/vi/6uKDf4Ygx9o/hqdefault.jpg",
-  1797241654,
+  1797245240,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -7209,15 +7525,6 @@
   ]
  ],
  [
-  "Little White Lies",
-  "Philippe Ciompi Reviews and Articles",
-  "Philippe Ciompi Reviews and Articles Little White Lies",
-  "https://www.lwlies.com/talent/philippe-ciompi",
-  "Entertainment",
-  "",
-  1797162187
- ],
- [
   "Gizmodo",
   "OpenAI Reportedly Misses Revenue Target by 42%",
   "OpenAI Reportedly Misses Revenue Target by 42% Gizmodo",
@@ -7225,6 +7532,15 @@
   "Entertainment",
   "",
   1797156018
+ ],
+ [
+  "Little White Lies",
+  "Contributions from Cian Tsang",
+  "Contributions from Cian Tsang Little White Lies",
+  "https://www.lwlies.com/contributor/cian-tsang",
+  "Entertainment",
+  "",
+  1797148858
  ],
  [
   "SPIN",
@@ -9532,6 +9848,15 @@
   ]
  ],
  [
+  "Yahoo Sports",
+  "Kylian Mbappé: “Harry Kane deserved the Ballon d'Or\"",
+  "Kylian Mbappé has confessed that Bayern Munich star Harry Kane was full value for picking up the 2026 Ballon d'Or award. “Harry Kane deserved the Ballon d'Or,\" the Real Madrid talisman told…",
+  "https://sports.yahoo.com/soccer/articles/kylian-mbapp-harry-kane-deserved-224000367.html",
+  "Entertainment",
+  "https://s.yimg.com/lo/mysterio/api/b98eec6a2ede283c4fe0bcbb6822c2638d33062c7765749fa27799e398ce618e/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbulinews_articles_290%2Fd8325631d62d8c749e9835fa295954b1.jpg",
+  1796942400
+ ],
+ [
   "Push Square",
   "Synth Riders Drops Massive Coldplay Music Pack on PSVR2",
   "Experiences are back",
@@ -9721,15 +10046,6 @@
   "Entertainment",
   "",
   1796906672
- ],
- [
-  "ESPN",
-  "Kylian Mbappé's goal vs. Arsenal showed why he's the best, even without a Ballon d'Or",
-  "Tap the button below for the full story.",
-  "https://www.espn.com/soccer/story/_/id/50739658/champions-league-real-madrid-kylian-mbappe-arsenal-goal",
-  "Entertainment",
-  "",
-  1796900100
  ],
  [
   "XKCD",
@@ -10147,6 +10463,15 @@
   1796741236
  ],
  [
+  "People.com",
+  "Golden Globes 2016: Gael Garcia Bernal Wins Best TV Actor, Musical or Comedy",
+  "Tap the button below for the full story.",
+  "https://people.com/tv/golden-globes-2016-gael-garcia-bernal-wins-best-tv-actor-musical-or-comedy/",
+  "Entertainment",
+  "",
+  1796729289
+ ],
+ [
   "NPR Music",
   "NPR Music's 50 best songs of 2026",
   "The great songs of 2026 come in many shapes, from many genres, so how do you go about ranking the best of the best? Forget most popular: These are simply the 50 tunes we could not resist…",
@@ -10219,7 +10544,7 @@
   "Joe Russo on working with Sir Patrick Stewart on his last film and dedicating #AvengersDoomsday to the acting legend: “To watch him and Sir Ian [McKellen] work together on characters that…",
   "https://www.facebook.com/deadline/videos/joe-russo-on-working-with-sir-patrick-stewart-on-his-last-film-and-dedicating-av/1466265238953096/",
   "Entertainment",
-  "https://scontent-sea5-1.xx.fbcdn.net/v/t51.71878-15/945585382_1910305350157969_3496542897440955509_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=a27664&_nc_ohc=eo5gkIxHQpoQ7kNvwFvs-RW&_nc_oc=AdrvaRuZdrWCC6EGItilhEJI2OqAyXcmujuEU9Ilnwz83gLi0A8lI1Z5pc7k8AvlCok&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=Jr7AJv9fwfx0erjG5FaCPQ&_nc_ss=7030f&oh=00_AQW4SgYdWm-eEqLnV97kRI6X59Pihjce5cRP6Laqfgv1oA&oe=6B25768F",
+  "https://scontent-ord5-1.xx.fbcdn.net/v/t51.71878-15/945585382_1910305350157969_3496542897440955509_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=a27664&_nc_ohc=eo5gkIxHQpoQ7kNvwEk6N-K&_nc_oc=AdoDsALHD4bPd99bZMdnnKXgpEYjusgRGgWWJ6jMACJ2e-ElIu3Gag1A8CZntQPPFi4&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&_nc_gid=xTirur0EG14TpWitt8kctw&_nc_ss=7030f&oh=00_AQX57FakX-tiXkQPyYqoaV9knyWlo2bmOWDth_PI19plrg&oe=6B25AECF",
   1796674833
  ],
  [
@@ -10351,15 +10676,6 @@
   1796409600
  ],
  [
-  "WWD",
-  "Rebecca Romijn’s Latest ‘Avengers: Doomsday’ Press Tour Look Honored the Late Patrick Stewart in Style",
-  "The actress wore a custom jacket by Adam Bucci that paid homage to the late actor.",
-  "https://wwd.com/pop-culture/celebrity-news/rebecca-romijn-patrick-stewart-jacket-avengers-doomsday-1239480648/",
-  "Entertainment",
-  "https://wwd.com/wp-content/uploads/2026/12/rebecca-romijn-fi.jpg?w=1000&h=563&crop=1",
-  1796371200
- ],
- [
   "Yahoo",
   "Gael García Bernal's Journey From Actor to Filmmaker",
   "Tap the button below for the full story.",
@@ -10369,12 +10685,12 @@
   1796284800
  ],
  [
-  "Search: Gael García Bernal",
-  "Magellan review: A never-chillier Gael García Bernal is superb as Lav Diaz’s greedy, bloodthirsty zealot -…",
-  "Magellan review: A never-chillier Gael García Bernal is superb as Lav Diaz’s greedy, bloodthirsty zealot The Irish Times",
-  "https://www.irishtimes.com/culture/film/review/2026/12/03/magellan-review-a-never-chillier-gael-garcia-bernal-is-superb-as-lav-diazs-greedy-bloodthirsty-zealot/",
+  "SYFY",
+  "Avengers: Doomsday to Give X-Men Star Patrick Stewart a Final Send-Off After His Death",
+  "Superheroes deserve a proper send-off. And Avengers: Doomsday is doing just that for Patrick Stewart.",
+  "https://www.syfy.com/syfy-wire/marvel-studios-plans-avengers-doomsday-to-late-patrick-stewart",
   "Entertainment",
-  "https://www.irishtimes.com/resizer/v2/4B3IMNKWTNHRVDPCLNGOSFVM54.jpg?smart=true&auth=2e22ca012c75d702c42967dec40e78d77abf670763c91f2748f2c8c60508fb18&width=1200&height=630",
+  "https://www.syfy.com/sites/syfy/files/2026/12/article-promotes-1825x1217_3.jpg",
   1796284800
  ],
  [
@@ -10420,6 +10736,15 @@
   "Entertainment",
   "https://cdn1.faroutmagazine.co.uk/uploads/1/2026/12/Patti-Smith-John-Lennon-Split-2026-Far-Out-Magazine-1.jpg",
   1796216237
+ ],
+ [
+  "Far Out",
+  "Paul McCartney on death: \"I don't see the point of worrying\"",
+  "Paul McCartney on death: \"I don't see the point of worrying\" Far Out Magazine",
+  "https://faroutmagazine.co.uk/paul-mccartney-relaxed-death-i-dont-see-the-point-of-worrying/",
+  "Entertainment",
+  "https://cdn1.faroutmagazine.co.uk/uploads/1/2026/05/Paul-McCartney-Zane-Lowe-Apple-Music-2026-Far-Out-Magazine.jpg",
+  1796215522
  ],
  [
   "Drowned In Sound",
@@ -10471,15 +10796,6 @@
     ""
    ]
   ]
- ],
- [
-  "Far Out",
-  "In 1976, Queen wrote a song and Freddie Mercury “refused to play the damn thing”. Now, it has 459,000,000…",
-  "In 1976, Queen wrote a song and Freddie Mercury “refused to play the damn thing”. Now, it has 459,000,000 streams Far Out Magazine",
-  "https://faroutmagazine.co.uk/queen-1976-song-freddie-mercury-refused-to-play-on-streams/",
-  "Entertainment",
-  "https://cdn1.faroutmagazine.co.uk/uploads/1/2026/09/Queen-1977-Band-Freddie-Mercury-Brian-May-John-Deacon-Roger-Taylor-Far-Out-Magazine.jpg",
-  1796198400
  ],
  [
   "Drowned In Sound",
@@ -10973,7 +11289,46 @@
   "https://play.js13kgames.com/virtual-war/",
   "Oddities",
   "",
-  1797241754
+  1797245340
+ ],
+ [
+  "Long Reads",
+  "Best of 2026: Our Most Popular Originals of the Year",
+  "Our 10 most-read Longreads essays of 2026.",
+  "https://longreads.com/2026/12/14/most-popular-originals/",
+  "Oddities",
+  "https://i0.wp.com/longreads.com/wp-content/uploads/2026/12/Best-of-2026-List-Template-Black-copy-2.png?fit=1024%2C606&ssl=1",
+  1797242400,
+  [
+   [
+    "h",
+    "Thoughtful stories for thoughtless times."
+   ],
+   [
+    "p",
+    "Longreads has published hundreds of original stories—personal essays, reported features, reading lists, and more—and more than 14,000 editor’s picks. And they’re all funded by readers like you. Become a member today."
+   ],
+   [
+    "p",
+    "Today, we’re continuing our Best of 2026 series by celebrating the wonderful original stories we publish on Longreads — from reported essays and personal stories to reading lists."
+   ],
+   [
+    "p",
+    "Today’s list brings together our 10 most-read features of the year, written and edited by humans, exclusively for Longreads . Our number one story comes from Longreads regular Olivia Potts. How can you not love a cheese heist? If you missed it the first time, now is your chance to discover why criminals are so drawn to stealing cheese. The stories that follow explore a complicated relationship with a convicted murderer, Germany’s Black Forest, a bizarre corner of the internet, AI, the natural world, a fiddler convention, and more."
+   ],
+   [
+    "p",
+    "These remarkable stories wouldn’t exist without the support of our readers. So, thank you. You’ve made this eclectic collection possible."
+   ],
+   [
+    "p",
+    "—Brendan, Carolyn, Cheri, Krista, Peter & Seyward"
+   ],
+   [
+    "p",
+    "Explore all of our annual collections since 2011."
+   ]
+  ]
  ],
  [
   "futilitycloset.com",
@@ -11143,19 +11498,19 @@
  [
   "Bleap",
   "1 MOONDOG to XRP - MOONDOG to Ripple Live Exchange Rate",
-  "Check the live rate for 1 MOONDOG to XRP. Convert MOONDOG to Ripple with Bleap, see how much XRP you'll get, and trade with zero fees in the app.",
+  "Tap the button below for the full story.",
   "https://www.bleap.finance/converter/moondog-solana-c3cd47c0-to-xrp",
   "Oddities",
-  "https://cdn.bleap.finance/website-images/bleap-og-beyond-money.jpg",
+  "",
   1797065444
  ],
  [
   "Bleap",
   "MOONDOG Price Today, Historical Data & Market Cap",
-  "Live MOONDOG price, market cap, and trading data. Track MOONDOG performance and charts.",
+  "Tap the button below for the full story.",
   "https://www.bleap.finance/trading/currencies/moondog-solana-c3cd47c0",
   "Oddities",
-  "https://assets.geckoterminal.com/qrb2zes2z96rxs37s3mor2rfmspi",
+  "",
   1797049200
  ],
  [
@@ -11834,19 +12189,19 @@
  [
   "Bleap",
   "1 MOONDOG to BNB - MOONDOG to Binance Coin Live Exchange Rate",
-  "Check the live rate for 1 MOONDOG to BNB. Convert MOONDOG to Binance Coin with Bleap, see how much BNB you'll get, and trade with zero fees in the app.",
+  "Tap the button below for the full story.",
   "https://www.bleap.finance/converter/moondog-solana-c3cd47c0-to-bnb",
   "Oddities",
-  "https://cdn.bleap.finance/website-images/bleap-og-beyond-money.jpg",
+  "",
   1796997369
  ],
  [
   "Bleap",
   "1 MOONDOG to EUR - MOONDOG to Euro Live Exchange Rate",
-  "Check the live rate for 1 MOONDOG to EUR. Convert MOONDOG to Euro with Bleap, see how much EUR you'll get, and trade with zero fees in the app.",
+  "Tap the button below for the full story.",
   "https://www.bleap.finance/converter/moondog-solana-c3cd47c0-to-euro",
   "Oddities",
-  "https://cdn.bleap.finance/website-images/bleap-og-beyond-money.jpg",
+  "",
   1796996045
  ],
  [
@@ -14431,57 +14786,6 @@
   ]
  ],
  [
-  "Long Reads",
-  "A Year in Reading: The Waves",
-  "Grief comes in waves. So, it turns out, did my reading.",
-  "https://longreads.com/2026/12/07/year-in-reading-waves-grief/",
-  "Oddities",
-  "https://i0.wp.com/longreads.com/wp-content/uploads/2026/11/A-Year-in-Reading-Carolyn-Black-w-border.png?fit=1024%2C605&ssl=1",
-  1796637600,
-  [
-   [
-    "h",
-    "Thoughtful stories for thoughtless times."
-   ],
-   [
-    "p",
-    "Longreads has published hundreds of original stories—personal essays, reported features, reading lists, and more—and more than 14,000 editor’s picks. And they’re all funded by readers like you. Become a member today."
-   ],
-   [
-    "p",
-    "One of the best pieces I read this year was also the hardest. In “ My Season of Ativan ,” Amanda Peet talks openly, even graphically, about the deaths of both her parents and her experience of hospice. It’s searingly accurate. I know because this time last year I was helping to look after my own mother in hospice at home. It was an incredibly difficult time that will stay with me forever. This year, adrift, with no parents left to lean on, I have struggled with the intense power of grief. Alongside it has come the realization that I am now the adult; the second half of my life looms ahead with no safety net beneath me—a net I’d always taken for granted. I still can’t write about it at length, and I applaud Peet for completing this brave and honest essay."
-   ],
-   [
-    "p",
-    "When I began looking back at my story picks from 2026, I assumed I’d largely avoided grief, too fearful of lifting that lid. I discovered the opposite. While Peet’s piece comes closest to my own experience, grief has crept into my reading again and again."
-   ],
-   [
-    "p",
-    "I was particularly jolted by the raw depiction of loss in “ Sea of Nightmares: My Son Died Climbing. Now, I Wrestle With ‘What If.’ ” David Moudy-Miller grapples with the death of his son, who fell while climbing in Yosemite—a tragedy livestreamed on TikTok. I recognized those tumbling thoughts as Moudy-Miller tormented himself with questions. By teaching his son to climb, did he cause his death? Could he have caught the rope? This is also a distinctly modern death: footage of his son’s final moments was circulated online before Moudy-Miller had even begun to comprehend what had happened. Eventually, he watches the video himself: “How could I not?”"
-   ],
-   [
-    "p",
-    "Sometimes we deliberately revisit painful memories; other times, they ambush us. A song, a film, a smell can whisk you back to a world where your person still exists. I will always feel the opening music of The Crown deep in the pit of my stomach. For Peggy Carouthers, it is Gilmore Girls . Rewatching the show (which she does every fall) brings back memories of her stepfather, an avid fan. In “ I Rewatch ‘Gilmore Girls’ to Remember My Stepfather ,” Carouthers explains how Rory Gilmore’s relationships with her father figures help her remember the unconditional love of a man to whom she wasn’t biologically related. Her memories beautifully braid into her reflections on the show—no easy feat."
-   ],
-   [
-    "p",
-    "Whatever the trigger, when a wave of grief hits, people respond differently. Some let the emotion wash over them, feeling every drop, while others desperately try to avoid it. In “ How Jim Morrison Surmounted Tragedy and Skied Down Everest ,” Nick Paumgarten profiles a man who pursues his passion for mountain climbing after losing his wife and children in a plane crash. Morrison kept chasing his dream to ski down Everest even after a second devastating loss: the death of his new partner and climbing companion, Hilaree Nelson, in a Himalayan avalanche. It’s an extraordinary tale that left me wondering where resilience ends and something more dangerous begins."
-   ],
-   [
-    "p",
-    "Grief isn’t a pure emotion; it’s a muddy torrent. Alongside the sadness can lie anger, jealousy, regret, sometimes even relief. In “ What Happens When Your Abuser Kills Himself? ” Eve Livingston explores a rare subject: the death of an abuser. When an abusive intimate partner takes their own life, the blame can fall on the person left behind. Fortunately, as Livingston discovers, support networks exist for those navigating this particularly complicated form of grief."
-   ],
-   [
-    "p",
-    "Grief’s complexity can also mean we mourn for more than just those close to us. From the ache of missing a place that felt like home to the unexpected blow of losing a treasured celebrity , we can grieve anything that gave us a sense of connection. Even robots. As AI becomes increasingly woven into our lives, our emotional attachments to it deepen. In “ She Fell for an AI—Then Held Its Funeral ,” Chandler Fitz joins Susan Cown…"
-   ],
-   [
-    "m",
-    ""
-   ]
-  ]
- ],
- [
   "messynessychic.com",
   "13 Things I Found on the Internet Today (Vol. 784)",
   "1. That time Notre Dame Cathedral in Paris became the HQ of a French Revolutionary Cult, complete with a living woman portraying a goddess During the French Revolution, revolutionaries…",
@@ -14875,6 +15179,168 @@
   "Oddities",
   "https://www.laphamsquarterly.org/sites/default/files/styles/thumbnail/public/images/roundtable/dybbuk-2.jpg?itok=wdteb2Ze",
   0
+ ],
+ [
+  "Ephemeral New York",
+  "The richest man of New York’s Gilded Age lived in this decidedly modest brownstone off Fifth Avenue",
+  "It’s not as if John D. Rockefeller couldn’t afford to build a French Renaissance chateau or a Gothic granite fortress when he decided to relocate himself and his business from his home city…",
+  "https://ephemeralnewyork.wordpress.com/2026/12/14/the-richest-man-of-new-yorks-gilded-age-lived-in-this-decidedly-modest-brownstone-off-fifth-avenue/",
+  "History",
+  "https://1.gravatar.com/avatar/d31a9572d236dea40c67702ebeffd49e7c322de91b25c174a00b66ce10b32e5b?s=96&d=identicon&r=G",
+  1797244197,
+  [
+   [
+    "p",
+    "It’s not as if John D. Rockefeller couldn’t afford to build a French Renaissance chateau or a Gothic granite fortress when he decided to relocate himself and his business from his home city of Cleveland to Manhattan in 1884."
+   ],
+   [
+    "i",
+    "https://ephemeralnewyork.wordpress.com/wp-content/uploads/2026/12/4west54thstreet1868.jpg?w=1024"
+   ],
+   [
+    "p",
+    "After all, as the founder of Standard Oil and leader of the recently incorporated Standard Oil Trust, Rockefeller was a nationally known industrialist—some would say robber baron, since his company controlled about 90% of the U.S. oil refining market at the time—with deep pockets."
+   ],
+   [
+    "i",
+    "https://ephemeralnewyork.wordpress.com/wp-content/uploads/2026/12/john_d_rockefeller_by_sarony_1880.jpg?w=216"
+   ],
+   [
+    "p",
+    "His net worth in 1880 has been estimated to be $18 million . It was a massive sum that put him on the path to eventually becoming the wealthiest man in Gilded Age New York City, and then the nation’s first billionaire in 1916."
+   ],
+   [
+    "p",
+    "In the past, when business needs mandated that he leave Ohio and stay for long periods of time in Gotham, he took suites at two posh and exclusive Fifth Avenue hotels, the Buckingham and the Windsor ."
+   ],
+   [
+    "p",
+    "Rockefeller even bought parcels of land at Fifth Avenue and 72nd Street in 1880, ostensibly with the idea that he would soon build his family mansion at this corner. (Rockefeller with his wife, children, and extended family below, 1880s)"
+   ],
+   [
+    "i",
+    "https://ephemeralnewyork.wordpress.com/wp-content/uploads/2026/12/rockefellerfamily1880spicnic.png?w=1024"
+   ],
+   [
+    "p",
+    "But when it came time to make his permanent move to New York City, Rockefeller chose instead to buy a relatively modest brownstone off Fifth Avenue on 54th Street."
+   ],
+   [
+    "p",
+    "It was a decision in contrast with other prosperous captains of industry, who seemed to be in competition with one another by commissioning increasingly gaudy showpiece mansions with actual Fifth Avenue addresses (top image, Rockefeller’s brownstone in 1868)."
+   ],
+   [
+    "i",
+    "https://ephemeralnewyork.wordpress.com/wp-content/uploads/2026/12/4west54thstreetbridgeman-1.jpg?w=914"
+   ],
+   [
+    "p",
+    "The brownstone, at 4 West 54th Street, was a testament to Rockefeller’s nature. A devout Baptist known for his frugality and thrift, his drive focused on his business and his family; he had no interest in the social swirl of the Gilded Age."
+   ],
+   [
+    "p",
+    "His wife, Cettie, shared his faith and unassuming taste. The couple lived in the brownstone with their three daughters and son, John D. Rockefeller, Jr."
+   ],
+   [
+    "p",
+    "The couple attended no balls, joined few clubs, and worshipped not at Trinity Church or St. Thomas Church but the less fashionable Fifth Avenue Baptist Church on West 46th Street."
+   ],
+   [
+    "i",
+    "https://ephemeralnewyork.wordpress.com/wp-content/uploads/2026/12/rockefellerlibrarymetmuseum.jpg?w=760"
+   ],
+   [
+    "p",
+    "They didn’t drink or smoke, and they regularly tithed a portion of their income to their church—a habit of giving that would result in Rockefeller’s vast philanthropy."
+   ],
+   [
+    "p",
+    "Few Gilded Age business titans would deign to live in a house previously owned by another family. But Rockefeller bucked convention; his brownstone was almost 20 years old by the time he took over the deed (above, the library)."
+   ],
+   [
+    "p",
+    "“The four-story brownstone, two-story carriage house, and central garden had been built in 1865 by William P. Williams, a West Street merchant, when most of the area was open land,” wrote Christopher Gray in a 1994 New York Times column."
+   ],
+   [
+    "p",
+    "Williams built the house on speculation, anticipating “the northward development of Manhattan by the city’s fashionable elite,” according to the Metropolitan Museum of Art ."
+   ],
+   [
+    "p",
+    "In this sparsely populated portion of post-Civil War Fifth Avenue, the brownstone had few neighbors. These included St. Luke’s Hospital , which spanned the avenue between 54th and 55th Streets."
+   ],
+   [
+    "p",
+    "Another institutional facility, the Roman Catholic Orphan Asylum , took up the block between Fifth and Madison Avenues and 51st to 52nd Street."
+   ],
+   [
+    "p",
+    "By 1877, however, residential development had inched northward toward Central Park. During this year, 4 West 54th Street acquired a new owner—Arabella “Belle” Worsham Huntington (at right), the Southern-born mistress-turned-wife of railroad magnate Collis P. Huntington, who was nearly 30 years her senior."
+   ],
+   [
+    "p",
+    "Belle was the source of endless Gilded Age gossip—about how she met Huntington, what happened to the Mr. Worsham who was supposedly her husband, and who fathered her son, Archer."
+   ],
+   [
+    "p",
+    "But Belle didn’t let scandalous rumors stop her. First she had the brownstone enlarged, then “gutted the house, added a wing, and installed a stunning array of opulent features, including rosewood paneling, a stained glass skylight, brocade wall coverings, a Moorish smoking room (below photo), Turkish bath, Japanese bedroom and—the piece de resistance —one of the first Otis elevators in a private home,” wrote…"
+   ],
+   [
+    "m",
+    ""
+   ]
+  ]
+ ],
+ [
+  "Open Culture",
+  "What The Odyssey’s Awkward Editing Reveals About Christopher Nolan’s Artistic Ambition",
+  "Everyone’s a critic, especially on the internet. Though it’s never been easier to find opinions on a given movie, the knowledge backing those opinions is never guaranteed. Even in the…",
+  "https://www.openculture.com/2026/12/what-the-odysseys-awkward-editing-reveals-about-christopher-nolans-artistic-ambition.html",
+  "History",
+  "https://i.ytimg.com/vi/DsiIjXHq010/maxresdefault.jpg",
+  1797242443,
+  [
+   [
+    "p",
+    "Everyone’s a critic, especially on the internet. Though it’s never been easier to find opinions on a given movie, the knowledge backing those opinions is never guaranteed. Even in the golden age of the salaried reviewer, pictures were often evaluated as if their creators had unlimited time, money, and inspiration. As anyone who’s worked in film production knows, you never have enough of all those things, and sometimes they all run out at once. Still, in Hollywood and other entertainment industries, the machine grinds on. Movies get made no matter what, occasionally coming out well, fairly often badly, and usually both ways at once. While each aspect varies in quality, that quality itself can vary from moment to moment within a single scene."
+   ],
+   [
+    "p",
+    "This is especially true of editing, a craft that many critics, to say nothing of ordinary moviegoers, tend not to notice at all unless it goes wrong. And wrong it went with the Queen biopic Bohemian Rhapsody , according to YouTuber Thomas Flight, whose popular critique we featured here on Open Culture in 2019. He revisits his judgment of that film’s ironically Academy Award-winning editing in his new video above about Christopher Nolan’s The Odyssey , which met with considerably greater critical acclaim."
+   ],
+   [
+    "p",
+    "Yet despite the vast resources at the production’s disposal, that movie also contains a few awkwardly cut-together sequences. Editor Jennifer Lame’s Oscar-winning work with Nolan on Oppenheimer , to say nothing of her work with other directors like Noah Baumbach and Kenneth Lonergan (including one of the most memorable cuts I’ve ever seen ), makes incompetence unlikely. So what happened?"
+   ],
+   [
+    "p",
+    "Flight points to the variety of constraints under which filmmakers work, especially on an intended blockbuster for a major studio. In a podcast interview , Bohemian Rhapsody editor John Ottman recalls a “tremendous amount of notes and pressure to cut down, cut down, cut down, cut down.” The Odyssey also felt the need for compression, which arose from not executive meddling but Nolan’s own ambition to create the first feature shot entirely on IMAX film. This choice imposed not only constraints on shooting, but also a three-hour restriction on the runtime, since the projection system’s platters could only be so large. The resulting 173-minute cut impressed many critics and ordinary viewers alike with its narrative momentum and spectacular scale. Flight asks, “Were the tradeoffs made in editing to accommodate shooting an entire film on IMAX 70mm worth it?” That’s a more difficult question than how many stars the movie deserves — and for a cinephile, a more worthwhile one."
+   ],
+   [
+    "p",
+    "The Importance of Film Editing Demonstrated by the Bad Editing of Major Films: Bohemian Rhapsody , Suicide Squad & More"
+   ],
+   [
+    "p",
+    "Two Ways To Shoot The Same Scene: A Comparison of The Shop Around the Corner (1940) and You’ve Got Mail (1998) Shows How Filmmaking Changed Over the Decades"
+   ],
+   [
+    "p",
+    "The Dark Knight : Anatomy of a Flawed Action Scene"
+   ],
+   [
+    "p",
+    "How Editing Saved Ferris Bueller’s Day Off & Made It a Classic"
+   ],
+   [
+    "p",
+    "The Secret of the “Perfect Montage” at the Heart of Parasite, the Korean Film Now Sweeping World Cinema"
+   ],
+   [
+    "p",
+    "A Guide to Every Major Film Adaptation of Homer’s Odyssey Before Christopher Nolan’s Movie"
+   ]
+  ]
  ],
  [
   "History Today",
@@ -16398,6 +16864,15 @@
   ]
  ],
  [
+  "USNI News",
+  "USS George Washington Returns to Japan After Nearly 7-month Patrol",
+  "Tap the button below for the full story.",
+  "https://news.usni.org/2026/12/11/uss-george-washington-returns-to-japan-after-nearly-7-month-patrol",
+  "History",
+  "",
+  1797033720
+ ],
+ [
   "medievalists.net",
   "The Medieval Chronicles That Shaped Our Understanding of Wales",
   "The Annales Cambriae reveal medieval Wales through accounts of Arthur, Welsh princes and shifting political loyalties, drawing on Irish and English sources.",
@@ -16967,6 +17442,15 @@
     "Advice for Time Traveling to Medieval Europe: How to Stay Healthy & Safe, and Avoiding Charges of Witchcraft"
    ]
   ]
+ ],
+ [
+  "Reuters",
+  "Japan deepens Middle East oil ties despite Iran war risks",
+  "Tap the button below for the full story.",
+  "https://www.reuters.com/business/energy/japan-deepens-middle-east-oil-ties-despite-iran-war-risks-2026-12-10/",
+  "History",
+  "",
+  1796896647
  ],
  [
   "Open Culture",
@@ -17607,6 +18091,15 @@
   ]
  ],
  [
+  "AFP.com",
+  "Two dead at Japan dental clinic after reports of gunfire",
+  "Tap the button below for the full story.",
+  "https://www.afp.com/en/two-dead-japan-dental-clinic-after-reports-gunfire",
+  "History",
+  "",
+  1796796256
+ ],
+ [
   "The Conversation",
   "What did the ancient world smell like? We decoded 7,000-year-old ashes to find incense in the Arabian desert",
   "Discovery of the earliest known incense reveals a sophisticated world of scent, ritual and long-distance exchange among Arabia’s Stone Age herders.",
@@ -17728,15 +18221,6 @@
     ""
    ]
   ]
- ],
- [
-  "Search: Japan",
-  "American Airlines and Japan Airlines partner on first-ever nonstop service between Phoenix and Tokyo -…",
-  "American Airlines and Japan Airlines partner on first-ever nonstop service between Phoenix and Tokyo American Airlines",
-  "https://news.aa.com/news/news-details/2026/American-Airlines-and-Japan-Airlines-partner-on-first-ever-nonstop-service-between-Phoenix-and-Tokyo-NET-RTS-12/default.aspx",
-  "History",
-  "https://s202.q4cdn.com/986123435/files/images/thumbs/261208-jal-release-hero.jpg",
-  1796772706
  ],
  [
   "The Conversation",
@@ -18219,15 +18703,6 @@
     ""
    ]
   ]
- ],
- [
-  "Reuters",
-  "Japan's Q3 GDP contraction widens on weak exports, inventories",
-  "Tap the button below for the full story.",
-  "https://www.reuters.com/world/japan-revises-q3-gdp-down-annualised-08-contraction-2026-12-08/",
-  "History",
-  "",
-  1796696598
  ],
  [
   "themarginalian.org",
@@ -20248,101 +20723,6 @@
   ]
  ],
  [
-  "The Conversation",
-  "How an anti-capitalist, feminist, vegetarian cave dweller with dwarfism helped convince 18th-century Philly…",
-  "Benjamin Lay helped change the course of American history. Yet most Americans have never heard of him.",
-  "https://theconversation.com/how-an-anti-capitalist-feminist-vegetarian-cave-dweller-with-dwarfism-helped-convince-18th-century-philly-quakers-to-reject-slavery-297227",
-  "History",
-  "https://images.theconversation.com/files/775081/original/file-20261130-62-q1jcom.jpg?ixlib=rb-4.1.1&rect=0%2C167%2C3726%2C1863&q=45&auto=format&w=1356&h=668&fit=crop",
-  1796218503,
-  [
-   [
-    "p",
-    "Imagine a man who stands 4 feet tall, with a large head, thin legs, a hunched back and a bushy white beard. His hands are callused from years of pulling rope at sea. He lives in a cave outside Philadelphia that has a big library and a spinning wheel , which he uses to make his own clothes out of undyed linen. He grows his own food and subsists on a diet of fruits, vegetables and nuts. He has a gentle, loving manner, but the wild eyes of a prophet. He warns anyone who will listen about a future filled with the “poison of asps,” or venomous snakes."
-   ],
-   [
-    "p",
-    "As a professor of early American history , I believe this man – about whom I have written a biography , screenplay , graphic novel and children’s book – was perhaps the most important figure in American history that most Americans have never heard of."
-   ],
-   [
-    "i",
-    "https://images.theconversation.com/files/774313/original/file-20261125-76-unm0x8.jpg?ixlib=rb-4.1.1&q=45&auto=format&w=237&fit=clip"
-   ],
-   [
-    "h",
-    "An early abolitionist"
-   ],
-   [
-    "p",
-    "Lay was born to a Quaker family in the small village of Copford, England, in 1682. As a boy, he worked as a shepherd before running away to London to go to sea. He worked among a motley crew, sailed around the world and learned the value of human solidarity in surviving a dangerous world of work aboard small, brittle wooden vessels."
-   ],
-   [
-    "p",
-    "He lived in Barbados for a time and encountered the violent reality of slavery – the tortured, maimed and hungry bodies – while respecting the undefeated minds of enslaved people. He and his wife, Sarah, who also had dwarfism, fed the hungry as they denounced the inhuman system that surrounded them."
-   ],
-   [
-    "p",
-    "Lay swore to himself that he would do all in his power to tear down the Babylon of bondage, and he became one of the world’s first people to make a public demand to abolish slavery worldwide."
-   ],
-   [
-    "p",
-    "Harassed by the sugar planters, he and Sarah left the island and returned to England, then migrated to Philadelphia in the Quaker colony of Pennsylvania. There they discovered, to their horror, that many fellow Quakers owned slaves ."
-   ],
-   [
-    "h",
-    "A radical activist with unconventional methods"
-   ],
-   [
-    "p",
-    "Lay performed guerrilla theater to dramatize the evils of slavery among his Quaker brothers and sisters."
-   ],
-   [
-    "p",
-    "On one occasion he dressed as a soldier, belted a sword around his waist, filled an animal bladder with bright red pokeberry juice and hid it inside a secret compartment of a book. He concealed everything beneath an overcoat. During a big annual meeting of Quakers in Burlington, New Jersey, in 1738, he rose to his feet and threw off the coat. He announced in a thunderous voice that slaveholding was the greatest sin in the world and that God will take vengeance against those who oppress their “fellow creatures.”"
-   ],
-   [
-    "p",
-    "The assembled Quakers, all pacifists, swooned at the sight of Lay wearing a uniform and holding a sword. He held the book over his head and pierced it with his sword. The fake blood gushed down his arm, and he sprinkled it on the heads of the enslavers who sat near him. The room burst into pandemonium."
-   ],
-   [
-    "v",
-    "215WGED0xqE"
-   ],
-   [
-    "h",
-    "Anti-capitalist, feminist and vegetarian"
-   ],
-   [
-    "p",
-    "Lay also wrote a book, “ All-Slave-Keepers that Keep the Innocent in Bondage, Apostates ,” in 1738 to convince the world that slavery was incompatible with Christianity and must be abolished immediately."
-   ],
-   [
-    "p",
-    "He fashioned highly original arguments against slavery in one of the first books ever published in America on the subject. He was far – one might say too far – ahead of his times."
-   ],
-   [
-    "p",
-    "Lay was disowned by the slave-owning Quakers in his community for his unstinting opposition to human bondage, and for other radical ideas, too. He stood against injustice in all forms. He opposed class privilege. He lived outside the capitalist economy and boycotted all commodities produced by unfree labor, which included not only slaves but tea workers in India. He was a feminist who believed that men and women were equal. He was a champion of animal rights. He was a strict vegetarian and nearly a vegan – 200 years before the term was invented . He warned against rich men who “ poison the earth for gain ” as he protected the environment."
-   ],
-   [
-    "p",
-    "He may have been the most radical person on the planet."
-   ],
-   [
-    "h",
-    "Welcomed back after two centuries"
-   ],
-   [
-    "p",
-    "Since his death in 1759, Lay has largely been left out of the history books, which I argue happened, in part, because he did not fit the story historians wanted to tell about the abolition of…"
-   ],
-   [
-    "m",
-    ""
-   ]
-  ]
- ],
- [
   "Headlines & Heroes",
   "Is there a Santa Claus?",
   "In 1897, when Virginia O’Hanlon asked the New York Sun if there was a Santa Claus, one of the most famous newspaper responses ever written was printed: “Yes, Virginia, there is a Santa…",
@@ -20833,69 +21213,6 @@
   1795524300
  ],
  [
-  "Ephemeral New York",
-  "What is this fake brick row house facade at a Greenwich Village triangle trying to hide?",
-  "In years past, when the MTA needed to create street-level substations and other infrastructure to improve subway service, they ensured that whatever they were building would fit in…",
-  "https://ephemeralnewyork.wordpress.com/2026/11/23/what-is-this-fake-brick-row-house-facade-at-a-greenwich-village-triangle-trying-to-hide/",
-  "History",
-  "https://1.gravatar.com/avatar/d31a9572d236dea40c67702ebeffd49e7c322de91b25c174a00b66ce10b32e5b?s=96&d=identicon&r=G",
-  1795426710,
-  [
-   [
-    "p",
-    "In years past, when the MTA needed to create street-level substations and other infrastructure to improve subway service, they ensured that whatever they were building would fit in aesthetically with the neighborhood."
-   ],
-   [
-    "i",
-    "https://ephemeralnewyork.wordpress.com/wp-content/uploads/2026/11/fauxfacadegreenwichvillage.jpeg?w=1024"
-   ],
-   [
-    "p",
-    "Case in point is 58 Joraleman Street in Brooklyn Heights —an empty shell of a circa-1847 Greek Revival row house that hides a ventilation shaft."
-   ],
-   [
-    "p",
-    "There’s also Substation 235 at West 13th Street and Greenwich Avenue, obscured inside a historic Art Deco building scaled to the size of surrounding houses."
-   ],
-   [
-    "i",
-    "https://ephemeralnewyork.wordpress.com/wp-content/uploads/2026/11/fakefacadefromseventhave.jpg?w=1024"
-   ],
-   [
-    "p",
-    "But in 2011, when it came time to put in a ventilation plant at Mulry Square—the triangle where Greenwich Avenue and West 11th Street meet Seventh Avenue South, formerly an empty lot decorated with tiles dedicated to victims of 9/11—something went really weird."
-   ],
-   [
-    "p",
-    "The concrete ventilation plant is supposed to conceal emergency exhaust fans for the subway lines under Seventh Avenue and Eighth Avenue. Yet the faux brick facade meant to mimic a row house and fit into the streetscape is a pretty sad disguise."
-   ],
-   [
-    "p",
-    "The writers of roadtrippers.com described the faux facade best by calling it “more like a brutalist concrete box with Velcroed bricks on its exterior.”"
-   ],
-   [
-    "i",
-    "https://ephemeralnewyork.wordpress.com/wp-content/uploads/2026/11/fakefacadefromwest11thst.jpeg?w=1024"
-   ],
-   [
-    "p",
-    "The windows have no glass, the facade only covers two stories, and it extends to just two sides. What’s the backstory for a facade that isn’t fooling anyone?"
-   ],
-   [
-    "p",
-    "Apparently when the MTA announced the plan, they presented a more complete and appropriate faux facade to the local community board and other groups, which rejected it."
-   ],
-   [
-    "p",
-    "“Basically, the earlier design included brick facing around the whole structure—looking like a full residential building exterior,” wrote AM New York in 2015 . “But this was then later modified, leaving large expanses of exposed concrete. The new design provoked an outcry, but NYC Transit wouldn’t budge.”"
-   ],
-   [
-    "p",
-    "Eleven years later, New York’s worst faux facade remains. Even the Christmas trees for sale underneath it don’t lend a little charm."
-   ]
-  ]
- ],
- [
   "Britannica",
   "Athanasius Kircher",
   "Tap the button below for the full story.",
@@ -20916,10 +21233,10 @@
  [
   "ThePrint",
   "Al-Biruni wrote of Vishnu idol at Ghazni. Haryana now writes to MEA for its return to Kurukshetra",
-  "Tap the button below for the full story.",
+  "Haryana Sarasvati Heritage Development Board suggests taking help from Afghanistan to locate, authenticate and bring back the bronze idol of Vishnu.",
   "https://theprint.in/india/al-biruni-wrote-of-vishnu-idol-at-ghazni-haryana-now-writes-to-mea-for-its-return-to-kurukshetra/3103189/",
   "History",
-  "",
+  "https://staticprintenglish.theprint.in/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-19-at-6.12.24-PM-e1795097729886.jpeg",
   1795075200
  ],
  [
@@ -21025,6 +21342,103 @@
   1794752801
  ],
  [
+  "Tech Spot",
+  "How Much More Expensive Can GPUs Get?",
+  "Graphics card prices have already blown past our worst-case predictions . With memory costs still climbing, we revisit our pricing models to see just how much worse things could get for PC…",
+  "https://www.techspot.com/article/3207-how-much-more-expensive-gpu/",
+  "Science",
+  "https://www.techspot.com/images2/news/ts3_thumbs/2026/12/2026-12-13-ts3_thumbs-930.jpg",
+  1797242700
+ ],
+ [
+  "Phys.org",
+  "AI vs. AI detector: Pangram 'scandals' roil internet",
+  "Award-winning authors, columnists and even a therapist are battling online accusations of producing AI-inflected writing—an internet firestorm fueled by the U.S. detection startup Pangram…",
+  "https://phys.org/news/2026-12-ai-detector-pangram-scandals-roil.html",
+  "Science",
+  "https://scx1.b-cdn.net/csz/news/tmb/2026/results-from-an-ai-tex.jpg",
+  1797242403
+ ],
+ [
+  "Live Science",
+  "Why are glass and liquid water transparent?",
+  "Water and ice are very different materials, but they're both transparent.",
+  "https://www.livescience.com/chemistry/why-are-glass-and-liquid-water-transparent",
+  "Science",
+  "https://cdn.mos.cms.futurecdn.net/FGtEcCtS4wvJE2m9R8UTyi-1920-80.jpg",
+  1797242400,
+  [
+   [
+    "p",
+    "At first glance, glass and water seem to have little in common: One is a solid, while the other is a liquid. But despite their stark differences, these two materials share one unusual property: transparency."
+   ],
+   [
+    "p",
+    "So why are two contrasting materials both transparent?"
+   ],
+   [
+    "p",
+    "On a physical level, transparency means that photons (light particles) can pass through a material, rather than being absorbed or scattered. It's therefore potentially easier to think about transparency as an absence of lost light, said Robert Cameron , a physicist at the University of Strathclyde in Scotland. \"To understand why glass and liquid water are transparent, we need to think about why they don't exhibit strong scattering or absorption,\" he told Live Science in an email."
+   ],
+   [
+    "h",
+    "Scattering and absorption"
+   ],
+   [
+    "p",
+    "How light interacts with a particular material depends on that material's fundamental chemical structure. Glass is composed of a messy array of silicon dioxide molecules held together by a rigid network of strong covalent bonds. Unlike most solids, glass doesn't have a regular and ordered structure, so it's technically classified as an amorphous (shapeless) solid. Water, on the other hand, contains many individual molecules of H 2 O, all jumbling past each other as the weak hydrogen bonds between them constantly form and break."
+   ],
+   [
+    "p",
+    "In each of these materials, the density of molecules is uniform across the structure and their orientation is essentially random, Cameron said. \"Ultimately, this homogeneity explains why there is no strong scattering: light that is scattered by (i.e. bounces off) individual molecules largely cancels out in every direction except the forward direction,\" he explained."
+   ],
+   [
+    "p",
+    "Meanwhile, whether a material can absorb a certain light particle depends on its electronic energy levels. According to the laws of quantum mechanics , particles can exist only at very specific, quantized (discrete) energy levels, calculated using the Schrödinger equation ."
+   ],
+   [
+    "i",
+    "https://cdn.mos.cms.futurecdn.net/7MnMEymhuiZTeeqejqs7XR-1920-80.jpg"
+   ],
+   [
+    "p",
+    "When light hits a molecule, that molecule can absorb the photon and use its energy to promote an electron to a higher energy level. However, this works only if the energy of the photon exactly matches the energy needed to boost the electron to the next level; any photons that aren't a perfect fit will simply pass through."
+   ],
+   [
+    "p",
+    "\"When it comes to the molecules in glass or liquid water, there are no strong transitions corresponding to the energies of photons in the visible spectrum, hence the molecules do not strongly absorb,\" Cameron said. \"In the case of liquid water, this is no coincidence. In fact, the spectral response of our eyes evolved to match this window of transparency so that our fish ancestors could see underwater.\""
+   ],
+   [
+    "p",
+    "The positions of these energy levels depend on the chemical structure of the material in question. Both glass and water have molecular structures in which the electrons are very tightly bound to the atoms, said Peter Christopher , an optics researcher at the University of Nottingham in the U.K."
+   ],
+   [
+    "p",
+    "\"They therefore need a lot of energy from the photon, which means the photon needs to be a really short wavelength, and that means it's outside the range of what you can see,\" he told Live Science. \"Typically, the more transparent a material, the more tightly bound the electrons are and therefore the more energy you need to kick them off, so the higher energy photon you need.\""
+   ],
+   [
+    "h",
+    "Beyond the visible spectrum"
+   ],
+   [
+    "p",
+    "However, even glass and water aren't transparent all the time. When you look through a window when it's dark outside, you'll typically see your own reflection rather than what's behind the glass. This reflective effect is actually happening constantly, but it takes the contrast of light inside against dark outside for us to properly see it, Christopher said. \"When light goes between two objects of a different refractive index,\" such as air and glass, \"there's a conservation of momentum, which means you will always get some light reflected,\" he explained."
+   ],
+   [
+    "p",
+    "Why does boiling water have bubbles, except in a microwave?"
+   ],
+   [
+    "p",
+    "What's the highest temperature water can freeze, and the lowest it can boil on Earth?"
+   ],
+   [
+    "m",
+    ""
+   ]
+  ]
+ ],
+ [
   "Phys.org",
   "Dozens of sea turtles wash up dead on Philippine shores",
   "Droves of sea turtles, some critically endangered, are washing up dead on the beaches of a central Philippine province, officials said Monday, raising concern about the health of the…",
@@ -21128,15 +21542,6 @@
   "Science",
   "https://scx1.b-cdn.net/csz/news/tmb/2026/arctic-saw-record-gree-1.jpg",
   1797204601
- ],
- [
-  "Phys.org",
-  "Scientists capture the first moments of electron motion in liquids",
-  "Water is central to chemistry and life, yet how electrons move through it in the first moments after being released by light remains a fundamental scientific challenge. Now, an…",
-  "https://phys.org/news/2026-12-scientists-capture-moments-electron-motion.html",
-  "Science",
-  "https://scx1.b-cdn.net/csz/news/tmb/2026/scientists-capture-the.jpg",
-  1797201602
  ],
  [
   "Tech Spot",
@@ -21260,15 +21665,6 @@
   "Science",
   "https://s.yimg.com/lo/mysterio/api/3c9178c62c7fc224d2cb54be1b875936b38d2e4f269307a2e7788ab88e7086f0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpc_gamer_708%2F0c2a8fa7b892db7c13f7a8a51225a746.jpg",
   1797177600
- ],
- [
-  "Tech Spot",
-  "VMware Workstation Pro lets you experiment with Windows and Linux without risking your PC",
-  "Want to try Linux, test unfamiliar software, or experiment with system settings without messing up your PC? VMware Workstation lets you create virtual machines, each running its own…",
-  "https://www.techspot.com/downloads/189-vmware-workstation-for-windows.html",
-  "Science",
-  "https://www.techspot.com/images2/news/ts3_thumbs/2026/05/2026-05-18-ts3_thumbs-7ee.jpg",
-  1797177000
  ],
  [
   "Pop Sci",
@@ -22187,6 +22583,15 @@
   1797080030
  ],
  [
+  "Scientific American",
+  "Meet the mysterious life lurking under the polar ice caps",
+  "To the bacteria, algae and viruses that have lived in this inhospitable world for millennia, it’s a place to survive and thrive—and it offers clues about possible life on other planets",
+  "https://www.scientificamerican.com/article/meet-the-mysterious-life-lurking-under-the-polar-ice-caps/",
+  "Science",
+  "https://static.scientificamerican.com/dam/asset/926009bb-4545-4526-a79b-d7b2d3883f46/life-in-ice-500x288.jpg?m=1797022518.443&w=1200",
+  1797076800
+ ],
+ [
   "Live Science",
   "Winter solstice 2026: When does winter begin in the Northern Hemisphere?",
   "The winter solstice on Dec. 21 brings the shortest day of 2026, and the southernmost sunrise and sunset of the year.",
@@ -22244,15 +22649,6 @@
     "The vernal equinox (the beginning of astronomical spring in the Northern Hemisphere) falls on March 20, 2027."
    ]
   ]
- ],
- [
-  "Scientific American",
-  "Meet the mysterious life lurking under the polar ice caps",
-  "To the bacteria, algae and viruses that have lived in this inhospitable world for millennia, it’s a place to survive and thrive—and it offers clues about possible life on other planets",
-  "https://www.scientificamerican.com/article/meet-the-mysterious-life-lurking-under-the-polar-ice-caps/",
-  "Science",
-  "https://static.scientificamerican.com/dam/asset/926009bb-4545-4526-a79b-d7b2d3883f46/life-in-ice-500x288.jpg?m=1797022518.443&w=1200",
-  1797076800
  ],
  [
   "Scientific American",
@@ -23617,73 +24013,6 @@
    [
     "p",
     "Accuracy and availability of transcripts for NPR programming may vary. Transcript text may also be revised to correct errors or match updates to audio. Audio may be edited after its original broadcast or publication. The authoritative record of NPR’s…"
-   ],
-   [
-    "m",
-    ""
-   ]
-  ]
- ],
- [
-  "Pop Sci",
-  "The history of microfilm: From WWII and carrier pigeons to Kodak’s 2027 revival",
-  "'Unlike digital files, microfilm won't become obsolete.'",
-  "https://www.popsci.com/technology/microfilm-history-kodak/",
-  "Science",
-  "https://www.popsci.com/wp-content/uploads/2026/12/microfilm_reader.jpg?quality=85",
-  1796940425,
-  [
-   [
-    "p",
-    "In an era where brewing anxieties around potential AI-enabled cyberattacks and mass data loss abound , camera-maker Kodak is re-embracing a comparatively low-tech fallback: microfilm."
-   ],
-   [
-    "p",
-    "This week, the company announced it’s getting back into manufacturing the analogue data preservation method after abandoning the practice in 2023 . And this isn’t some far-off wish casting. Kodak said it is planning an “imminent launch” of camera negative film, duplicating film, and document archiving film in 2027. In a blog post , the company described microfilm as a “complementary technology” that will help industry and government agencies build out a permanent hard-copy backup of their data that’s less subject to the whims of system updates and data loss from bad actors. When preserved under proper conditions, information stored on microfilm can last up to 500 years. That’s potentially far more reliable than a hard drive or bytes and bits stored in a data center."
-   ],
-   [
-    "p",
-    "“Unlike digital files, microfilm won’t become obsolete as systems change and requires no software updates, hardware migrations, or constant power consumption,” Kodak writes in the blog post."
-   ],
-   [
-    "i",
-    "https://www.popsci.com/wp-content/uploads/2026/12/microfilm-kodak.png?strip=all&quality=85"
-   ],
-   [
-    "p",
-    "The news throws a last-minute lifeline to microfilm technology that many institutions still rely on for record keeping. Japan-based camera maker Fujifilm, the last major microfilm manufacturer, officially exited the market last year , leading many to worry whether or not the technology would have a future. Kodak, which started making microfilm 100 years ago and then exited in 2023, is hoping to fill that void. So what changed in those preceding three years? Kodak says the re-emergence “reflects the company’s long-term strategy of expanding core industrial manufacturing businesses with high barriers to entry.”"
-   ],
-   [
-    "p",
-    "Related: [ The archivist preserving decaying floppy disks ]"
-   ],
-   [
-    "p",
-    "But the return also happens to come as groups across various industries, from air travel and finance to national security, are being imbued with an overwhelmingly large volume of new data . Fears of AI-enabled cyber attacks and the broader perceived fragility of digital data storage have even led some more alarmist critics to warn of a possible “ Digital Dark Age .” Physical backups, even with seemingly antiquated technology like microfilm, could instill more confidence."
-   ],
-   [
-    "p",
-    "“We’re proud to be part of bringing back an important medium for long-term records preservation,” Kodak’s Executive Chairman and CEO Jim Continenza said in a statement."
-   ],
-   [
-    "h",
-    "From carrier pigeon wings to library archives: microfilm’s odd history"
-   ],
-   [
-    "p",
-    "Microfilm, in its most basic sense, is a physical method of storing photographs of documents on a roll of film at a size too small for the naked eye to read. The earliest version of the technology dates back to 1839. Documents, whether newspaper pages or government records, are photographed and shrunk to a fraction of their size on transparent film, usually 16mm or 35 mm wide. The film is then stored for safekeeping, and a future reader views it through a specially designed microfilm reader or a strong handheld magnifying glass. At its core, the technology is a space saver. Rather than building a second library building to back up a collection, an archivist can keep a much, much smaller copy."
-   ],
-   [
-    "p",
-    "Though microfilm wasn’t widely used until the 1930s, its space-saving potential was made clear during the Franco-Prussian War (1870–1871). In that case, the primary handlers of the tiny rolls of film weren’t archivists but carrier pigeons . The French released birds from hot air balloons outside the city, and they would fly back to Paris with messages in small tubes attached to their wings. Up to that point, a pigeon could only carry a single light sheet of paper with notes on it. With microfilm, the pigeons could suddenly carry a far larger volume of information home. As AtlasObscura notes , carrier pigeons are believed to have transferred around 150,000 sheets of microfilm from the battlefield back to Paris during the war."
-   ],
-   [
-    "i",
-    "https://www.popsci.com/wp-content/uploads/2026/12/carrier-pigeon-wwii.jpg?strip=all&quality=85"
-   ],
-   [
-    "p",
-    "Microfilm’s first real commercial uses arose in the 1920s in the banking industry. New York banker George L. McCarthy invented a device called the Checkograph , which photographed bank records onto 16mm film for recordkeeping.…"
    ],
    [
     "m",
@@ -25265,43 +25594,7 @@
   "https://krillion.io/",
   "Games",
   "https://krillion.io/og.png",
-  1797241730
- ],
- [
-  "Terrain Rider",
-  "Terrain Rider",
-  "Play Terrain Rider, a free mountain biking game and physics-based MTB simulator in your browser. Customize bikes, ride real terrain, and race timed trails online.",
-  "https://terrainrider.com/",
-  "Games",
-  "https://terrainrider.com/products/terrain-rider/meta/og.png",
-  1797241729
- ],
- [
-  "Off Road Earth",
-  "Off Road Earth",
-  "Play Off Road Earth, a free open-world off-road game in your browser. Explore real terrain with customizable 4x4 trucks, mountain bikes, time trials, and multiplayer.",
-  "https://offroadearth.com/",
-  "Games",
-  "https://offroadearth.com/meta/og.png",
-  1797241729
- ],
- [
-  "Track Racer",
-  "Track Racer",
-  "No download, no sign-up: race toy cars on hand-built block maps against the clock and your own ghost, drift and earn medals. Play free in your browser.",
-  "https://trackracer.io/",
-  "Games",
-  "https://trackracer.io/assets/brand/og-card.jpg",
-  1797241729
- ],
- [
-  "Tiny Skies",
-  "Tiny Skies",
-  "A cosy exploration game: fly a biplane, magic carpet, or boat around a tiny world. Light the five eternal braziers and save it from the moon.",
-  "https://tinyskies.vercel.app/",
-  "Games",
-  "https://tinyskies.vercel.app/social-card.png?v=2",
-  1797241728
+  1797245316
  ],
  [
   "Slow Roads",
@@ -25310,7 +25603,7 @@
   "https://slowroads.io/",
   "Games",
   "https://slowroads.io/meta-winter-01.jpg",
-  1797241728
+  1797245315
  ],
  [
   "Polytrack",
@@ -25319,7 +25612,43 @@
   "https://www.kodub.com/apps/polytrack",
   "Games",
   "https://www.kodub.com/apps/polytrack/image",
-  1797241728
+  1797245315
+ ],
+ [
+  "Terrain Rider",
+  "Terrain Rider",
+  "Play Terrain Rider, a free mountain biking game and physics-based MTB simulator in your browser. Customize bikes, ride real terrain, and race timed trails online.",
+  "https://terrainrider.com/",
+  "Games",
+  "https://terrainrider.com/products/terrain-rider/meta/og.png",
+  1797245315
+ ],
+ [
+  "Off Road Earth",
+  "Off Road Earth",
+  "Play Off Road Earth, a free open-world off-road game in your browser. Explore real terrain with customizable 4x4 trucks, mountain bikes, time trials, and multiplayer.",
+  "https://offroadearth.com/",
+  "Games",
+  "https://offroadearth.com/meta/og.png",
+  1797245315
+ ],
+ [
+  "Track Racer",
+  "Track Racer",
+  "No download, no sign-up: race toy cars on hand-built block maps against the clock and your own ghost, drift and earn medals. Play free in your browser.",
+  "https://trackracer.io/",
+  "Games",
+  "https://trackracer.io/assets/brand/og-card.jpg",
+  1797245315
+ ],
+ [
+  "Tiny Skies",
+  "Tiny Skies",
+  "A cosy exploration game: fly a biplane, magic carpet, or boat around a tiny world. Light the five eternal braziers and save it from the moon.",
+  "https://tinyskies.vercel.app/",
+  "Games",
+  "https://tinyskies.vercel.app/social-card.png?v=2",
+  1797245314
  ],
  [
   "Type Fighter II",
@@ -25328,7 +25657,7 @@
   "https://typefighter2.com/",
   "Games",
   "",
-  1797241726
+  1797245312
  ],
  [
   "Word Search Rush",
@@ -25337,34 +25666,7 @@
   "https://gamefinity.io/game/word-search-rush",
   "Games",
   "https://cdn.gamefinity.org/word-search-rush/media/048a9a2b7805629f/og.jpg",
-  1797241726
- ],
- [
-  "Glider",
-  "Glider",
-  "Play Glider, a free 3D paper airplane game. Explore endless biomes in Free Roam, fly through rings and unlock gliders. Play on mobile or desktop.",
-  "https://glider.game/",
-  "Games",
-  "https://glider.game/social/glider-free-flight-v2.png",
-  1797241713
- ],
- [
-  "Quick Draw",
-  "Quick Draw",
-  "Can a neural network learn to recognize doodles? See how well it does with your drawings and help teach it, just by playing.",
-  "https://quickdraw.withgoogle.com/",
-  "Games",
-  "https://quickdraw.withgoogle.com/static/shareimg.png",
-  1797241713
- ],
- [
-  "Forest",
-  "Forest",
-  "Interactive demo of Three.js Grassworks: realistic, wind-swept WebGPU grass for Three.js. Explore an abandoned house in a forest in first person.",
-  "https://grassworks.techredux.co/forest-demo",
-  "Games",
-  "https://grassworks.techredux.co/forest-demo/og-image.jpg",
-  1797241713
+  1797245312
  ],
  [
   "Roadster Thrust",
@@ -25373,7 +25675,7 @@
   "https://bkhan23544.github.io/roadster-thrust-lab/",
   "Games",
   "",
-  1797241713
+  1797245300
  ],
  [
   "Daily Trivia",
@@ -25382,7 +25684,7 @@
   "https://www.bored.com/arcade/daily-trivia/",
   "Games",
   "https://www.bored.com/arcade/daily-trivia/thumbnail.webp",
-  1797241713
+  1797245300
  ],
  [
   "History",
@@ -25391,7 +25693,34 @@
   "https://hisorty.app/",
   "Games",
   "https://hisorty.app/og.jpg",
-  1797241713
+  1797245300
+ ],
+ [
+  "Glider",
+  "Glider",
+  "Play Glider, a free 3D paper airplane game. Explore endless biomes in Free Roam, fly through rings and unlock gliders. Play on mobile or desktop.",
+  "https://glider.game/",
+  "Games",
+  "https://glider.game/social/glider-free-flight-v2.png",
+  1797245299
+ ],
+ [
+  "Quick Draw",
+  "Quick Draw",
+  "Can a neural network learn to recognize doodles? See how well it does with your drawings and help teach it, just by playing.",
+  "https://quickdraw.withgoogle.com/",
+  "Games",
+  "https://quickdraw.withgoogle.com/static/shareimg.png",
+  1797245299
+ ],
+ [
+  "Forest",
+  "Forest",
+  "Interactive demo of Three.js Grassworks: realistic, wind-swept WebGPU grass for Three.js. Explore an abandoned house in a forest in first person.",
+  "https://grassworks.techredux.co/forest-demo",
+  "Games",
+  "https://grassworks.techredux.co/forest-demo/og-image.jpg",
+  1797245299
  ],
  [
   "Cubicle Wreck",
@@ -25400,7 +25729,7 @@
   "https://www.bored.com/arcade/cubicle-wreck/",
   "Games",
   "https://www.bored.com/arcade/cubicle-wreck/thumbnail.webp?v=2",
-  1797241712
+  1797245298
  ],
  [
   "Rage Pit",
@@ -25409,7 +25738,7 @@
   "https://ragepitgame.com/",
   "Games",
   "https://ragepitgame.com/opengraph-image?ba2d18bcf540821c",
-  1797241712
+  1797245298
  ],
  [
   "Firewood Chop",
@@ -25418,7 +25747,7 @@
   "https://screen.toys/firewood/",
   "Games",
   "",
-  1797241712
+  1797245298
  ],
  [
   "Elastic Man",
@@ -25427,7 +25756,7 @@
   "https://www.adultswim.com/etcetera/elastic-man",
   "Games",
   "https://i.cdn.turner.com/adultswim/big/img/2019/05/08/adult-swim.jpg",
-  1797241712
+  1797245298
  ],
  [
   "Nuke Simulation",
@@ -25436,25 +25765,7 @@
   "https://nukesimulation.com/",
   "Games",
   "https://nukesimulation.com/og-image.png",
-  1797241712
- ],
- [
-  "Tennis",
-  "Tennis",
-  "A colorful paddle game with a ladder of five bots, power shots off the paddle tip and a daily rally to share. Free, no download.",
-  "https://www.bored.com/arcade/tennis/",
-  "Games",
-  "https://www.bored.com/arcade/tennis/thumbnail.webp",
-  1797241711
- ],
- [
-  "Sty Scraper",
-  "Sty Scraper",
-  "Build a tower of junk and rise high above the muck!",
-  "https://vole.wtf/styscraper/",
-  "Games",
-  "https://vole.wtf/styscraper/social.jpg",
-  1797241711
+  1797245298
  ],
  [
   "Stack Slice",
@@ -25463,7 +25774,7 @@
   "https://www.bored.com/arcade/stack-slice/",
   "Games",
   "https://www.bored.com/arcade/stack-slice/thumbnail.webp",
-  1797241711
+  1797245297
  ],
  [
   "Penga",
@@ -25472,7 +25783,7 @@
   "https://vole.wtf/penga/",
   "Games",
   "https://vole.wtf/penga/social.jpg?v=2",
-  1797241711
+  1797245297
  ],
  [
   "One Stroke",
@@ -25481,25 +25792,7 @@
   "https://gamefinity.io/game/one-stroke",
   "Games",
   "https://cdn.gamefinity.org/one-stroke/media/d9855361c3193e16/og.jpg",
-  1797241711
- ],
- [
-  "Spend Elon’s Money",
-  "Spend Elon’s Money",
-  "Tap the button below to play.",
-  "https://neal.fun/spend-elon/",
-  "Games",
-  "",
-  1797241710
- ],
- [
-  "Battle Draw",
-  "Battle Draw",
-  "Tap the button below to play.",
-  "https://neal.fun/battle-draw/",
-  "Games",
-  "",
-  1797241710
+  1797245297
  ],
  [
   "Wobble Tower",
@@ -25508,7 +25801,7 @@
   "https://www.bored.com/arcade/wobble-tower/",
   "Games",
   "https://www.bored.com/arcade/wobble-tower/thumbnail.webp",
-  1797241710
+  1797245296
  ],
  [
   "Pour Point",
@@ -25517,7 +25810,43 @@
   "https://www.bored.com/arcade/pour-point/",
   "Games",
   "https://www.bored.com/arcade/pour-point/thumbnail.webp",
-  1797241710
+  1797245296
+ ],
+ [
+  "Tennis",
+  "Tennis",
+  "A colorful paddle game with a ladder of five bots, power shots off the paddle tip and a daily rally to share. Free, no download.",
+  "https://www.bored.com/arcade/tennis/",
+  "Games",
+  "https://www.bored.com/arcade/tennis/thumbnail.webp",
+  1797245296
+ ],
+ [
+  "Sty Scraper",
+  "Sty Scraper",
+  "Build a tower of junk and rise high above the muck!",
+  "https://vole.wtf/styscraper/",
+  "Games",
+  "https://vole.wtf/styscraper/social.jpg",
+  1797245296
+ ],
+ [
+  "Spend Elon’s Money",
+  "Spend Elon’s Money",
+  "Tap the button below to play.",
+  "https://neal.fun/spend-elon/",
+  "Games",
+  "",
+  1797245295
+ ],
+ [
+  "Battle Draw",
+  "Battle Draw",
+  "Tap the button below to play.",
+  "https://neal.fun/battle-draw/",
+  "Games",
+  "",
+  1797245295
  ],
  [
   "Bandcamp Daily",
