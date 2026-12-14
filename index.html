@@ -979,7 +979,7 @@ function smFill(st){smGrowOff();const bx=$('smx'),bl=Array.isArray(st[7])?st[7]:
  smFit();requestAnimationFrame(smFit)}
 function smFit(){const bx=$('smx'),cd=$('card'),ov=$('ov');if(!cd.classList.contains('rdin'))return;bx.style.maxHeight='none';
  const rest=cd.offsetHeight-bx.offsetHeight,av=ov.clientHeight-cd.offsetTop-rest-14;bx.style.maxHeight=Math.round(Math.max(116,Math.min(av,440)))+'px';smEnd()}
-function smEnd(){const bx=$('smx');bx.classList.toggle('end',bx.scrollTop+bx.clientHeight>=bx.scrollHeight-4)}
+function smEnd(){const bx=$('smx');if(bx.scrollLeft)bx.scrollLeft=0;bx.classList.toggle('end',bx.scrollTop+bx.clientHeight>=bx.scrollHeight-4)}
 $('smx').addEventListener('scroll',smEnd,{passive:true});
 window.addEventListener('resize',()=>{if(cur){smGrowOff();smFit()}});
 /* B33: for stories with text, the Reader button grows the card up to just under the logo (bottom stays put) and shows a play/pause auto-scroll button and a speed button beside a narrower Reader. Tapping Reader again puts it all back. Every new story (swipe, Next, reopen) starts at normal size. */
@@ -1704,7 +1704,7 @@ body.gaming #snow{display:none}
 #ov #card #rdo:focus-visible,#rdo:focus-visible,#rdap:focus-visible,#qzgo:focus-visible,#a2h #a2b:focus-visible,#achov:not(.pr) #aok:focus-visible,#achov:not(.pr) #hsv:focus-visible,#hsv:focus-visible{outline:2px solid #fff;outline-offset:3px}
 
 /* B32: in-modal scrollable story text for reader stories */
-#ov #card #smx{display:none;position:relative;z-index:3;margin:12px -8px 16px 0;padding:0 8px 0 0;max-height:150px;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;touch-action:pan-y;color:rgb(255 255 255 / 82%);font:400 15.5px/1.45 -apple-system,'SF Pro Text','Helvetica Neue',Arial,sans-serif;-webkit-mask-image:linear-gradient(#000 calc(100% - 34px),transparent);mask-image:linear-gradient(#000 calc(100% - 34px),transparent);scrollbar-width:thin;scrollbar-color:rgb(216 166 244 / 45%) transparent}
+#ov #card #smx{display:none;position:relative;z-index:3;margin:12px -8px 16px 0;padding:0 8px 0 0;max-height:150px;overflow-x:hidden;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;touch-action:pan-y;overflow-wrap:anywhere;color:rgb(255 255 255 / 82%);font:400 15.5px/1.45 -apple-system,'SF Pro Text','Helvetica Neue',Arial,sans-serif;-webkit-mask-image:linear-gradient(#000 calc(100% - 34px),transparent);mask-image:linear-gradient(#000 calc(100% - 34px),transparent);scrollbar-width:thin;scrollbar-color:rgb(216 166 244 / 45%) transparent}
 #ov #card #smx.end{-webkit-mask-image:none;mask-image:none}
 #ov #card.rdin #smx{display:block}
 #ov #card.rdin #sm{display:none}
@@ -1712,7 +1712,7 @@ body.gaming #snow{display:none}
 #smx p{margin:0 0 12px}
 #smx p.lede{color:rgb(255 255 255 / 92%)}
 #smx h3{margin:18px 0 8px;color:#fff;font:600 17px/1.25 'Fraunces',Georgia,'Times New Roman',serif}
-#smx img{display:block;width:100%;height:auto;margin:4px 0 14px;border-radius:6px;border:1px solid rgb(216 166 244 / 45%);background:#2f1736}
+#smx img{display:block;box-sizing:border-box;max-width:100%;width:100%;height:auto;margin:4px 0 14px;border-radius:6px;border:1px solid rgb(216 166 244 / 45%);background:#2f1736}
 #smx .smpv{margin:14px 0 4px;padding:10px 12px;border:1px solid #c9a227;border-radius:8px;background:rgba(255,226,122,.12);color:#ffe9a8;font:600 13px/1.4 -apple-system,system-ui,sans-serif;text-align:center}
 #ov #card.smbig{transition:top .32s cubic-bezier(.2,.8,.2,1),transform .32s cubic-bezier(.2,.9,.3,1)}
 #ov #card.smbig #smx{transition:max-height .32s cubic-bezier(.2,.8,.2,1)}
