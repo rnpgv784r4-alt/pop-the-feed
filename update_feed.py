@@ -316,6 +316,11 @@ def find_image(it, raw):
             return good_img(m.group(1))
     return ""
 
+CJK = re.compile(r"[\u3040-\u30ff\u3400-\u4dbf\u4e00-\u9fff\uac00-\ud7af]")
+def foreign(title):
+    """Headlines in Chinese, Japanese or Korean (e.g. Eos posts translations of its stories) are skipped: the app is in English."""
+    return len(CJK.findall(title or "")) >= 4
+
 def parse_xml(name, data):
     root = ET.fromstring(data)
     out = []
@@ -329,7 +334,7 @@ def parse_xml(name, data):
         desc = clean(text(it, "description", A + "summary", A + "content"))
         ts = parse_date(text(it, "pubDate", "published", "updated", A + "published", A + "updated", DC + "date"))
         cats = " ".join((c.text or "") for c in it.findall("category")) + " " + " ".join((c.get("term") or "") for c in it.findall(A + "category"))
-        if is_ad(title, raw, cats, link):
+        if is_ad(title, raw, cats, link) or foreign(title):
             continue
         if title and link.strip().startswith("http"):
             story = [name, title, desc or "Tap the button below for the full story.", link.strip(), "", find_image(it, raw), ts]
@@ -355,7 +360,7 @@ def loose(name, data):
             link = html.unescape(m.group(1)) if m else ""
         desc = clean(f("description") or f("summary") or f("content"))
         ts = parse_date(html.unescape(f("pubDate") or f("published") or f("updated")))
-        if is_ad(title, f("description") or f("summary") or f("content"), " ".join(re.findall(r"<category[^>]*>(.*?)</category>", blk, re.S | re.I)), link):
+        if is_ad(title, f("description") or f("summary") or f("content"), " ".join(re.findall(r"<category[^>]*>(.*?)</category>", blk, re.S | re.I)), link) or foreign(title):
             continue
         im = re.search(r"<media:(?:thumbnail|content)[^>]+url=[\"']([^\"']+)", blk, re.I) or re.search(r"<img[^>]+src=[\"']([^\"']+)", html.unescape(blk), re.I)
         if title and link.startswith("http"):

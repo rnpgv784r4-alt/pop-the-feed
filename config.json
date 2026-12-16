@@ -908,6 +908,46 @@
    "home": "https://thesciverse.org/",
    "feeds": [],
    "cat": "Science"
+  },
+  {
+   "name": "PsyPost",
+   "home": "https://www.psypost.org",
+   "feeds": [
+    "https://www.psypost.org/feed/"
+   ],
+   "cat": "Science"
+  },
+  {
+   "name": "Behavioral Scientist",
+   "home": "https://behavioralscientist.org",
+   "feeds": [
+    "https://behavioralscientist.org/feed/"
+   ],
+   "cat": "Science"
+  },
+  {
+   "name": "Conversable Economist",
+   "home": "https://conversableeconomist.com",
+   "feeds": [
+    "https://conversableeconomist.com/feed/"
+   ],
+   "cat": "Science"
+  },
+  {
+   "name": "Eos",
+   "home": "https://eos.org",
+   "feeds": [
+    "https://eos.org/feed"
+   ],
+   "cat": "Science"
+  },
+  {
+   "name": "Temblor",
+   "home": "https://temblor.net",
+   "feeds": [
+    "https://temblor.net/feed/"
+   ],
+   "cat": "Science"
   }
  ],
  "topics": [
