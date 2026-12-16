@@ -1906,12 +1906,19 @@ body.gaming #snow{display:none}
   const BC={};
   function books(t){
     const k=key(t);if(BC[k])return BC[k];
-    const u='https://openlibrary.org/search.json?q='+encodeURIComponent(t)+'&sort=readinglog&lang=en&limit=12&fields=title,author_name,first_publish_year,cover_i,readinglog_count,language';
-    BC[k]=fetch(u).then(r=>r.ok?r.json():null).then(d=>{
-      const docs=(d&&Array.isArray(d.docs)?d.docs:[]).filter(b=>b&&b.title&&Array.isArray(b.author_name)&&b.author_name.length&&(!b.language||b.language.includes('eng')));
-      let best=docs.filter(b=>(b.readinglog_count||0)>0);if(!best.length)best=docs;
-      return best.slice(0,6).map(b=>({t:String(b.title).slice(0,140),a:String(b.author_name[0]).slice(0,60),y:b.first_publish_year||'',c:+b.cover_i||0}));
-    }).catch(()=>{delete BC[k];return null});
+    /* two looks at the catalogue, fiction left out: the most relevant books, and the most-read books that mention the topic.
+       Each book scores for being relevant, for naming the topic in its title, and for how many readers logged it. */
+    const base='https://openlibrary.org/search.json?q='+encodeURIComponent(t+' -subject:fiction')+'&lang=en&fields=key,title,author_name,first_publish_year,cover_i,readinglog_count,language';
+    const get=u=>fetch(u).then(r=>r.ok?r.json():null).then(d=>d&&Array.isArray(d.docs)?d.docs:null).catch(()=>null);
+    const words=key(t).split(/\W+/).filter(w=>w.length>3).map(w=>w.slice(0,5));
+    BC[k]=Promise.all([get(base+'&limit=20'),get(base+'&sort=readinglog&limit=10')]).then(([rel,pop])=>{
+      if(!rel&&!pop){delete BC[k];return null}
+      const all={},ok=b=>b&&b.title&&Array.isArray(b.author_name)&&b.author_name.length&&(!b.language||b.language.includes('eng'));
+      (rel||[]).forEach((b,i)=>{if(ok(b))all[b.key||b.title]={b:b,rel:3-i*0.08}});
+      (pop||[]).forEach(b=>{if(ok(b)){const id=b.key||b.title;all[id]=all[id]||{b:b,rel:0}}});
+      const list=Object.values(all).map(x=>{const tl=x.b.title.toLowerCase();const tm=words.length&&words.some(w=>tl.includes(w))?2:0;return {b:x.b,s:Math.log(1+(x.b.readinglog_count||0))+x.rel+tm}}).sort((p,q)=>q.s-p.s);
+      return list.slice(0,6).map(({b})=>({t:String(b.title).slice(0,140),a:String(b.author_name[0]).slice(0,60),y:b.first_publish_year||'',c:+b.cover_i||0}));
+    });
     return BC[k];
   }
   /* OverDrive (the company behind Libby) searches every library's catalogue; each title page opens in Libby */
