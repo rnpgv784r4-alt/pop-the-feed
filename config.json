@@ -948,6 +948,12 @@
     "https://temblor.net/feed/"
    ],
    "cat": "Science"
+  },
+  {
+   "name": "Vigil",
+   "home": "https://vigil-game.netlify.app/",
+   "feeds": [],
+   "cat": "Games"
   }
  ],
  "topics": [
