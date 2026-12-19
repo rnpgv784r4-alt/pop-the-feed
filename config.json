@@ -710,12 +710,6 @@
    "cat": "Games"
   },
   {
-   "name": "Tennis",
-   "home": "https://www.bored.com/arcade/tennis/",
-   "feeds": [],
-   "cat": "Games"
-  },
-  {
    "name": "Sty Scraper",
    "home": "https://vole.wtf/styscraper/",
    "feeds": [],
@@ -736,12 +730,6 @@
   {
    "name": "One Stroke",
    "home": "https://gamefinity.io/game/one-stroke",
-   "feeds": [],
-   "cat": "Games"
-  },
-  {
-   "name": "Cubicle Wreck",
-   "home": "https://www.bored.com/arcade/cubicle-wreck/",
    "feeds": [],
    "cat": "Games"
   },
@@ -806,12 +794,6 @@
    "cat": "Games"
   },
   {
-   "name": "Type Fighter II",
-   "home": "https://typefighter2.com/",
-   "feeds": [],
-   "cat": "Games"
-  },
-  {
    "name": "Word Search Rush",
    "home": "https://gamefinity.io/game/word-search-rush",
    "feeds": [],
@@ -854,12 +836,6 @@
   {
    "name": "Slow Roads",
    "home": "https://slowroads.io/",
-   "feeds": [],
-   "cat": "Games"
-  },
-  {
-   "name": "Polytrack",
-   "home": "https://www.kodub.com/apps/polytrack",
    "feeds": [],
    "cat": "Games"
   },
@@ -952,6 +928,12 @@
   {
    "name": "Vigil",
    "home": "https://vigil-game.netlify.app/",
+   "feeds": [],
+   "cat": "Games"
+  },
+  {
+   "name": "Airmail",
+   "home": "https://airmail-1928.stripedwasp128.chatgpt.site/",
    "feeds": [],
    "cat": "Games"
   }
