@@ -820,6 +820,12 @@
    "cat": "Entertainment"
   },
   {
+   "name": "Toast of London",
+   "home": "https://youtube.com/playlist?list=PLafeba0pVHyE",
+   "feeds": [],
+   "cat": "Entertainment"
+  },
+  {
    "name": "The Daily Art Magazine",
    "home": "https://www.dailyartmagazine.com/",
    "feeds": [
