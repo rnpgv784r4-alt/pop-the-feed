@@ -1,5 +1,14 @@
 [
  [
+  "fangoria.com",
+  "Here’s What It’s Really Like Going to SLEEPAWAY CAMP",
+  "It was the experience of a lifetime to visit the sacred grounds where Angela Baker took her righteous revenge.",
+  "https://www.fangoria.com/sleepaway-camp-real-life-visit/",
+  "Art",
+  "https://www.fangoria.com/wp-content/uploads/2026/12/A-screening-on-the-beach.jpg",
+  1798491632
+ ],
+ [
   "mymodernmet.com",
   "Sweden’s Iconic ICEHOTEL Returns With 12 Spectacular Art Suites Made of Ice",
   "Sweden’s Iconic ICEHOTEL Returns With 12 Spectacular Art Suites Made of Ice Have you ever wanted to sleep in a hotel room made of ice? Well, now might be your chance. ICEHOTEL 37 opened its…",
@@ -231,7 +240,7 @@
   "Design Matters: Best of 2026 PRINT Magazine",
   "https://www.printmag.com/podcasts/2026/design-matters-best-of-2026/",
   "Art",
-  "",
+  "https://www.printmag.com/wp-content/uploads/2026/12/Best_Of_2026.jpg",
   1798481790
  ],
  [
@@ -1206,15 +1215,6 @@
   1798327500
  ],
  [
-  "fangoria.com",
-  "Audiences in 2026 Rejected AI Horror Slop",
-  "As we enter the new year, horror filmmakers would be wise to abandon AI.",
-  "https://www.fangoria.com/audiences-hate-ai-horror-slop/",
-  "Art",
-  "https://www.fangoria.com/wp-content/uploads/2026/12/Ice-Cream-Man.jpg",
-  1798308051
- ],
- [
   "NPR Culture",
   "'Wait Wait' for December 26, 2026: One more gift under the tree!",
   "This week, we celebrate the holidays by unwrapping some of our favorite segments from the past few years, including talks with David Byrne, Maggie Smith, Carissa Hendrix, and Vicki Peterson!",
@@ -1888,7 +1888,7 @@
   "The Daily Heller: When Competency is Going, Going, Gone (Bah Humbug Edition) PRINT Magazine",
   "https://www.printmag.com/daily-heller/the-daily-heller-competency-going-going-gone/",
   "Art",
-  "",
+  "https://i0.wp.com/www.printmag.com/wp-content/uploads/2024/06/unnamed-1-2.jpg?fit=2400%2C1467&quality=89&ssl=1",
   1798196400
  ],
  [
@@ -2687,7 +2687,7 @@
   "The Daily Heller: Announcing a Census of Robots PRINT Magazine",
   "https://www.printmag.com/daily-heller/the-daily-heller-a-census-of-robots/",
   "Art",
-  "",
+  "https://www.printmag.com/wp-content/uploads/2026/12/Screen-Shot-2026-12-21-at-11.04.32-AM-1-1024x478.png",
   1797937200
  ],
  [
@@ -5458,30 +5458,13 @@
   1796104294
  ],
  [
-  "Toast of London",
-  "The Very Best of Matt Berry as Steven Toast | Toast of London",
-  "Video 1 of 33 in Toast of London.",
-  "https://www.youtube.com/watch?v=t97eE2fst4A",
-  "Entertainment",
-  "https://i.ytimg.com/vi/t97eE2fst4A/hqdefault.jpg",
-  1798491194,
-  [],
-  {
-   "series": "PLafeba0pVHyE",
-   "seq": 1,
-   "of": 33,
-   "pt": "Toast of London",
-   "by": "Mayumi Lohnes"
-  }
- ],
- [
   "Mei Time’s Japanese Travel Vlog",
   "Exploring rural Japan by train 🚃 Ozu & the Ghibli-like Shimonada Station, Ehime | Japan travel vlog",
   "Video 1 of 75 in Mei Time’s Japanese Travel Vlog.",
   "https://www.youtube.com/watch?v=iEBoMGUzIq4",
   "Entertainment",
   "https://i.ytimg.com/vi/iEBoMGUzIq4/hqdefault.jpg",
-  1798491193,
+  1798493659,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5493,16 +5476,16 @@
  ],
  [
   "Toast of London",
-  "Fire the Nuclear Weapon | Toast of London | Channel 4 Comedy",
-  "Video 2 of 33 in Toast of London.",
-  "https://www.youtube.com/watch?v=t8xliaDUPwg",
+  "The Very Best of Matt Berry as Steven Toast | Toast of London",
+  "Video 1 of 33 in Toast of London.",
+  "https://www.youtube.com/watch?v=t97eE2fst4A",
   "Entertainment",
-  "https://i.ytimg.com/vi/t8xliaDUPwg/hqdefault.jpg",
-  1798491193,
+  "https://i.ytimg.com/vi/t97eE2fst4A/hqdefault.jpg",
+  1798493659,
   [],
   {
    "series": "PLafeba0pVHyE",
-   "seq": 2,
+   "seq": 1,
    "of": 33,
    "pt": "Toast of London",
    "by": "Mayumi Lohnes"
@@ -5515,7 +5498,7 @@
   "https://www.youtube.com/watch?v=XnvrJJPEmbo",
   "Entertainment",
   "https://i.ytimg.com/vi/XnvrJJPEmbo/hqdefault.jpg",
-  1798491192,
+  1798493658,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5527,16 +5510,16 @@
  ],
  [
   "Toast of London",
-  "25 Minutes of Clem Fandango Ruining Steven Toast's Day | Toast of London | Channel 4 Comedy",
-  "Video 3 of 33 in Toast of London.",
-  "https://www.youtube.com/watch?v=p3fiRCVpXQY",
+  "Fire the Nuclear Weapon | Toast of London | Channel 4 Comedy",
+  "Video 2 of 33 in Toast of London.",
+  "https://www.youtube.com/watch?v=t8xliaDUPwg",
   "Entertainment",
-  "https://i.ytimg.com/vi/p3fiRCVpXQY/hqdefault.jpg",
-  1798491192,
+  "https://i.ytimg.com/vi/t8xliaDUPwg/hqdefault.jpg",
+  1798493658,
   [],
   {
    "series": "PLafeba0pVHyE",
-   "seq": 3,
+   "seq": 2,
    "of": 33,
    "pt": "Toast of London",
    "by": "Mayumi Lohnes"
@@ -5549,7 +5532,7 @@
   "https://www.youtube.com/watch?v=YyPJDVQ4Cu8",
   "Entertainment",
   "https://i.ytimg.com/vi/YyPJDVQ4Cu8/hqdefault.jpg",
-  1798491191,
+  1798493657,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5561,16 +5544,16 @@
  ],
  [
   "Toast of London",
-  "Jon Hamm's Charismaaaaaaa (Toast of London)",
-  "Video 4 of 33 in Toast of London.",
-  "https://www.youtube.com/watch?v=NTeTDa7BFho",
+  "25 Minutes of Clem Fandango Ruining Steven Toast's Day | Toast of London | Channel 4 Comedy",
+  "Video 3 of 33 in Toast of London.",
+  "https://www.youtube.com/watch?v=p3fiRCVpXQY",
   "Entertainment",
-  "https://i.ytimg.com/vi/NTeTDa7BFho/hqdefault.jpg",
-  1798491191,
+  "https://i.ytimg.com/vi/p3fiRCVpXQY/hqdefault.jpg",
+  1798493657,
   [],
   {
    "series": "PLafeba0pVHyE",
-   "seq": 4,
+   "seq": 3,
    "of": 33,
    "pt": "Toast of London",
    "by": "Mayumi Lohnes"
@@ -5583,7 +5566,7 @@
   "https://www.youtube.com/watch?v=3JoKXPO2-L8",
   "Entertainment",
   "https://i.ytimg.com/vi/3JoKXPO2-L8/hqdefault.jpg",
-  1798491190,
+  1798493656,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5595,16 +5578,16 @@
  ],
  [
   "Toast of London",
-  "Steven Toast too-wit too-woo-Toast of London",
-  "Video 5 of 33 in Toast of London.",
-  "https://www.youtube.com/watch?v=XsAKgFhOBHM",
+  "Jon Hamm's Charismaaaaaaa (Toast of London)",
+  "Video 4 of 33 in Toast of London.",
+  "https://www.youtube.com/watch?v=NTeTDa7BFho",
   "Entertainment",
-  "https://i.ytimg.com/vi/XsAKgFhOBHM/hqdefault.jpg",
-  1798491190,
+  "https://i.ytimg.com/vi/NTeTDa7BFho/hqdefault.jpg",
+  1798493656,
   [],
   {
    "series": "PLafeba0pVHyE",
-   "seq": 5,
+   "seq": 4,
    "of": 33,
    "pt": "Toast of London",
    "by": "Mayumi Lohnes"
@@ -5617,7 +5600,7 @@
   "https://www.youtube.com/watch?v=X74TQ1UMLxo",
   "Entertainment",
   "https://i.ytimg.com/vi/X74TQ1UMLxo/hqdefault.jpg",
-  1798491189,
+  1798493655,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5629,16 +5612,16 @@
  ],
  [
   "Toast of London",
-  "Toast of London | Are you deaf? #funny #comedy #mattberry",
-  "Video 6 of 33 in Toast of London.",
-  "https://www.youtube.com/watch?v=20x_l17fXRE",
+  "Steven Toast too-wit too-woo-Toast of London",
+  "Video 5 of 33 in Toast of London.",
+  "https://www.youtube.com/watch?v=XsAKgFhOBHM",
   "Entertainment",
-  "https://i.ytimg.com/vi/20x_l17fXRE/hqdefault.jpg",
-  1798491189,
+  "https://i.ytimg.com/vi/XsAKgFhOBHM/hqdefault.jpg",
+  1798493655,
   [],
   {
    "series": "PLafeba0pVHyE",
-   "seq": 6,
+   "seq": 5,
    "of": 33,
    "pt": "Toast of London",
    "by": "Mayumi Lohnes"
@@ -5651,7 +5634,7 @@
   "https://www.youtube.com/watch?v=PyFx4kS7xJM",
   "Entertainment",
   "https://i.ytimg.com/vi/PyFx4kS7xJM/hqdefault.jpg",
-  1798491188,
+  1798493654,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5663,16 +5646,16 @@
  ],
  [
   "Toast of London",
-  "Toast of London | The Infamous Gay Dubbing Scene (Matt Berry Classic) Part 1",
-  "Video 7 of 33 in Toast of London.",
-  "https://www.youtube.com/watch?v=LXUzXqV_Q04",
+  "Toast of London | Are you deaf? #funny #comedy #mattberry",
+  "Video 6 of 33 in Toast of London.",
+  "https://www.youtube.com/watch?v=20x_l17fXRE",
   "Entertainment",
-  "https://i.ytimg.com/vi/LXUzXqV_Q04/hqdefault.jpg",
-  1798491188,
+  "https://i.ytimg.com/vi/20x_l17fXRE/hqdefault.jpg",
+  1798493654,
   [],
   {
    "series": "PLafeba0pVHyE",
-   "seq": 7,
+   "seq": 6,
    "of": 33,
    "pt": "Toast of London",
    "by": "Mayumi Lohnes"
@@ -5685,7 +5668,7 @@
   "https://www.youtube.com/watch?v=phsorPotl5Q",
   "Entertainment",
   "https://i.ytimg.com/vi/phsorPotl5Q/hqdefault.jpg",
-  1798491187,
+  1798493653,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5697,16 +5680,16 @@
  ],
  [
   "Toast of London",
-  "Toast of London-Clem Fandango, press the button!",
-  "Video 8 of 33 in Toast of London.",
-  "https://www.youtube.com/watch?v=2nv8ZC1vRm8",
+  "Toast of London | The Infamous Gay Dubbing Scene (Matt Berry Classic) Part 1",
+  "Video 7 of 33 in Toast of London.",
+  "https://www.youtube.com/watch?v=LXUzXqV_Q04",
   "Entertainment",
-  "https://i.ytimg.com/vi/2nv8ZC1vRm8/hqdefault.jpg",
-  1798491187,
+  "https://i.ytimg.com/vi/LXUzXqV_Q04/hqdefault.jpg",
+  1798493653,
   [],
   {
    "series": "PLafeba0pVHyE",
-   "seq": 8,
+   "seq": 7,
    "of": 33,
    "pt": "Toast of London",
    "by": "Mayumi Lohnes"
@@ -5719,7 +5702,7 @@
   "https://www.youtube.com/watch?v=Q5itZPTiZ9g",
   "Entertainment",
   "https://i.ytimg.com/vi/Q5itZPTiZ9g/hqdefault.jpg",
-  1798491186,
+  1798493652,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5731,16 +5714,16 @@
  ],
  [
   "Toast of London",
-  "steven toast encounters clem fandango once again #toastoflondon #mattberry #clemfandango #funny",
-  "Video 9 of 33 in Toast of London.",
-  "https://www.youtube.com/watch?v=XDRlaq_wq1c",
+  "Toast of London-Clem Fandango, press the button!",
+  "Video 8 of 33 in Toast of London.",
+  "https://www.youtube.com/watch?v=2nv8ZC1vRm8",
   "Entertainment",
-  "https://i.ytimg.com/vi/XDRlaq_wq1c/hqdefault.jpg",
-  1798491186,
+  "https://i.ytimg.com/vi/2nv8ZC1vRm8/hqdefault.jpg",
+  1798493652,
   [],
   {
    "series": "PLafeba0pVHyE",
-   "seq": 9,
+   "seq": 8,
    "of": 33,
    "pt": "Toast of London",
    "by": "Mayumi Lohnes"
@@ -5753,7 +5736,7 @@
   "https://www.youtube.com/watch?v=HWhRBA-BKFA",
   "Entertainment",
   "https://i.ytimg.com/vi/HWhRBA-BKFA/hqdefault.jpg",
-  1798491185,
+  1798493651,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5765,16 +5748,16 @@
  ],
  [
   "Toast of London",
-  "Bill Hader on Matt Berry",
-  "Video 10 of 33 in Toast of London.",
-  "https://www.youtube.com/watch?v=wh1ADszh7CY",
+  "steven toast encounters clem fandango once again #toastoflondon #mattberry #clemfandango #funny",
+  "Video 9 of 33 in Toast of London.",
+  "https://www.youtube.com/watch?v=XDRlaq_wq1c",
   "Entertainment",
-  "https://i.ytimg.com/vi/wh1ADszh7CY/hqdefault.jpg",
-  1798491185,
+  "https://i.ytimg.com/vi/XDRlaq_wq1c/hqdefault.jpg",
+  1798493651,
   [],
   {
    "series": "PLafeba0pVHyE",
-   "seq": 10,
+   "seq": 9,
    "of": 33,
    "pt": "Toast of London",
    "by": "Mayumi Lohnes"
@@ -5787,7 +5770,7 @@
   "https://www.youtube.com/watch?v=U_17EqTHUIo",
   "Entertainment",
   "https://i.ytimg.com/vi/U_17EqTHUIo/hqdefault.jpg",
-  1798491184,
+  1798493650,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5799,16 +5782,16 @@
  ],
  [
   "Toast of London",
-  "TOAST OF LONDON | OUTTAKES",
-  "Video 11 of 33 in Toast of London.",
-  "https://www.youtube.com/watch?v=L3upT1cYrMA",
+  "Bill Hader on Matt Berry",
+  "Video 10 of 33 in Toast of London.",
+  "https://www.youtube.com/watch?v=wh1ADszh7CY",
   "Entertainment",
-  "https://i.ytimg.com/vi/L3upT1cYrMA/hqdefault.jpg",
-  1798491184,
+  "https://i.ytimg.com/vi/wh1ADszh7CY/hqdefault.jpg",
+  1798493650,
   [],
   {
    "series": "PLafeba0pVHyE",
-   "seq": 11,
+   "seq": 10,
    "of": 33,
    "pt": "Toast of London",
    "by": "Mayumi Lohnes"
@@ -5821,7 +5804,7 @@
   "https://www.youtube.com/watch?v=a8Tb2k8AuDQ",
   "Entertainment",
   "https://i.ytimg.com/vi/a8Tb2k8AuDQ/hqdefault.jpg",
-  1798491183,
+  1798493649,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5833,16 +5816,16 @@
  ],
  [
   "Toast of London",
-  "My favorite scene #toastoflondon #mattberry #voiceover #funny #comedy #tiktok #hilarious #shorts",
-  "Video 12 of 33 in Toast of London.",
-  "https://www.youtube.com/watch?v=pYloRTkAsQg",
+  "TOAST OF LONDON | OUTTAKES",
+  "Video 11 of 33 in Toast of London.",
+  "https://www.youtube.com/watch?v=L3upT1cYrMA",
   "Entertainment",
-  "https://i.ytimg.com/vi/pYloRTkAsQg/hqdefault.jpg",
-  1798491183,
+  "https://i.ytimg.com/vi/L3upT1cYrMA/hqdefault.jpg",
+  1798493649,
   [],
   {
    "series": "PLafeba0pVHyE",
-   "seq": 12,
+   "seq": 11,
    "of": 33,
    "pt": "Toast of London",
    "by": "Mayumi Lohnes"
@@ -5855,7 +5838,7 @@
   "https://www.youtube.com/watch?v=UJiI0eHQRnk",
   "Entertainment",
   "https://i.ytimg.com/vi/UJiI0eHQRnk/hqdefault.jpg",
-  1798491182,
+  1798493648,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5867,16 +5850,16 @@
  ],
  [
   "Toast of London",
-  "steven toast meets the one eyed director #mattberry #toastoflondon #funnyvideo #oneyedjacks",
-  "Video 13 of 33 in Toast of London.",
-  "https://www.youtube.com/watch?v=Q-xjPkrSrVI",
+  "My favorite scene #toastoflondon #mattberry #voiceover #funny #comedy #tiktok #hilarious #shorts",
+  "Video 12 of 33 in Toast of London.",
+  "https://www.youtube.com/watch?v=pYloRTkAsQg",
   "Entertainment",
-  "https://i.ytimg.com/vi/Q-xjPkrSrVI/hqdefault.jpg",
-  1798491182,
+  "https://i.ytimg.com/vi/pYloRTkAsQg/hqdefault.jpg",
+  1798493648,
   [],
   {
    "series": "PLafeba0pVHyE",
-   "seq": 13,
+   "seq": 12,
    "of": 33,
    "pt": "Toast of London",
    "by": "Mayumi Lohnes"
@@ -5889,7 +5872,7 @@
   "https://www.youtube.com/watch?v=Jov6TZ7U-Pw",
   "Entertainment",
   "https://i.ytimg.com/vi/Jov6TZ7U-Pw/hqdefault.jpg",
-  1798491181,
+  1798493647,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5901,16 +5884,16 @@
  ],
  [
   "Toast of London",
-  "Best of Toast of London Part 1",
-  "Video 14 of 33 in Toast of London.",
-  "https://www.youtube.com/watch?v=ljRcnpPmldQ",
+  "steven toast meets the one eyed director #mattberry #toastoflondon #funnyvideo #oneyedjacks",
+  "Video 13 of 33 in Toast of London.",
+  "https://www.youtube.com/watch?v=Q-xjPkrSrVI",
   "Entertainment",
-  "https://i.ytimg.com/vi/ljRcnpPmldQ/hqdefault.jpg",
-  1798491181,
+  "https://i.ytimg.com/vi/Q-xjPkrSrVI/hqdefault.jpg",
+  1798493647,
   [],
   {
    "series": "PLafeba0pVHyE",
-   "seq": 14,
+   "seq": 13,
    "of": 33,
    "pt": "Toast of London",
    "by": "Mayumi Lohnes"
@@ -5923,7 +5906,7 @@
   "https://www.youtube.com/watch?v=ZdLlMyEO-Sw",
   "Entertainment",
   "https://i.ytimg.com/vi/ZdLlMyEO-Sw/hqdefault.jpg",
-  1798491180,
+  1798493646,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5935,16 +5918,16 @@
  ],
  [
   "Toast of London",
-  "Toast of London - Snowman Song - Matt Berry",
-  "Video 15 of 33 in Toast of London.",
-  "https://www.youtube.com/watch?v=1CSCIXNIitk",
+  "Best of Toast of London Part 1",
+  "Video 14 of 33 in Toast of London.",
+  "https://www.youtube.com/watch?v=ljRcnpPmldQ",
   "Entertainment",
-  "https://i.ytimg.com/vi/1CSCIXNIitk/hqdefault.jpg",
-  1798491180,
+  "https://i.ytimg.com/vi/ljRcnpPmldQ/hqdefault.jpg",
+  1798493646,
   [],
   {
    "series": "PLafeba0pVHyE",
-   "seq": 15,
+   "seq": 14,
    "of": 33,
    "pt": "Toast of London",
    "by": "Mayumi Lohnes"
@@ -5957,7 +5940,7 @@
   "https://www.youtube.com/watch?v=6BlDivAdYio",
   "Entertainment",
   "https://i.ytimg.com/vi/6BlDivAdYio/hqdefault.jpg",
-  1798491179,
+  1798493645,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -5969,16 +5952,16 @@
  ],
  [
   "Toast of London",
-  "Toast of London-Yes!!!",
-  "Video 16 of 33 in Toast of London.",
-  "https://www.youtube.com/watch?v=k2ChLq4-njU",
+  "Toast of London - Snowman Song - Matt Berry",
+  "Video 15 of 33 in Toast of London.",
+  "https://www.youtube.com/watch?v=1CSCIXNIitk",
   "Entertainment",
-  "https://i.ytimg.com/vi/k2ChLq4-njU/hqdefault.jpg",
-  1798491179,
+  "https://i.ytimg.com/vi/1CSCIXNIitk/hqdefault.jpg",
+  1798493645,
   [],
   {
    "series": "PLafeba0pVHyE",
-   "seq": 16,
+   "seq": 15,
    "of": 33,
    "pt": "Toast of London",
    "by": "Mayumi Lohnes"
@@ -5991,7 +5974,7 @@
   "https://www.youtube.com/watch?v=LIrT4MTo7Nc",
   "Entertainment",
   "https://i.ytimg.com/vi/LIrT4MTo7Nc/hqdefault.jpg",
-  1798491178,
+  1798493644,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6003,16 +5986,16 @@
  ],
  [
   "Toast of London",
-  "Flashback to maths lessons 🥴 #GreatExpectations #iPlayer #MattBerry",
-  "Video 17 of 33 in Toast of London.",
-  "https://www.youtube.com/watch?v=oHSepofAHYM",
+  "Toast of London-Yes!!!",
+  "Video 16 of 33 in Toast of London.",
+  "https://www.youtube.com/watch?v=k2ChLq4-njU",
   "Entertainment",
-  "https://i.ytimg.com/vi/oHSepofAHYM/hqdefault.jpg",
-  1798491178,
+  "https://i.ytimg.com/vi/k2ChLq4-njU/hqdefault.jpg",
+  1798493644,
   [],
   {
    "series": "PLafeba0pVHyE",
-   "seq": 17,
+   "seq": 16,
    "of": 33,
    "pt": "Toast of London",
    "by": "Mayumi Lohnes"
@@ -6025,7 +6008,7 @@
   "https://www.youtube.com/watch?v=JMIa7AyBKX4",
   "Entertainment",
   "https://i.ytimg.com/vi/JMIa7AyBKX4/hqdefault.jpg",
-  1798491177,
+  1798493643,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6037,16 +6020,16 @@
  ],
  [
   "Toast of London",
-  "This is Clem Fandango. Can you hear me? #ToastOfLondon #Comedy",
-  "Video 18 of 33 in Toast of London.",
-  "https://www.youtube.com/watch?v=i38Zb8g3uKk",
+  "Flashback to maths lessons 🥴 #GreatExpectations #iPlayer #MattBerry",
+  "Video 17 of 33 in Toast of London.",
+  "https://www.youtube.com/watch?v=oHSepofAHYM",
   "Entertainment",
-  "https://i.ytimg.com/vi/i38Zb8g3uKk/hqdefault.jpg",
-  1798491177,
+  "https://i.ytimg.com/vi/oHSepofAHYM/hqdefault.jpg",
+  1798493643,
   [],
   {
    "series": "PLafeba0pVHyE",
-   "seq": 18,
+   "seq": 17,
    "of": 33,
    "pt": "Toast of London",
    "by": "Mayumi Lohnes"
@@ -6059,7 +6042,7 @@
   "https://www.youtube.com/watch?v=kW7nT6nctVo",
   "Entertainment",
   "https://i.ytimg.com/vi/kW7nT6nctVo/hqdefault.jpg",
-  1798491176,
+  1798493642,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6071,16 +6054,16 @@
  ],
  [
   "Toast of London",
-  "she's a beak-keeper #mattberry #toastoflondon #funnyvideo #clip #comedy #surrealist",
-  "Video 19 of 33 in Toast of London.",
-  "https://www.youtube.com/watch?v=CgdvaHGhmRg",
+  "This is Clem Fandango. Can you hear me? #ToastOfLondon #Comedy",
+  "Video 18 of 33 in Toast of London.",
+  "https://www.youtube.com/watch?v=i38Zb8g3uKk",
   "Entertainment",
-  "https://i.ytimg.com/vi/CgdvaHGhmRg/hqdefault.jpg",
-  1798491176,
+  "https://i.ytimg.com/vi/i38Zb8g3uKk/hqdefault.jpg",
+  1798493642,
   [],
   {
    "series": "PLafeba0pVHyE",
-   "seq": 19,
+   "seq": 18,
    "of": 33,
    "pt": "Toast of London",
    "by": "Mayumi Lohnes"
@@ -6093,7 +6076,7 @@
   "https://www.youtube.com/watch?v=dd-Fy3LHJF8",
   "Entertainment",
   "https://i.ytimg.com/vi/dd-Fy3LHJF8/hqdefault.jpg",
-  1798491175,
+  1798493641,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6105,16 +6088,16 @@
  ],
  [
   "Toast of London",
-  "sorry to immediately interrupt #mattberry #toastoflondon #comedy #funnyvideo",
-  "Video 20 of 33 in Toast of London.",
-  "https://www.youtube.com/watch?v=Ebnp1hImHGc",
+  "she's a beak-keeper #mattberry #toastoflondon #funnyvideo #clip #comedy #surrealist",
+  "Video 19 of 33 in Toast of London.",
+  "https://www.youtube.com/watch?v=CgdvaHGhmRg",
   "Entertainment",
-  "https://i.ytimg.com/vi/Ebnp1hImHGc/hqdefault.jpg",
-  1798491175,
+  "https://i.ytimg.com/vi/CgdvaHGhmRg/hqdefault.jpg",
+  1798493641,
   [],
   {
    "series": "PLafeba0pVHyE",
-   "seq": 20,
+   "seq": 19,
    "of": 33,
    "pt": "Toast of London",
    "by": "Mayumi Lohnes"
@@ -6127,7 +6110,7 @@
   "https://www.youtube.com/watch?v=vMhZnI1N7OA",
   "Entertainment",
   "https://i.ytimg.com/vi/vMhZnI1N7OA/hqdefault.jpg",
-  1798491174,
+  1798493640,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6139,16 +6122,16 @@
  ],
  [
   "Toast of London",
-  "The name's Toast. Steven Toast. Join Matt Berry on a wild journey to Hollywood. #ToastofTinseltown",
-  "Video 21 of 33 in Toast of London.",
-  "https://www.youtube.com/watch?v=Jri0Bdi9Rzw",
+  "sorry to immediately interrupt #mattberry #toastoflondon #comedy #funnyvideo",
+  "Video 20 of 33 in Toast of London.",
+  "https://www.youtube.com/watch?v=Ebnp1hImHGc",
   "Entertainment",
-  "https://i.ytimg.com/vi/Jri0Bdi9Rzw/hqdefault.jpg",
-  1798491174,
+  "https://i.ytimg.com/vi/Ebnp1hImHGc/hqdefault.jpg",
+  1798493640,
   [],
   {
    "series": "PLafeba0pVHyE",
-   "seq": 21,
+   "seq": 20,
    "of": 33,
    "pt": "Toast of London",
    "by": "Mayumi Lohnes"
@@ -6161,7 +6144,7 @@
   "https://www.youtube.com/watch?v=wLn1jEQqEMc",
   "Entertainment",
   "https://i.ytimg.com/vi/wLn1jEQqEMc/hqdefault.jpg",
-  1798491173,
+  1798493639,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6173,16 +6156,16 @@
  ],
  [
   "Toast of London",
-  "steven toast learns about the aliens from the admiral #mattberry #toastoflondon #funnyvideo",
-  "Video 22 of 33 in Toast of London.",
-  "https://www.youtube.com/watch?v=WO7NZ2j3ZW8",
+  "The name's Toast. Steven Toast. Join Matt Berry on a wild journey to Hollywood. #ToastofTinseltown",
+  "Video 21 of 33 in Toast of London.",
+  "https://www.youtube.com/watch?v=Jri0Bdi9Rzw",
   "Entertainment",
-  "https://i.ytimg.com/vi/WO7NZ2j3ZW8/hqdefault.jpg",
-  1798491173,
+  "https://i.ytimg.com/vi/Jri0Bdi9Rzw/hqdefault.jpg",
+  1798493639,
   [],
   {
    "series": "PLafeba0pVHyE",
-   "seq": 22,
+   "seq": 21,
    "of": 33,
    "pt": "Toast of London",
    "by": "Mayumi Lohnes"
@@ -6195,7 +6178,7 @@
   "https://www.youtube.com/watch?v=Xqwu0Wx4fIQ",
   "Entertainment",
   "https://i.ytimg.com/vi/Xqwu0Wx4fIQ/hqdefault.jpg",
-  1798491172,
+  1798493638,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6207,16 +6190,16 @@
  ],
  [
   "Toast of London",
-  "steven toast falls through a complete flight of stairs #mattberry #toastoflondon #funnyvideo",
-  "Video 23 of 33 in Toast of London.",
-  "https://www.youtube.com/watch?v=cVZwmqi-hvI",
+  "steven toast learns about the aliens from the admiral #mattberry #toastoflondon #funnyvideo",
+  "Video 22 of 33 in Toast of London.",
+  "https://www.youtube.com/watch?v=WO7NZ2j3ZW8",
   "Entertainment",
-  "https://i.ytimg.com/vi/cVZwmqi-hvI/hqdefault.jpg",
-  1798491172,
+  "https://i.ytimg.com/vi/WO7NZ2j3ZW8/hqdefault.jpg",
+  1798493638,
   [],
   {
    "series": "PLafeba0pVHyE",
-   "seq": 23,
+   "seq": 22,
    "of": 33,
    "pt": "Toast of London",
    "by": "Mayumi Lohnes"
@@ -6229,7 +6212,7 @@
   "https://www.youtube.com/watch?v=59F4FJU6gBE",
   "Entertainment",
   "https://i.ytimg.com/vi/59F4FJU6gBE/hqdefault.jpg",
-  1798491171,
+  1798493637,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6241,16 +6224,16 @@
  ],
  [
   "Toast of London",
-  "least disrespectful director #mattberry #toastoflondon #director #funny #funnyvideo",
-  "Video 24 of 33 in Toast of London.",
-  "https://www.youtube.com/watch?v=vfSoMYfGu5E",
+  "steven toast falls through a complete flight of stairs #mattberry #toastoflondon #funnyvideo",
+  "Video 23 of 33 in Toast of London.",
+  "https://www.youtube.com/watch?v=cVZwmqi-hvI",
   "Entertainment",
-  "https://i.ytimg.com/vi/vfSoMYfGu5E/hqdefault.jpg",
-  1798491171,
+  "https://i.ytimg.com/vi/cVZwmqi-hvI/hqdefault.jpg",
+  1798493637,
   [],
   {
    "series": "PLafeba0pVHyE",
-   "seq": 24,
+   "seq": 23,
    "of": 33,
    "pt": "Toast of London",
    "by": "Mayumi Lohnes"
@@ -6263,7 +6246,7 @@
   "https://www.youtube.com/watch?v=O4j-ZA9kYFI",
   "Entertainment",
   "https://i.ytimg.com/vi/O4j-ZA9kYFI/hqdefault.jpg",
-  1798491170,
+  1798493636,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6275,16 +6258,16 @@
  ],
  [
   "Toast of London",
-  "Toast of Tinseltown | The perfect scream takes practice",
-  "Video 25 of 33 in Toast of London.",
-  "https://www.youtube.com/watch?v=aVApbqF4sPM",
+  "least disrespectful director #mattberry #toastoflondon #director #funny #funnyvideo",
+  "Video 24 of 33 in Toast of London.",
+  "https://www.youtube.com/watch?v=vfSoMYfGu5E",
   "Entertainment",
-  "https://i.ytimg.com/vi/aVApbqF4sPM/hqdefault.jpg",
-  1798491170,
+  "https://i.ytimg.com/vi/vfSoMYfGu5E/hqdefault.jpg",
+  1798493636,
   [],
   {
    "series": "PLafeba0pVHyE",
-   "seq": 25,
+   "seq": 24,
    "of": 33,
    "pt": "Toast of London",
    "by": "Mayumi Lohnes"
@@ -6297,7 +6280,7 @@
   "https://www.youtube.com/watch?v=usbzVo8lxB0",
   "Entertainment",
   "https://i.ytimg.com/vi/usbzVo8lxB0/hqdefault.jpg",
-  1798491169,
+  1798493635,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6309,16 +6292,16 @@
  ],
  [
   "Toast of London",
-  "matt berry auditions to be the new james bond",
-  "Video 26 of 33 in Toast of London.",
-  "https://www.youtube.com/watch?v=ZYqjJeCwjKc",
+  "Toast of Tinseltown | The perfect scream takes practice",
+  "Video 25 of 33 in Toast of London.",
+  "https://www.youtube.com/watch?v=aVApbqF4sPM",
   "Entertainment",
-  "https://i.ytimg.com/vi/ZYqjJeCwjKc/hqdefault.jpg",
-  1798491169,
+  "https://i.ytimg.com/vi/aVApbqF4sPM/hqdefault.jpg",
+  1798493635,
   [],
   {
    "series": "PLafeba0pVHyE",
-   "seq": 26,
+   "seq": 25,
    "of": 33,
    "pt": "Toast of London",
    "by": "Mayumi Lohnes"
@@ -6331,7 +6314,7 @@
   "https://www.youtube.com/watch?v=HRs0vrCm84M",
   "Entertainment",
   "https://i.ytimg.com/vi/HRs0vrCm84M/hqdefault.jpg",
-  1798491168,
+  1798493634,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6343,16 +6326,16 @@
  ],
  [
   "Toast of London",
-  "Toast is in Star Wars? Yea, Sure - Toast of Tinseltown",
-  "Video 27 of 33 in Toast of London.",
-  "https://www.youtube.com/watch?v=1td--WSM7FE",
+  "matt berry auditions to be the new james bond",
+  "Video 26 of 33 in Toast of London.",
+  "https://www.youtube.com/watch?v=ZYqjJeCwjKc",
   "Entertainment",
-  "https://i.ytimg.com/vi/1td--WSM7FE/hqdefault.jpg",
-  1798491168,
+  "https://i.ytimg.com/vi/ZYqjJeCwjKc/hqdefault.jpg",
+  1798493634,
   [],
   {
    "series": "PLafeba0pVHyE",
-   "seq": 27,
+   "seq": 26,
    "of": 33,
    "pt": "Toast of London",
    "by": "Mayumi Lohnes"
@@ -6365,7 +6348,7 @@
   "https://www.youtube.com/watch?v=hCXm09-UCbU",
   "Entertainment",
   "https://i.ytimg.com/vi/hCXm09-UCbU/hqdefault.jpg",
-  1798491167,
+  1798493633,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6377,16 +6360,16 @@
  ],
  [
   "Toast of London",
-  "Top 10 Matt Berry Moments",
-  "Video 28 of 33 in Toast of London.",
-  "https://www.youtube.com/watch?v=ty8MZKi4Ou8",
+  "Toast is in Star Wars? Yea, Sure - Toast of Tinseltown",
+  "Video 27 of 33 in Toast of London.",
+  "https://www.youtube.com/watch?v=1td--WSM7FE",
   "Entertainment",
-  "https://i.ytimg.com/vi/ty8MZKi4Ou8/hqdefault.jpg",
-  1798491167,
+  "https://i.ytimg.com/vi/1td--WSM7FE/hqdefault.jpg",
+  1798493633,
   [],
   {
    "series": "PLafeba0pVHyE",
-   "seq": 28,
+   "seq": 27,
    "of": 33,
    "pt": "Toast of London",
    "by": "Mayumi Lohnes"
@@ -6399,7 +6382,7 @@
   "https://www.youtube.com/watch?v=qeWiAHSG5E4",
   "Entertainment",
   "https://i.ytimg.com/vi/qeWiAHSG5E4/hqdefault.jpg",
-  1798491166,
+  1798493632,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6411,16 +6394,16 @@
  ],
  [
   "Toast of London",
-  "Matt Berry on Toast | BFI & Radio Times Television Festival 2022 Q&A",
-  "Video 29 of 33 in Toast of London.",
-  "https://www.youtube.com/watch?v=LPrObI6XazE",
+  "Top 10 Matt Berry Moments",
+  "Video 28 of 33 in Toast of London.",
+  "https://www.youtube.com/watch?v=ty8MZKi4Ou8",
   "Entertainment",
-  "https://i.ytimg.com/vi/LPrObI6XazE/hqdefault.jpg",
-  1798491166,
+  "https://i.ytimg.com/vi/ty8MZKi4Ou8/hqdefault.jpg",
+  1798493632,
   [],
   {
    "series": "PLafeba0pVHyE",
-   "seq": 29,
+   "seq": 28,
    "of": 33,
    "pt": "Toast of London",
    "by": "Mayumi Lohnes"
@@ -6433,7 +6416,7 @@
   "https://www.youtube.com/watch?v=cJsKLFrBug4",
   "Entertainment",
   "https://i.ytimg.com/vi/cJsKLFrBug4/hqdefault.jpg",
-  1798491165,
+  1798493631,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6445,16 +6428,16 @@
  ],
  [
   "Toast of London",
-  "Toast of London - \"Thought I could smell cheap aftershave and bullshit\"",
-  "Video 30 of 33 in Toast of London.",
-  "https://www.youtube.com/watch?v=al8JhJQeoNY",
+  "Matt Berry on Toast | BFI & Radio Times Television Festival 2022 Q&A",
+  "Video 29 of 33 in Toast of London.",
+  "https://www.youtube.com/watch?v=LPrObI6XazE",
   "Entertainment",
-  "https://i.ytimg.com/vi/al8JhJQeoNY/hqdefault.jpg",
-  1798491165,
+  "https://i.ytimg.com/vi/LPrObI6XazE/hqdefault.jpg",
+  1798493631,
   [],
   {
    "series": "PLafeba0pVHyE",
-   "seq": 30,
+   "seq": 29,
    "of": 33,
    "pt": "Toast of London",
    "by": "Mayumi Lohnes"
@@ -6467,7 +6450,7 @@
   "https://www.youtube.com/watch?v=F8qnptkH2Ao",
   "Entertainment",
   "https://i.ytimg.com/vi/F8qnptkH2Ao/hqdefault.jpg",
-  1798491164,
+  1798493630,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6479,16 +6462,16 @@
  ],
  [
   "Toast of London",
-  "Ultimate Matt Berry Mash-Up! | Best of IT Crowd, Toast of London, Darkplace & Year of the Rabbit",
-  "Video 31 of 33 in Toast of London.",
-  "https://www.youtube.com/watch?v=RqqP0FEZLj8",
+  "Toast of London - \"Thought I could smell cheap aftershave and bullshit\"",
+  "Video 30 of 33 in Toast of London.",
+  "https://www.youtube.com/watch?v=al8JhJQeoNY",
   "Entertainment",
-  "https://i.ytimg.com/vi/RqqP0FEZLj8/hqdefault.jpg",
-  1798491164,
+  "https://i.ytimg.com/vi/al8JhJQeoNY/hqdefault.jpg",
+  1798493630,
   [],
   {
    "series": "PLafeba0pVHyE",
-   "seq": 31,
+   "seq": 30,
    "of": 33,
    "pt": "Toast of London",
    "by": "Mayumi Lohnes"
@@ -6501,7 +6484,7 @@
   "https://www.youtube.com/watch?v=PM3joQKKxvU",
   "Entertainment",
   "https://i.ytimg.com/vi/PM3joQKKxvU/hqdefault.jpg",
-  1798491163,
+  1798493629,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6513,16 +6496,16 @@
  ],
  [
   "Toast of London",
-  "Toast of London - Generation Game Brucey",
-  "Video 32 of 33 in Toast of London.",
-  "https://www.youtube.com/watch?v=xJK8FcHXILs",
+  "Ultimate Matt Berry Mash-Up! | Best of IT Crowd, Toast of London, Darkplace & Year of the Rabbit",
+  "Video 31 of 33 in Toast of London.",
+  "https://www.youtube.com/watch?v=RqqP0FEZLj8",
   "Entertainment",
-  "https://i.ytimg.com/vi/xJK8FcHXILs/hqdefault.jpg",
-  1798491163,
+  "https://i.ytimg.com/vi/RqqP0FEZLj8/hqdefault.jpg",
+  1798493629,
   [],
   {
    "series": "PLafeba0pVHyE",
-   "seq": 32,
+   "seq": 31,
    "of": 33,
    "pt": "Toast of London",
    "by": "Mayumi Lohnes"
@@ -6535,7 +6518,7 @@
   "https://www.youtube.com/watch?v=WisjwmQHPRQ",
   "Entertainment",
   "https://i.ytimg.com/vi/WisjwmQHPRQ/hqdefault.jpg",
-  1798491162,
+  1798493628,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6547,16 +6530,16 @@
  ],
  [
   "Toast of London",
-  "steven toast rescues a fox #mattberry #toastoflondon #comedy #funnyvideo #funny #clip #clips",
-  "Video 33 of 33 in Toast of London.",
-  "https://www.youtube.com/watch?v=GL1LA2RiZNE",
+  "Toast of London - Generation Game Brucey",
+  "Video 32 of 33 in Toast of London.",
+  "https://www.youtube.com/watch?v=xJK8FcHXILs",
   "Entertainment",
-  "https://i.ytimg.com/vi/GL1LA2RiZNE/hqdefault.jpg",
-  1798491162,
+  "https://i.ytimg.com/vi/xJK8FcHXILs/hqdefault.jpg",
+  1798493628,
   [],
   {
    "series": "PLafeba0pVHyE",
-   "seq": 33,
+   "seq": 32,
    "of": 33,
    "pt": "Toast of London",
    "by": "Mayumi Lohnes"
@@ -6569,7 +6552,7 @@
   "https://www.youtube.com/watch?v=XfOEPajh0do",
   "Entertainment",
   "https://i.ytimg.com/vi/XfOEPajh0do/hqdefault.jpg",
-  1798491161,
+  1798493627,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6580,13 +6563,30 @@
   }
  ],
  [
+  "Toast of London",
+  "steven toast rescues a fox #mattberry #toastoflondon #comedy #funnyvideo #funny #clip #clips",
+  "Video 33 of 33 in Toast of London.",
+  "https://www.youtube.com/watch?v=GL1LA2RiZNE",
+  "Entertainment",
+  "https://i.ytimg.com/vi/GL1LA2RiZNE/hqdefault.jpg",
+  1798493627,
+  [],
+  {
+   "series": "PLafeba0pVHyE",
+   "seq": 33,
+   "of": 33,
+   "pt": "Toast of London",
+   "by": "Mayumi Lohnes"
+  }
+ ],
+ [
   "Mei Time’s Japanese Travel Vlog",
   "Moss Forest & Waterfalls Near Osaka & Nara 🌿 Day Trip to Akame 48 Waterfalls, Mie",
   "Video 34 of 75 in Mei Time’s Japanese Travel Vlog.",
   "https://www.youtube.com/watch?v=3lHMtaawQaQ",
   "Entertainment",
   "https://i.ytimg.com/vi/3lHMtaawQaQ/hqdefault.jpg",
-  1798491160,
+  1798493626,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6603,7 +6603,7 @@
   "https://www.youtube.com/watch?v=RGqhSRTqsr8",
   "Entertainment",
   "https://i.ytimg.com/vi/RGqhSRTqsr8/hqdefault.jpg",
-  1798491159,
+  1798493625,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6620,7 +6620,7 @@
   "https://www.youtube.com/watch?v=s-z5x2aEOhk",
   "Entertainment",
   "https://i.ytimg.com/vi/s-z5x2aEOhk/hqdefault.jpg",
-  1798491158,
+  1798493624,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6637,7 +6637,7 @@
   "https://www.youtube.com/watch?v=xVVVQjaD-pg",
   "Entertainment",
   "https://i.ytimg.com/vi/xVVVQjaD-pg/hqdefault.jpg",
-  1798491157,
+  1798493623,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6654,7 +6654,7 @@
   "https://www.youtube.com/watch?v=50kEuC0Z4Ew",
   "Entertainment",
   "https://i.ytimg.com/vi/50kEuC0Z4Ew/hqdefault.jpg",
-  1798491156,
+  1798493622,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6671,7 +6671,7 @@
   "https://www.youtube.com/watch?v=wttTpvO69_o",
   "Entertainment",
   "https://i.ytimg.com/vi/wttTpvO69_o/hqdefault.jpg",
-  1798491155,
+  1798493621,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6688,7 +6688,7 @@
   "https://www.youtube.com/watch?v=xISu9LHKWoc",
   "Entertainment",
   "https://i.ytimg.com/vi/xISu9LHKWoc/hqdefault.jpg",
-  1798491154,
+  1798493620,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6705,7 +6705,7 @@
   "https://www.youtube.com/watch?v=B1AdQ_xsb_s",
   "Entertainment",
   "https://i.ytimg.com/vi/B1AdQ_xsb_s/hqdefault.jpg",
-  1798491153,
+  1798493619,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6722,7 +6722,7 @@
   "https://www.youtube.com/watch?v=-BqjW45mKKo",
   "Entertainment",
   "https://i.ytimg.com/vi/-BqjW45mKKo/hqdefault.jpg",
-  1798491152,
+  1798493618,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6739,7 +6739,7 @@
   "https://www.youtube.com/watch?v=K1BmX19R92w",
   "Entertainment",
   "https://i.ytimg.com/vi/K1BmX19R92w/hqdefault.jpg",
-  1798491151,
+  1798493617,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6756,7 +6756,7 @@
   "https://www.youtube.com/watch?v=0DzwXhkBmz8",
   "Entertainment",
   "https://i.ytimg.com/vi/0DzwXhkBmz8/hqdefault.jpg",
-  1798491150,
+  1798493616,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6773,7 +6773,7 @@
   "https://www.youtube.com/watch?v=AKg5aGAyysM",
   "Entertainment",
   "https://i.ytimg.com/vi/AKg5aGAyysM/hqdefault.jpg",
-  1798491149,
+  1798493615,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6790,7 +6790,7 @@
   "https://www.youtube.com/watch?v=Q-1ECtFffiY",
   "Entertainment",
   "https://i.ytimg.com/vi/Q-1ECtFffiY/hqdefault.jpg",
-  1798491148,
+  1798493614,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6807,7 +6807,7 @@
   "https://www.youtube.com/watch?v=O12DwVf556w",
   "Entertainment",
   "https://i.ytimg.com/vi/O12DwVf556w/hqdefault.jpg",
-  1798491147,
+  1798493613,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6824,7 +6824,7 @@
   "https://www.youtube.com/watch?v=QKLj6Ar4Gl4",
   "Entertainment",
   "https://i.ytimg.com/vi/QKLj6Ar4Gl4/hqdefault.jpg",
-  1798491146,
+  1798493612,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6841,7 +6841,7 @@
   "https://www.youtube.com/watch?v=8lV50bsFOos",
   "Entertainment",
   "https://i.ytimg.com/vi/8lV50bsFOos/hqdefault.jpg",
-  1798491145,
+  1798493611,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6858,7 +6858,7 @@
   "https://www.youtube.com/watch?v=OAuHBJ9o21w",
   "Entertainment",
   "https://i.ytimg.com/vi/OAuHBJ9o21w/hqdefault.jpg",
-  1798491144,
+  1798493610,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6875,7 +6875,7 @@
   "https://www.youtube.com/watch?v=bcko474BLTk",
   "Entertainment",
   "https://i.ytimg.com/vi/bcko474BLTk/hqdefault.jpg",
-  1798491143,
+  1798493609,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6892,7 +6892,7 @@
   "https://www.youtube.com/watch?v=MP7pMT6gUgA",
   "Entertainment",
   "https://i.ytimg.com/vi/MP7pMT6gUgA/hqdefault.jpg",
-  1798491142,
+  1798493608,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6909,7 +6909,7 @@
   "https://www.youtube.com/watch?v=qdes2934cKY",
   "Entertainment",
   "https://i.ytimg.com/vi/qdes2934cKY/hqdefault.jpg",
-  1798491141,
+  1798493607,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6926,7 +6926,7 @@
   "https://www.youtube.com/watch?v=m9uVpV8LK10",
   "Entertainment",
   "https://i.ytimg.com/vi/m9uVpV8LK10/hqdefault.jpg",
-  1798491140,
+  1798493606,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6943,7 +6943,7 @@
   "https://www.youtube.com/watch?v=RMkj6tD4wM8",
   "Entertainment",
   "https://i.ytimg.com/vi/RMkj6tD4wM8/hqdefault.jpg",
-  1798491139,
+  1798493605,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6960,7 +6960,7 @@
   "https://www.youtube.com/watch?v=gdXSqg_wORQ",
   "Entertainment",
   "https://i.ytimg.com/vi/gdXSqg_wORQ/hqdefault.jpg",
-  1798491138,
+  1798493604,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6977,7 +6977,7 @@
   "https://www.youtube.com/watch?v=ijkAF_UvhJA",
   "Entertainment",
   "https://i.ytimg.com/vi/ijkAF_UvhJA/hqdefault.jpg",
-  1798491137,
+  1798493603,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -6994,7 +6994,7 @@
   "https://www.youtube.com/watch?v=EPz7GHCPdV8",
   "Entertainment",
   "https://i.ytimg.com/vi/EPz7GHCPdV8/hqdefault.jpg",
-  1798491136,
+  1798493602,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -7011,7 +7011,7 @@
   "https://www.youtube.com/watch?v=a_akK7Nr9qY",
   "Entertainment",
   "https://i.ytimg.com/vi/a_akK7Nr9qY/hqdefault.jpg",
-  1798491135,
+  1798493601,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -7028,7 +7028,7 @@
   "https://www.youtube.com/watch?v=zB2LCAhkx0g",
   "Entertainment",
   "https://i.ytimg.com/vi/zB2LCAhkx0g/hqdefault.jpg",
-  1798491134,
+  1798493600,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -7045,7 +7045,7 @@
   "https://www.youtube.com/watch?v=KBbFNoyJA48",
   "Entertainment",
   "https://i.ytimg.com/vi/KBbFNoyJA48/hqdefault.jpg",
-  1798491133,
+  1798493599,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -7062,7 +7062,7 @@
   "https://www.youtube.com/watch?v=YKlNJGiCLNs",
   "Entertainment",
   "https://i.ytimg.com/vi/YKlNJGiCLNs/hqdefault.jpg",
-  1798491132,
+  1798493598,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -7079,7 +7079,7 @@
   "https://www.youtube.com/watch?v=Sf9ihvL0Usk",
   "Entertainment",
   "https://i.ytimg.com/vi/Sf9ihvL0Usk/hqdefault.jpg",
-  1798491131,
+  1798493597,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -7096,7 +7096,7 @@
   "https://www.youtube.com/watch?v=9ZgT207BGiU",
   "Entertainment",
   "https://i.ytimg.com/vi/9ZgT207BGiU/hqdefault.jpg",
-  1798491130,
+  1798493596,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -7113,7 +7113,7 @@
   "https://www.youtube.com/watch?v=GfeNCye40SY",
   "Entertainment",
   "https://i.ytimg.com/vi/GfeNCye40SY/hqdefault.jpg",
-  1798491129,
+  1798493595,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -7130,7 +7130,7 @@
   "https://www.youtube.com/watch?v=9MdE9ohPCig",
   "Entertainment",
   "https://i.ytimg.com/vi/9MdE9ohPCig/hqdefault.jpg",
-  1798491128,
+  1798493594,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -7147,7 +7147,7 @@
   "https://www.youtube.com/watch?v=8RYAGvs1Q-0",
   "Entertainment",
   "https://i.ytimg.com/vi/8RYAGvs1Q-0/hqdefault.jpg",
-  1798491127,
+  1798493593,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -7164,7 +7164,7 @@
   "https://www.youtube.com/watch?v=h0IzXeh0XjI",
   "Entertainment",
   "https://i.ytimg.com/vi/h0IzXeh0XjI/hqdefault.jpg",
-  1798491126,
+  1798493592,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -7181,7 +7181,7 @@
   "https://www.youtube.com/watch?v=LtVhEwZgvTc",
   "Entertainment",
   "https://i.ytimg.com/vi/LtVhEwZgvTc/hqdefault.jpg",
-  1798491125,
+  1798493591,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -7198,7 +7198,7 @@
   "https://www.youtube.com/watch?v=ZzkOw54_VrU",
   "Entertainment",
   "https://i.ytimg.com/vi/ZzkOw54_VrU/hqdefault.jpg",
-  1798491124,
+  1798493590,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -7215,7 +7215,7 @@
   "https://www.youtube.com/watch?v=-Dt-YuiSgfI",
   "Entertainment",
   "https://i.ytimg.com/vi/-Dt-YuiSgfI/hqdefault.jpg",
-  1798491123,
+  1798493589,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -7232,7 +7232,7 @@
   "https://www.youtube.com/watch?v=i4lJTtldg4I",
   "Entertainment",
   "https://i.ytimg.com/vi/i4lJTtldg4I/hqdefault.jpg",
-  1798491122,
+  1798493588,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -7249,7 +7249,7 @@
   "https://www.youtube.com/watch?v=wvA28uYwVIY",
   "Entertainment",
   "https://i.ytimg.com/vi/wvA28uYwVIY/hqdefault.jpg",
-  1798491121,
+  1798493587,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -7266,7 +7266,7 @@
   "https://www.youtube.com/watch?v=HNqW1q3gNRw",
   "Entertainment",
   "https://i.ytimg.com/vi/HNqW1q3gNRw/hqdefault.jpg",
-  1798491120,
+  1798493586,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -7283,7 +7283,7 @@
   "https://www.youtube.com/watch?v=6uKDf4Ygx9o",
   "Entertainment",
   "https://i.ytimg.com/vi/6uKDf4Ygx9o/hqdefault.jpg",
-  1798491119,
+  1798493585,
   [],
   {
    "series": "PLtS_VVY-nIJTfVJc-Q5Q0KGVEWtk1Ech4",
@@ -7292,6 +7292,15 @@
    "pt": "Travel Vlog",
    "by": "Mei Time"
   }
+ ],
+ [
+  "Indie Wire",
+  "AI-Generated ‘Demon Slayer’ Fan Film Pulled from X in Copyright Claim",
+  "Sony Music Entertainment Japan took down the fan-made film, which covered manga chapters set to be explored in upcoming theatrical films.",
+  "https://www.indiewire.com/news/general-news/ai-demon-slayer-fan-film-taken-down-sony-1235239726/",
+  "Entertainment",
+  "https://www.indiewire.com/wp-content/uploads/2025/06/Still-2-Copyright_-Koyoharu-Gotoge-_-SHUEISHA-Aniplex-ufotable.jpg?w=650",
+  1798491600
  ],
  [
   "Indie Wire",
@@ -7408,13 +7417,13 @@
   ]
  ],
  [
-  "DAZN",
-  "Kylian Mbappé wins big at the 2026 Globe Soccer Awards",
-  "Tap the button below for the full story.",
-  "https://www.dazn.com/en-US/news/soccer/2026-globe-soccer-awards-kylian-mbappe-full-list-of-winners/l8y52fddkqpb1n92cquj46evv",
+  "Gizmodo",
+  "Anthropic Removes a Module Accused of Being 'Spyware' From Claude Desktop",
+  "Anthropic Removes a Module Accused of Being 'Spyware' From Claude Desktop Gizmodo",
+  "https://gizmodo.com/anthropic-pulls-hidden-spyware-module-from-claude-desktop-after-backlash-2000857174",
   "Entertainment",
   "",
-  1798483502
+  1798483508
  ],
  [
   "Bloody Disgusting",
@@ -7667,6 +7676,15 @@
     "K5-98VHJSrc"
    ]
   ]
+ ],
+ [
+  "Gizmodo",
+  "Samsung Will Show the Fastest QD-OLED Monitor at CES 2027",
+  "Samsung Will Show the Fastest QD-OLED Monitor at CES 2027 Gizmodo",
+  "https://gizmodo.com/samsung-1100hz-qd-oled-gaming-monitor-2000857106",
+  "Entertainment",
+  "",
+  1798471845
  ],
  [
   "Bloody Disgusting",
@@ -8120,6 +8138,15 @@
   ]
  ],
  [
+  "Collider",
+  "Prime Video’s 8-Part WWII Miniseries Has No Bad Episodes",
+  "Prime Video’s 8-Part WWII Miniseries Has No Bad Episodes Collider",
+  "https://collider.com/prime-video-best-ww2-miniseries-a-small-light/",
+  "Entertainment",
+  "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/06/a-small-light.jpg?w=1200&h=675&fit=crop",
+  1798430100
+ ],
+ [
   "Gizmodo",
   "In U-Turn, Trump Says He Will Not Sign Chip Export Control Bill",
   "In U-Turn, Trump Says He Will Not Sign Chip Export Control Bill Gizmodo",
@@ -8172,33 +8199,6 @@
   "Entertainment",
   "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/harry-potter-hbo-series-john-lithgow-01.jpeg?w=1600&h=900&fit=crop",
   1798419600
- ],
- [
-  "Collider",
-  "HBO’s ‘Harry Potter’ Debuts to Very Magical Streaming Numbers",
-  "HBO’s ‘Harry Potter’ Debuts to Very Magical Streaming Numbers Collider",
-  "https://collider.com/hbo-harry-potter-streaming-success-december-2026/",
-  "Entertainment",
-  "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/03/harry-potter-dominic-mclaughlin-3-2.jpg?w=1600&h=900&fit=crop",
-  1798418700
- ],
- [
-  "Collider",
-  "'Dune' Meets 'Game of Thrones' in Apple TV's 4-Part Sci-Fi Series That Demands a Rewatch",
-  "'Dune' Meets 'Game of Thrones' in Apple TV's 4-Part Sci-Fi Series That Demands a Rewatch Collider",
-  "https://collider.com/foundation-apple-tv-sci-fi-rewatch-dune-meets-game-of-thrones/",
-  "Entertainment",
-  "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/03/foundation-season-3-cody-fern.jpg?w=1600&h=900&fit=crop",
-  1798417620
- ],
- [
-  "Collider",
-  "Apple TV’s Answer to ‘MobLand’ Officially Arrives This Week",
-  "Apple TV’s Answer to ‘MobLand’ Officially Arrives This Week Collider",
-  "https://collider.com/hugh-laurie-wanted-man-apple-tv-release-date/",
-  "Entertainment",
-  "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/10/hugh-laurie-the-wanted-man.jpg?w=1600&h=900&fit=crop",
-  1798416900
  ],
  [
   "Little White Lies",
@@ -8330,15 +8330,6 @@
   "Entertainment",
   "https://cdn1.faroutmagazine.co.uk/uploads/1/2024/09/The-Beatles-The-Beach-Boys-Split-Far-Out-Magazine.jpg",
   1798394400
- ],
- [
-  "Indie Wire",
-  "Box Office: ‘Werwulf’ Earns Impressive $20 Million Opening, Solidifying Robert Eggers as King of Christmas…",
-  "Focus Features opted to distribute the hard-R horror film over the holidays — the same strategy it used for 2024's \"Nosferatu.\"",
-  "https://www.indiewire.com/news/box-office/werwulf-box-office-werwulf-robert-eggers-earns-20-million-1235239486/",
-  "Entertainment",
-  "https://www.indiewire.com/wp-content/uploads/2026/12/MCDWERW_UC007.jpg?w=650",
-  1798393453
  ],
  [
   "Little White Lies",
@@ -9305,15 +9296,6 @@
   ]
  ],
  [
-  "JoBlo",
-  "Resident Evil director Zach Cregger says reboot is his “most violent” movie yet",
-  "Tap the button below for the full story.",
-  "https://www.joblo.com/resident-evil-violent/",
-  "Entertainment",
-  "",
-  1798130064
- ],
- [
   "Bloody Disgusting",
   "2026 Was the Year of Killer Animals in Horror Movies",
   "*Keep up with our ongoing end of the year coverage here* One of the many awesome things about the horror genre is that it consists of dozens of individual subgenres. There are horrors for…",
@@ -9833,6 +9815,15 @@
   1798043141
  ],
  [
+  "Search: Guillermo del Toro",
+  "Guillermo del Toro's 'The Boy in the Iron Box' Netflix Horror Eying Halloween 2027 Release as It Lands R…",
+  "Guillermo del Toro's 'The Boy in the Iron Box' Netflix Horror Eying Halloween 2027 Release as It Lands R Rating What's on Netflix",
+  "https://www.whats-on-netflix.com/news/the-boy-in-the-iron-box-netflix-release-date/",
+  "Entertainment",
+  "https://www.whats-on-netflix.com/wp-content/uploads/2026/12/the-boy-in-the-iron-box-netflix-rating-potential-release-date.jpg",
+  1798040742
+ ],
+ [
   "Talk House",
   "Best of 2026: Melissa Auf der Maur Talks Bad Waitress’s In the Hollow",
   "The Toronto band made legendary bassist’s maple leaf heart “SO PROUD” this year.",
@@ -9878,6 +9869,15 @@
     "(Photo Credit: left, Jessica Chappe)"
    ]
   ]
+ ],
+ [
+  "The…",
+  "Erling Haaland may be rested by Manchester City over Christmas period, says Enzo Maresca - The Athletic",
+  "Tap the button below for the full story.",
+  "https://www.nytimes.com/athletic/7885561/2026/12/23/erling-haaland-manchester-city-team-news/",
+  "Entertainment",
+  "",
+  1798027889
  ],
  [
   "Talk House",
@@ -10375,6 +10375,24 @@
   "Entertainment",
   "",
   1797864188
+ ],
+ [
+  "Yahoo Sports",
+  "Barcelona loanee Marc Casado trolls Kylian Mbappe during Real Madrid clash",
+  "Tempers flared at times.",
+  "https://sports.yahoo.com/soccer/articles/barcelona-loanee-marc-casado-trolls-081119941.html",
+  "Entertainment",
+  "https://s.yimg.com/lo/mysterio/api/2614c43d7c910f7eb4998f131e7b7f1b8f030d92478ea2cf955874a6b75d88dd/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F91bd993878f8e9da0aa130f4690ab224.jpg",
+  1797840679
+ ],
+ [
+  "JoBlo",
+  "Zach Cregger on Resident Evil test screenings: “They thought it was too funny”",
+  "Tap the button below for the full story.",
+  "https://www.joblo.com/resident-evil-test-screenings/",
+  "Entertainment",
+  "",
+  1797827240
  ],
  [
   "XKCD",
@@ -10937,7 +10955,25 @@
   "https://play.js13kgames.com/virtual-war/",
   "Oddities",
   "",
-  1798491225
+  1798493686
+ ],
+ [
+  "mentalfloss.com",
+  "Are You Smarter Than a 3rd Grader? These Trivia Questions (With Answers) Will Put That to the Test",
+  "Okay, you passed ‘Are You Smarter Than 5th Grader?’ but what about two grades down?",
+  "https://www.mentalfloss.com/random-facts/are-you-smarter-than-3rd-grader-trivia-questions?utm_source=RSS",
+  "Oddities",
+  "https://images2.minutemediacdn.com/image/upload/c_crop,w_1999,h_1124,x_0,y_0/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/voltaxMediaLibrary/mmsport/mentalfloss/01maf100g6acma41xvwk.png",
+  1798491600
+ ],
+ [
+  "Boing Boing",
+  "Managers mistrust workers who use AI",
+  "Research published in The Leadership Quarterly concludes that managers trust workers less when they use large language models in completing assignments . Supervisors were only OK with it…",
+  "https://boingboing.net/2026/12/28/managers-mistrust-workers-who-use-ai.html",
+  "Oddities",
+  "https://i0.wp.com/boingboing.net/wp-content/uploads/2026/12/shutterstock_2618059411-scaled.jpg?fit=2560%2C1855&quality=89&ssl=1",
+  1798491138
  ],
  [
   "Boing Boing",
@@ -10969,7 +11005,7 @@
  [
   "Reader's Digest",
   "Prices Are Expected to Rise in 2027—Here’s How Much They Could Go Up",
-  "Businesses across the country are planning to raise the cost of their goods and services in 2027. Here's what you need to know.",
+  "Consumers across the country should expect to pay more for goods and services in 2027. Here's what you need to know.",
   "https://www.rd.com/article/prices-expected-rise-2027/",
   "Oddities",
   "https://www.rd.com/wp-content/uploads/2026/12/GettyImages-139532988-3.jpg?fit=700,1024",
@@ -10977,7 +11013,7 @@
   [
    [
     "p",
-    "Americans could be in for another year of higher prices in 2027 , as businesses across the country anticipate raising the cost of their goods and services."
+    "Americans could be in for another year of higher prices in 2027 , as businesses across the country anticipate higher costs affecting what they charge for goods and services."
    ],
    [
     "p",
@@ -10989,11 +11025,7 @@
    ],
    [
     "p",
-    "That figure is up from an around 3.99% projected increase last year. It’s actually the biggest year-end projection since 2022, according to the report. The number suggests businesses are continuing to plan for higher prices amid inflation problems."
-   ],
-   [
-    "p",
-    "“CFOs responding to the latest CFO Survey said their top concerns are customer demand, inflation and interest rates,” the report stated."
+    "That figure is up from a roughly 3.99% projected increase last year. And it’s actually the biggest year-end projection since 2022, according to the report. The number suggests businesses are continuing to plan for higher prices amid inflation problems: “CFOs responding to the latest CFO Survey said their top concerns are customer demand, inflation and interest rates,” the report stated."
    ],
    [
     "h",
@@ -11005,19 +11037,19 @@
    ],
    [
     "p",
-    "So, what could that actually mean for everyday shoppers? Well, if businesses have higher expenses, they could push those costs onto consumers. That, of course, could mean higher prices for everything from groceries to household items to services. The good news is that how much prices go up depends on the company, industry and products involved, so it’s not like very purchase will instantly become more expensive."
+    "When businesses have higher expenses, they can push those costs onto consumers. That could mean higher prices for everything from groceries to household items to services. And that’s just what’s expected to happen: According to the National Association of Manufacturers (NAM), 81% of its members think they’ll raise prices within the next year."
    ],
    [
     "p",
-    "The National Association of Manufacturers’ fourth-quarter 2026 Manufacturers’ Outlook Survey also shows that businesses are dealing with cost pressures. Rising raw material costs were the top business challenge, cited by 76.5% of manufacturers. Rising health care costs followed at 69.5%. Those expenses can make it more difficult for companies to keep prices where they are, especially when operating costs continue to climb."
+    "The NAM’s fourth-quarter 2026 Manufacturers’ Outlook Survey shows that businesses are dealing with cost pressures. Rising raw material costs were the top business challenge, cited by 76.5% of manufacturers. The cost of health care followed at 69.5%. Those expenses can make it more difficult for companies to keep prices where they are, especially when other operating costs continue to climb."
    ],
    [
     "p",
-    "National Association of Manufacturers also reported that 81% of its members think they’ll raise prices within the next year."
+    "The good news is that how much prices go up depends on the company, industry and products involved, so it’s not like very purchase will instantly become more expensive ."
    ],
    [
     "p",
-    "Of course, these surveys don’t mean prices are guaranteed to rise. They’re projections from business leaders, not a guarantee of what will happen. But it’s a good and usually fairly accurate indicator of what’s ahead, and that means you can start to budget for these changes now, before it’s too late."
+    "And these surveys don’t mean prices are guaranteed to rise. They’re projections from business leaders, not a guarantee of what will happen. But it’s a good and usually fairly accurate indicator of what’s ahead, and that means you can start to budget for these changes now, before it’s too late."
    ],
    [
     "p",
@@ -11914,6 +11946,15 @@
   1798322400
  ],
  [
+  "Boing Boing",
+  "Horror classics among works entering public domain in U.S. in January",
+  "On Friday it's January 1, 2027, and a whole lot of stuff enters the public domain in the United States. Films including Fritz Lang's M , Charlie Chaplain's City Lights , Tod Browning's…",
+  "https://boingboing.net/2026/12/26/horror-classics-among-works-entering-public-domain-in-u-s-in-january.html",
+  "Oddities",
+  "https://i0.wp.com/boingboing.net/wp-content/uploads/2026/12/The-1931-motion-picture-enters-the-public-domain.jpg?fit=1280%2C995&quality=89&ssl=1",
+  1798318659
+ ],
+ [
   "Good News Network",
   "Wisconsin Families Earning $100k or Less Can Send Students to University in Madison Tuition-Free",
   "The University of Wisconsin announced an expansion of its financial aid program to serve any students whose families earn $100,000 or less per year.",
@@ -12137,24 +12178,6 @@
   "Oddities",
   "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Paul-McCarthy-courtesy-of-Samuel-Weidenhofer-Nathan-Stafford-GoFundMe.webp",
   1798203643
- ],
- [
-  "Good News Network",
-  "Good News in History, December 25",
-  "This daily column at GNN.org features all the good news, anniversaries and notable birthdays from this day in history—December 25.",
-  "https://www.goodnewsnetwork.org/events061225/",
-  "Oddities",
-  "https://www.goodnewsnetwork.org/wp-content/uploads/2021/02/Washington_Crossing_the_Delaware_by_Emanuel_Leutze_MMA-NYC_1851-Copy.jpg",
-  1798185600
- ],
- [
-  "Boing Boing",
-  "Voyager 1, a light day from Earth, begins sending science data again",
-  "The 49-year-old Voyager 1 probe, having left the solar system on a journey to nowhere, is often read its last rites. After more than a month of silence, though, it began sending data back…",
-  "https://boingboing.net/2026/12/24/voyager-1-a-light-day-from-earth-begins-sending-science-data-again.html",
-  "Oddities",
-  "https://i0.wp.com/boingboing.net/wp-content/uploads/2026/12/1_Voyager_artist_concept.jpg?fit=2000%2C1125&quality=89&ssl=1",
-  1798164114
  ],
  [
   "Atlas Obscura",
@@ -14239,29 +14262,6 @@
   ]
  ],
  [
-  "Long Reads",
-  "Inside 5 Hertford Street, Where the Right Goes to Plot",
-  "\"The Mayfair club where political power-brokers enjoy complete discretion to negotiate and party into the night.\"",
-  "https://longreads.com/2026/12/21/members-only-london-club/",
-  "Oddities",
-  "",
-  1797857035,
-  [
-   [
-    "p",
-    "Beautifully described, Charlie Baker draws you into the world of 5 Hertford Street, “the most glamorous, secretive and powerful address in all of London,” with its “fizzy, sybaritic energy—endless, luxurious rooms off snaking corridors.” But as we get a sense of this heart of London luxury, Baker introduces another dimension: its role as a discreet meeting place for right-wing politicians, with so many Reform UK members that “the club could almost act as the party’s unofficial headquarters.” We also learn the fascinating history of Robin Birley, the club’s owner, and how his own right-wing political connections have helped shape 5 Hertford Street into the influential hub it is today."
-   ],
-   [
-    "p",
-    "Aspinall not only oversaw the games but also provided the wine, and borrowed pictures by Canaletto and Panini from the Leger Gallery in Bond Street to create a suitably raffish air. Lady Osborne – known in society as “Al Capone with a handbag” – would lay on her famous game pies as the parties went on late into the night. On 19 December 1957, a policeman saw the green baize-covered table decked with cards and the wooden scoop of the croupier, and at around 3am raided the residence, declaring that he believed it to be “a house of common gambling”. Lady Osborne retorted: “Young man, there was nothing common about this house until you entered it.”"
-   ],
-   [
-    "m",
-    "preview"
-   ]
-  ]
- ],
- [
   "messynessychic.com",
   "13 Things I Found on the Internet Today (Vol. 785)",
   "1. What you would have found in Victorian Christmas crackers Victorian Czech glass cracker charms are small, press-molded Bohemian glass trinkets—typically dating from around 1890 into the…",
@@ -15465,6 +15465,15 @@
  ],
  [
   "Reuters",
+  "Japan plans $2.3 billion rare earth push at remote Pacific island",
+  "Tap the button below for the full story.",
+  "https://www.reuters.com/markets/commodities/japan-plans-23-billion-rare-earth-push-remote-pacific-island-2026-12-25/",
+  "History",
+  "",
+  1798158600
+ ],
+ [
+  "Reuters",
   "Japan's record budget rides tax windfall, but long-term fiscal risks loom",
   "Tap the button below for the full story.",
   "https://www.reuters.com/world/japans-cabinet-approves-record-budget-raising-sustainability-questions-2026-12-25/",
@@ -15909,15 +15918,6 @@
   "History",
   "https://assets.cfr.org/images/t_og_image_landscape/v1797970062/2026-12-18T023219Z_559481662_RC2PANAZBOYW_RTRMADP_3_JAPAN-TAX/2026-12-18T023219Z_559481662_RC2PANAZBOYW_RTRMADP_3_JAPAN-TAX.jpg",
   1798042812
- ],
- [
-  "Military Times",
-  "Japan to fortify Iwo Jima with new military base",
-  "Fighter jets and surveillance drones will soon stand alert in the shadow of Mount Suribachi.",
-  "https://www.militarytimes.com/news/your-military/2026/12/23/japan-to-fortify-iwo-jima-with-new-military-base/",
-  "History",
-  "https://one.sightlinemg.com/wp-content/uploads/2026/12/7255385.jpg?w=2048",
-  1798040614
  ],
  [
   "daily.jstor.org",
@@ -20390,6 +20390,15 @@
   ]
  ],
  [
+  "PressTV",
+  "Abu Rayhan al-Biruni: The Persian scientist who measured Earth’s circumference a thousand years ago",
+  "Tap the button below for the full story.",
+  "https://www.presstv.co.uk/Detail/2026/12/13/783034/abu-rayhan-al-biruni-the-persian-scientist-who-measured-earths-circumference-a-thousand-years-ago",
+  "History",
+  "",
+  1797142985
+ ],
+ [
   "The Public Domain Review",
   "“Can You Feel the Angel?”: Rilke in Spain and the Spirit World",
   "In 1912, Rainer Maria Rilke travelled to Spain after an Unknown Woman materialised during a Duino Castle séance, promising to meet him in Toledo, on a bridge flanked by towers. To mark the…",
@@ -20524,6 +20533,103 @@
  ],
  [
   "Phys.org",
+  "Blending storm motion and deep learning to improve short-term rain forecasts for flood-prone basins",
+  "When intense rain falls on steep mountain terrain, the water reaches the river fast, and a rain forecast that misplaces or mistimes a storm can soon become a wrong flood forecast. South…",
+  "https://phys.org/news/2026-12-blending-storm-motion-deep-short.html",
+  "Science",
+  "https://scx1.b-cdn.net/csz/news/tmb/2026/blending-storm-motion.jpg",
+  1798492801
+ ],
+ [
+  "PsyPost",
+  "Narcissism predicts scorekeeping most strongly in our closest relationships, new psychology research finds",
+  "A pair of studies finds that unconditional care depends mostly on how close a bond feels, whereas keeping score in close relationships tracks consistently with both grandiose and vulnerable…",
+  "https://www.psypost.org/why-some-people-keep-score-even-in-their-closest-relationships/",
+  "Science",
+  "https://www.psypost.org/wp-content/uploads/2026/08/couple-talking.jpg",
+  1798491615,
+  [
+   [
+    "p",
+    "People tend to treat loved ones with unconditional care while expecting fair swaps from acquaintances, yet some individuals keep a strict mental tally even with their closest partners. New research published in Personality and Individual Differences suggests that these two approaches to relationships rest on very different psychological foundations."
+   ],
+   [
+    "p",
+    "While unconditional responsiveness is closely tied to how intimate a bond feels, a scorekeeping mindset is consistently linked to narcissism, particularly inside close relationships."
+   ],
+   [
+    "p",
+    "Psychologists generally divide social expectations into two broad patterns, known as communal and exchange orientations. People acting from a communal orientation focus on another person’s well-being and respond to their needs without tracking who owes whom."
+   ],
+   [
+    "p",
+    "By contrast, an exchange orientation operates more like a “tit for tat” agreement, where people monitor what they give and receive and expect benefits to be repaid in rough proportion."
+   ],
+   [
+    "p",
+    "Earlier work has documented many outcomes tied to these mindsets, showing that stronger communal tendencies accompany greater willingness to help, emotional openness, and civic engagement, while lower levels relate to burnout among caregivers. Exchange-oriented individuals, on the other hand, tend to be less willing to seek or offer help and less attuned to others’ emotional states."
+   ],
+   [
+    "p",
+    "Far less attention has been paid to what draws people to one approach over the other, or why some adults persist in keeping score with romantic partners even though intimate bonds normally call for mutual care."
+   ],
+   [
+    "p",
+    "To examine those psychological roots, Agata Gasiorowska of SWPS University in Wroclaw, Poland, and her colleagues focused on how people evaluate themselves. The researchers treated self-esteem as a broadly adaptive form of self-regard and narcissism as a more defensive, maladaptive pattern marked by entitlement, status concerns, and sensitivity to unfairness."
+   ],
+   [
+    "p",
+    "They proposed that both relational styles might function as self-regulatory strategies, meaning ways people manage emotional risk, dependence, and vulnerability around others."
+   ],
+   [
+    "p",
+    "In their first study, the team surveyed 452 adults in the United States who had current or past experience in romantic relationships. They removed 47 of the 499 initial recruits who failed attention checks, which are questions designed to catch careless responding."
+   ],
+   [
+    "p",
+    "Participants rated their communal and exchange tendencies toward a current or former romantic partner using statements such as “I would help this person, even if it was costly to me” and “When starting a joint activity with this person, I would like to know how I would benefit.”"
+   ],
+   [
+    "p",
+    "They also completed a short measure of narcissism (including “I tend to want others to admire me”), a single-item measure of global self-esteem, and a questionnaire assessing socially desirable responding, which gauges how much people slant answers to look good or protect their self-image."
+   ],
+   [
+    "p",
+    "Statistical analyses showed that narcissism and self-esteem together explained roughly 4 percent of the variation in communal orientation and nearly 12 percent of the variation in exchange orientation."
+   ],
+   [
+    "p",
+    "Higher self-esteem was linked to stronger communal tendencies toward a romantic partner, while narcissism showed a smaller negative association with communal care. For exchange orientation, narcissism showed a robust positive link, whereas the association with global self-esteem was not statistically significant at first."
+   ],
+   [
+    "p",
+    "The researchers then accounted for two forms of socially desirable responding: impression management, which reflects deliberate efforts to look good to others, and self-deception, which reflects honestly held but overly positive self-views. The overall pattern held."
+   ],
+   [
+    "p",
+    "Narcissism remained the strongest correlate of scorekeeping, and self-esteem remained the strongest correlate of communal care. Higher self-deception was positively related to keeping score, and global self-esteem now showed a weak negative link to exchange orientation."
+   ],
+   [
+    "p",
+    "Because this initial survey only covered romantic partners, it could not determine whether those patterns applied broadly across social life or only within intimate bonds."
+   ],
+   [
+    "m",
+    ""
+   ]
+  ]
+ ],
+ [
+  "Phys.org",
+  "Microscope tip focuses infrared light to excite carbon monoxide one vibrational step at a time",
+  "Selective excitation of molecular vibrations offers a promising route toward controlling chemical reactions. The vibrational energy of a molecule is quantized, forming a ladder of discrete…",
+  "https://phys.org/news/2026-12-microscope-focuses-infrared-carbon-monoxide.html",
+  "Science",
+  "https://scx1.b-cdn.net/csz/news/tmb/2026/driving-surface-molecu-1.jpg",
+  1798491601
+ ],
+ [
+  "Phys.org",
   "The moon and sun team up for another banner year of space spectaculars in 2027",
   "The moon and sun team up in 2027 for another banner year of space spectaculars.",
   "https://phys.org/news/2026-12-moon-sun-team-banner-year.html",
@@ -20539,24 +20645,6 @@
   "Science",
   "https://scx1.b-cdn.net/csz/news/tmb/2022/surveillance-camera.jpg",
   1798489723
- ],
- [
-  "Phys.org",
-  "New framework guides responsible use of generative AI in online higher education",
-  "Scholars from University of Phoenix have published a peer-reviewed study examining how higher education institutions can responsibly integrate generative artificial intelligence (AI) into…",
-  "https://phys.org/news/2026-12-framework-responsible-generative-ai-online.html",
-  "Science",
-  "https://scx1.b-cdn.net/csz/news/tmb/2026/online-higher-educatio.jpg",
-  1798489201
- ],
- [
-  "Phys.org",
-  "Survey results offer paths to overcoming resistance to edible insects as a sustainable food alternative",
-  "A study by the University of Granada (UGR), published in the journal International Journal of Gastronomy and Food Science, examines how to encourage the acceptance of edible insects as a…",
-  "https://phys.org/news/2026-12-survey-results-paths-resistance-edible.html",
-  "Science",
-  "https://scx1.b-cdn.net/csz/news/tmb/2026/survey-results-offer-p.jpg",
-  1798488004
  ],
  [
   "Pop Sci",
@@ -20704,6 +20792,15 @@
     ""
    ]
   ]
+ ],
+ [
+  "Yahoo Tech",
+  "GTA 6’s Vice City Call Center Hides a Wildly Realistic Detail",
+  "GTA 6’s Vice City Call Center Hides a Wildly Realistic Detail Yahoo Tech",
+  "https://tech.yahoo.com/gaming/articles/gta-6-vice-city-call-185703362.html",
+  "Science",
+  "https://s.yimg.com/lo/mysterio/api/a6453b83b168bcf354b9ec0b07126f1cd984b3fe5370ae0c51f6504bd39765df/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fplaystation_lifestyle_666%2Faaa920dbcb4c50447c02256be652c87e.jpg",
+  1798484223
  ],
  [
   "Tech Spot",
@@ -22466,15 +22563,6 @@
   ]
  ],
  [
-  "Yahoo Tech",
-  "GTA 6 Story DLC Rumors: Five New Chapters In Early 2027",
-  "GTA 6 Story DLC Rumors: Five New Chapters In Early 2027 Yahoo Tech",
-  "https://tech.yahoo.com/gaming/articles/gta-6-story-dlc-rumors-191000217.html",
-  "Science",
-  "https://s.yimg.com/lo/mysterio/api/47953fef8d08377a66bf27d9aa900fcc72fd97d9201b9dc0819cd5d8bdeba94f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcomplex_131%2F260f1e1d913ae727c8533c867017cb45.jpg",
-  1798398600
- ],
- [
   "PsyPost",
   "Higher IQ may help shield teens in poverty from behavior problems, twin study suggests",
   "In a large twin study in Lagos State, Nigeria, teenagers with stronger nonverbal reasoning appeared less shaped by harsh family and community environments when it came to disruptive…",
@@ -22747,77 +22835,6 @@
    [
     "p",
     "For about a month, a woman experienced a wide range of symptoms, including dramatically reduced appetite, a burning pain in the upper right side of her abdomen and torso, nausea and vomiting. About a year earlier, she had started taking semaglutide, a GLP-1 medication, to treat obesity and diabetes. She went to an emergency room, where doctors conducted an MRI and discovered that the woman's stomach contained a bezoar — a mass of undigested food — likely as a result of the GLP-1, which slows food's exit from the stomach. The doctors then dissolved the mass with diet cola , a typical solution for bezoars. It is unclear exactly how the soda breaks down bezoars, but…"
-   ],
-   [
-    "m",
-    ""
-   ]
-  ]
- ],
- [
-  "PsyPost",
-  "Lower inflammation lingered for a month after psilocybin therapy in people with Parkinson’s, new study finds",
-  "In a small study of people with Parkinson's disease and mood problems, a combined measure of inflammation was lower after two doses of psilocybin, and it stayed lower a month after the…",
-  "https://www.psypost.org/lower-inflammation-lingered-for-a-month-after-psilocybin-therapy-in-people-with-parkinsons-new-study-finds/",
-  "Science",
-  "https://www.psypost.org/wp-content/uploads/2024/07/psilocybin-mushrooms.jpg",
-  1798390805,
-  [
-   [
-    "p",
-    "A small study of middle-aged and older people with Parkinson’s disease and mood dysfunction found that an index of inflammation throughout the body was lower after psilocybin therapy. Participants received a 10-mg dose of psilocybin followed by a 25-mg dose about two weeks later. The research letter was published in JAMA Psychiatry ."
-   ],
-   [
-    "p",
-    "Parkinson’s disease is a progressive neurological disorder best known for causing tremors, muscle stiffness, and difficulties with movement. Many people with this condition also experience depression and other mood disturbances. In recent years, scientists have become increasingly interested in the potential of psychedelic substances to alleviate some of these symptoms."
-   ],
-   [
-    "p",
-    "One such substance is psilocybin, a naturally occurring psychedelic compound found in certain species of mushrooms that produces its effects primarily by acting on serotonin receptors in the brain."
-   ],
-   [
-    "p",
-    "In an earlier pilot trial involving the same participants as the current study, psilocybin therapy was associated with improvements in both depression and motor functioning in people with Parkinson’s disease."
-   ],
-   [
-    "p",
-    "One possible explanation for these benefits involves inflammation and mitochondria, the structures within cells that produce most of the energy cells need to function. Elevated inflammation and disturbances in mitochondrial functioning are common in Parkinson’s disease and are thought to contribute to both its motor and psychological symptoms."
-   ],
-   [
-    "p",
-    "Laboratory studies suggest that psychedelics can reduce inflammation and mitochondrial stress, but research in humans has produced mixed results. To the researchers’ knowledge, no previous study had examined these effects in people with Parkinson’s disease or measured mitochondrial markers in humans after psychedelic use."
-   ],
-   [
-    "p",
-    "Co-first authors Ellen R. Bradley and Parker Kelley and their colleagues examined whether psilocybin administration was associated with changes in blood markers of inflammation and mitochondrial stress in people with Parkinson’s disease and mood dysfunction. Mitochondrial stress refers to a state in which mitochondria are strained or damaged in ways that can impair their functioning."
-   ],
-   [
-    "p",
-    "The original trial included 12 participants between 40 and 75 years of age with mild-to-moderate Parkinson’s disease and mood dysfunction. People were excluded if they had cognitive impairment, psychotic symptoms with loss of insight, serious heart problems, or an inability to maintain a stable outpatient treatment regimen."
-   ],
-   [
-    "p",
-    "They were also excluded if they were taking medications other than levodopa to manage their motor symptoms. None of the participants had used psychedelics in the past year."
-   ],
-   [
-    "p",
-    "Participants received two doses of synthetic psilocybin by mouth: a 10-mg dose followed by a 25-mg dose about two weeks later. Everyone in the trial received psilocybin, and participants knew they were receiving it."
-   ],
-   [
-    "p",
-    "The researchers collected blood samples from 9 of the participants at four time points: at the start of the study, one day after each psilocybin dose, and 30 days after the second dose. They then measured markers of inflammation and mitochondrial stress in these samples."
-   ],
-   [
-    "p",
-    "The main outcome was an inflammatory index, a combined score based on five markers of inflammation, including interleukin-6, interleukin-8, and C-reactive protein. The researchers also measured interleukin-10, which has anti-inflammatory effects, and two proteins released in response to mitochondrial stress: growth differentiation factor 15 and fibroblast growth factor 21."
-   ],
-   [
-    "p",
-    "Compared to the start of the study, the inflammatory index was lower at all later time points, including 30 days after the second dose. These differences were moderate in size."
-   ],
-   [
-    "p",
-    "Looking at individual markers, interleukin-6, interleukin-8, and C-reactive protein were lower one day after the first dose, but did not differ significantly from the start of the study at the later time points. Levels of interleukin-10 were higher one day after the first dose, consistent with reduced inflammation, but not at later time points."
    ],
    [
     "m",
@@ -24321,7 +24338,7 @@
   "Celebrate the life of Tyler William Beebe (1989-2026) from Corunna, MI. Read their obituary, share memories, and express condolences.",
   "https://www.echovita.com/us/obituaries/mi/corunna/tyler-beebe-22414640",
   "Science",
-  "https://www.echovita.com/obituaries/meta-img/tyler-beebe.jpg?o=90p--ZSVN0HY3rdEnaNWxM_QR9bTDV697VFnetVhl7M&v=20261122",
+  "https://www.echovita.com/obituaries/meta-img/tyler-beebe.jpg?o=eSIuWM09E-Fe6qcLhm2FnezqgGvM-iOfp5nN0PGztx8&v=20261122",
   1797640815
  ],
  [
@@ -25549,22 +25566,22 @@
   ]
  ],
  [
-  "Airmail",
-  "Airmail",
-  "Fly three vintage aircraft on six mail routes, from the Emerald Coast to the polar ice. Play with a keyboard, touchscreen, or gamepad.",
-  "https://airmail-1928.stripedwasp128.chatgpt.site/",
+  "Bhangra Cat",
+  "Bhangra Cat",
+  "Play six musical cats, make a beat and send it to a friend.",
+  "https://musicalcat.com",
   "Games",
-  "https://airmail-1928.stripedwasp128.chatgpt.site/airmail.jpg",
-  1798491203
+  "https://musicalcat.com/cards/musicalcat.jpg",
+  1798493665
  ],
  [
-  "Boulder Blitz",
-  "Boulder Blitz",
-  "Roll downhill, smash obstacles, rack up combos and unlock boulder skins across nine courses. Play Boulder Blitz: Rolling Rampage in your browser.",
-  "https://boulderblitz.netlify.app/?level=1",
+  "Snowball Crush",
+  "Snowball Crush",
+  "A Gift for you!",
+  "https://rnpgv784r4-alt.github.io/snow-rush/",
   "Games",
-  "https://boulderblitz.netlify.app/art/og-image.jpg",
-  1798491203
+  "https://rnpgv784r4-alt.github.io/snow-rush/assets/christmas-share.jpg",
+  1798493665
  ],
  [
   "Vigil",
@@ -25573,25 +25590,25 @@
   "https://vigil-game.netlify.app/",
   "Games",
   "",
-  1798491202
+  1798493664
  ],
  [
-  "Off Road Earth",
-  "Off Road Earth",
-  "Play Off Road Earth, a free open-world off-road game in your browser. Explore real terrain with customizable 4x4 trucks, mountain bikes, time trials, and multiplayer.",
-  "https://offroadearth.com/",
+  "Airmail",
+  "Airmail",
+  "Fly three vintage aircraft on six mail routes, from the Emerald Coast to the polar ice. Play with a keyboard, touchscreen, or gamepad.",
+  "https://airmail-1928.stripedwasp128.chatgpt.site/",
   "Games",
-  "https://offroadearth.com/meta/og.png",
-  1798491196
+  "https://airmail-1928.stripedwasp128.chatgpt.site/airmail.jpg",
+  1798493664
  ],
  [
-  "Track Racer",
-  "Track Racer",
-  "No download, no sign-up: race toy cars on hand-built block maps against the clock and your own ghost, drift and earn medals. Play free in your browser.",
-  "https://trackracer.io/",
+  "Boulder Blitz",
+  "Boulder Blitz",
+  "Roll downhill, smash obstacles, rack up combos and unlock boulder skins across nine courses. Play Boulder Blitz: Rolling Rampage in your browser.",
+  "https://boulderblitz.netlify.app/?level=1",
   "Games",
-  "https://trackracer.io/assets/brand/og-card.jpg",
-  1798491196
+  "https://boulderblitz.netlify.app/art/og-image.jpg",
+  1798493664
  ],
  [
   "Krillion",
@@ -25600,7 +25617,25 @@
   "https://krillion.io/",
   "Games",
   "https://krillion.io/og.png",
-  1798491196
+  1798493662
+ ],
+ [
+  "Off Road Earth",
+  "Off Road Earth",
+  "Play Off Road Earth, a free open-world off-road game in your browser. Explore real terrain with customizable 4x4 trucks, mountain bikes, time trials, and multiplayer.",
+  "https://offroadearth.com/",
+  "Games",
+  "https://offroadearth.com/meta/og.png",
+  1798493661
+ ],
+ [
+  "Track Racer",
+  "Track Racer",
+  "No download, no sign-up: race toy cars on hand-built block maps against the clock and your own ghost, drift and earn medals. Play free in your browser.",
+  "https://trackracer.io/",
+  "Games",
+  "https://trackracer.io/assets/brand/og-card.jpg",
+  1798493661
  ],
  [
   "Tiny Skies",
@@ -25609,7 +25644,7 @@
   "https://tinyskies.vercel.app/",
   "Games",
   "https://tinyskies.vercel.app/social-card.png?v=2",
-  1798491195
+  1798493660
  ],
  [
   "Slow Roads",
@@ -25618,7 +25653,7 @@
   "https://slowroads.io/",
   "Games",
   "https://slowroads.io/meta-winter-01.jpg",
-  1798491195
+  1798493660
  ],
  [
   "Terrain Rider",
@@ -25627,79 +25662,7 @@
   "https://terrainrider.com/",
   "Games",
   "https://terrainrider.com/products/terrain-rider/meta/og.png",
-  1798491195
- ],
- [
-  "Forest",
-  "Forest",
-  "Interactive demo of Three.js Grassworks: realistic, wind-swept WebGPU grass for Three.js. Explore an abandoned house in a forest in first person.",
-  "https://grassworks.techredux.co/forest-demo",
-  "Games",
-  "https://grassworks.techredux.co/forest-demo/og-image.jpg",
-  1798491191
- ],
- [
-  "Roadster Thrust",
-  "Roadster Thrust",
-  "Tap the button below for the full story.",
-  "https://bkhan23544.github.io/roadster-thrust-lab/",
-  "Games",
-  "",
-  1798491191
- ],
- [
-  "Daily Trivia",
-  "Daily Trivia",
-  "Ten questions, one chance per day. Geography, science, pop culture, history and more. Build your daily streak, or play a themed pack: movies and TV, video games or music.",
-  "https://www.bored.com/arcade/daily-trivia/",
-  "Games",
-  "https://www.bored.com/arcade/daily-trivia/thumbnail.webp",
-  1798491191
- ],
- [
-  "History",
-  "History",
-  "A daily puzzle game where you sort historical events into chronological order. How well do you know hisorty?",
-  "https://hisorty.app/",
-  "Games",
-  "https://hisorty.app/og.jpg",
-  1798491191
- ],
- [
-  "Word Search Rush",
-  "Word Search Rush",
-  "Play Word Search Rush, a free daily word search: three new grids every day, the same for everyone. Find all 18 hidden words fast to score more. One try a day.",
-  "https://gamefinity.io/game/word-search-rush",
-  "Games",
-  "https://cdn.gamefinity.org/word-search-rush/media/048a9a2b7805629f/og.jpg",
-  1798491191
- ],
- [
-  "Elastic Man",
-  "Elastic Man",
-  "just random stuff - play - Elastic Man",
-  "https://www.adultswim.com/etcetera/elastic-man",
-  "Games",
-  "https://i.cdn.turner.com/adultswim/big/img/2019/05/08/adult-swim.jpg",
-  1798491190
- ],
- [
-  "Nuke Simulation",
-  "Nuke Simulation",
-  "Free educational nuke simulator in 3D. Search any city, set yield and burst height, then explore blast radius, thermal effects, fallout, and estimated casualties.",
-  "https://nukesimulation.com/",
-  "Games",
-  "https://nukesimulation.com/og-image.jpg",
-  1798491190
- ],
- [
-  "Glider",
-  "Glider",
-  "Play Glider, a free 3D paper airplane game. Explore endless biomes in Free Roam, fly through rings and unlock gliders. Play on mobile or desktop.",
-  "https://glider.game/",
-  "Games",
-  "https://glider.game/social/glider-free-flight-v2.png",
-  1798491190
+  1798493660
  ],
  [
   "Quick Draw",
@@ -25708,34 +25671,52 @@
   "https://quickdraw.withgoogle.com/",
   "Games",
   "https://quickdraw.withgoogle.com/static/shareimg.png",
-  1798491190
+  1798493657
  ],
  [
-  "Stack Slice",
-  "Stack Slice",
-  "Drop sliding blocks to build the tallest tower you can. Overhang gets sliced off and the next block shrinks. Nail the centre for a perfect and chain a combo.",
-  "https://www.bored.com/arcade/stack-slice/",
+  "Forest",
+  "Forest",
+  "Interactive demo of Three.js Grassworks: realistic, wind-swept WebGPU grass for Three.js. Explore an abandoned house in a forest in first person.",
+  "https://grassworks.techredux.co/forest-demo",
   "Games",
-  "https://www.bored.com/arcade/stack-slice/thumbnail.webp?v=2",
-  1798491189
+  "https://grassworks.techredux.co/forest-demo/og-image.jpg",
+  1798493657
  ],
  [
-  "Penga",
-  "Penga",
-  "How many penguins can you save from the royal tyrant?",
-  "https://vole.wtf/penga/",
+  "Roadster Thrust",
+  "Roadster Thrust",
+  "Tap the button below for the full story.",
+  "https://bkhan23544.github.io/roadster-thrust-lab/",
   "Games",
-  "https://vole.wtf/penga/social.jpg?v=2",
-  1798491189
+  "",
+  1798493657
  ],
  [
-  "One Stroke",
-  "One Stroke",
-  "Draw one line and drop the marble into the cup. A free daily physics puzzle: ten new sheets every day, three lines each, and a fixed amount of ink per sheet.",
-  "https://gamefinity.io/game/one-stroke",
+  "Daily Trivia",
+  "Daily Trivia",
+  "Ten questions, one chance per day. Geography, science, pop culture, history and more. Build your daily streak, or play a themed pack: movies and TV, video games or music.",
+  "https://www.bored.com/arcade/daily-trivia/",
   "Games",
-  "https://cdn.gamefinity.org/one-stroke/media/d9855361c3193e16/og.jpg",
-  1798491189
+  "https://www.bored.com/arcade/daily-trivia/thumbnail.webp",
+  1798493657
+ ],
+ [
+  "History",
+  "History",
+  "A daily puzzle game where you sort historical events into chronological order. How well do you know hisorty?",
+  "https://hisorty.app/",
+  "Games",
+  "https://hisorty.app/og.jpg",
+  1798493657
+ ],
+ [
+  "Word Search Rush",
+  "Word Search Rush",
+  "Play Word Search Rush, a free daily word search: three new grids every day, the same for everyone. Find all 18 hidden words fast to score more. One try a day.",
+  "https://gamefinity.io/game/word-search-rush",
+  "Games",
+  "https://cdn.gamefinity.org/word-search-rush/media/048a9a2b7805629f/og.jpg",
+  1798493657
  ],
  [
   "Rage Pit",
@@ -25744,7 +25725,7 @@
   "https://ragepitgame.com/",
   "Games",
   "https://ragepitgame.com/opengraph-image?ba2d18bcf540821c",
-  1798491189
+  1798493656
  ],
  [
   "Firewood Chop",
@@ -25753,25 +25734,61 @@
   "https://screen.toys/firewood/",
   "Games",
   "",
-  1798491189
+  1798493656
  ],
  [
-  "Pour Point",
-  "Pour Point",
-  "Hold to pour, let go to stop, and make the surface settle right on the line. Ten pours a day from a glass of water to a swimming pool, scored out of 1,000.",
-  "https://www.bored.com/arcade/pour-point/",
+  "Elastic Man",
+  "Elastic Man",
+  "just random stuff - play - Elastic Man",
+  "https://www.adultswim.com/etcetera/elastic-man",
   "Games",
-  "https://www.bored.com/arcade/pour-point/thumbnail.webp",
-  1798491188
+  "https://i.cdn.turner.com/adultswim/big/img/2019/05/08/adult-swim.jpg",
+  1798493656
  ],
  [
-  "Sty Scraper",
-  "Sty Scraper",
-  "Build a tower of junk and rise high above the muck!",
-  "https://vole.wtf/styscraper/",
+  "Nuke Simulation",
+  "Nuke Simulation",
+  "Free educational nuke simulator in 3D. Search any city, set yield and burst height, then explore blast radius, thermal effects, fallout, and estimated casualties.",
+  "https://nukesimulation.com/",
   "Games",
-  "https://vole.wtf/styscraper/social.jpg",
-  1798491188
+  "https://nukesimulation.com/og-image.jpg",
+  1798493656
+ ],
+ [
+  "Glider",
+  "Glider",
+  "Play Glider, a free 3D paper airplane game. Explore endless biomes in Free Roam, fly through rings and unlock gliders. Play on mobile or desktop.",
+  "https://glider.game/",
+  "Games",
+  "https://glider.game/social/glider-free-flight-v2.png",
+  1798493656
+ ],
+ [
+  "Stack Slice",
+  "Stack Slice",
+  "Drop sliding blocks to build the tallest tower you can. Overhang gets sliced off and the next block shrinks. Nail the centre for a perfect and chain a combo.",
+  "https://www.bored.com/arcade/stack-slice/",
+  "Games",
+  "https://www.bored.com/arcade/stack-slice/thumbnail.webp?v=2",
+  1798493655
+ ],
+ [
+  "Penga",
+  "Penga",
+  "How many penguins can you save from the royal tyrant?",
+  "https://vole.wtf/penga/",
+  "Games",
+  "https://vole.wtf/penga/social.jpg?v=2",
+  1798493655
+ ],
+ [
+  "One Stroke",
+  "One Stroke",
+  "Draw one line and drop the marble into the cup. A free daily physics puzzle: ten new sheets every day, three lines each, and a fixed amount of ink per sheet.",
+  "https://gamefinity.io/game/one-stroke",
+  "Games",
+  "https://cdn.gamefinity.org/one-stroke/media/d9855361c3193e16/og.jpg",
+  1798493655
  ],
  [
   "Spend Elon’s Money",
@@ -25780,7 +25797,7 @@
   "https://neal.fun/spend-elon/",
   "Games",
   "",
-  1798491187
+  1798493654
  ],
  [
   "Battle Draw",
@@ -25789,7 +25806,7 @@
   "https://neal.fun/battle-draw/",
   "Games",
   "",
-  1798491187
+  1798493654
  ],
  [
   "Wobble Tower",
@@ -25798,7 +25815,25 @@
   "https://www.bored.com/arcade/wobble-tower/",
   "Games",
   "https://www.bored.com/arcade/wobble-tower/thumbnail.webp?v=2",
-  1798491187
+  1798493654
+ ],
+ [
+  "Pour Point",
+  "Pour Point",
+  "Hold to pour, let go to stop, and make the surface settle right on the line. Ten pours a day from a glass of water to a swimming pool, scored out of 1,000.",
+  "https://www.bored.com/arcade/pour-point/",
+  "Games",
+  "https://www.bored.com/arcade/pour-point/thumbnail.webp",
+  1798493654
+ ],
+ [
+  "Sty Scraper",
+  "Sty Scraper",
+  "Build a tower of junk and rise high above the muck!",
+  "https://vole.wtf/styscraper/",
+  "Games",
+  "https://vole.wtf/styscraper/social.jpg",
+  1798493654
  ],
  [
   "Bandcamp Daily",
